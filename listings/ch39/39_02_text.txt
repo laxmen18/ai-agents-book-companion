@@ -1,0 +1,7 @@
+ORDER A: effect, then checkpoint
+  crash between them -> the effect happened, nothing records it
+  on resume: the agent does it AGAIN
+
+ORDER B: checkpoint, then effect
+  crash between them -> a record exists, the effect did not happen
+  on resume: the agent SKIPS something it never did

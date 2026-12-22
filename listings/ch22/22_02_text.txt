@@ -1,0 +1,5 @@
+search_docs        search_kb          0.941
+get_user           get_user_details   0.933
+list_orders        get_orders         0.918
+send_email         send_notification  0.887
+create_ticket      open_ticket        0.871

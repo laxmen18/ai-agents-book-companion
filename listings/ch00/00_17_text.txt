@@ -1,0 +1,2 @@
+[lookup_invoice] INV-1042: $49.00, paid twice
+Resolution.ESCALATE True escalate

@@ -1,0 +1,51 @@
+[
+ {
+  "description": "Open a pull request for a patch.",
+  "name": "open_pr",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "patch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "patch"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Run the suite against a patch.",
+  "name": "run_tests",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "patch": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "patch"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Write or revise the patch for an issue.",
+  "name": "write_patch",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "feedback": {},
+    "issue": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "issue"
+   ],
+   "type": "object"
+  }
+ }
+]

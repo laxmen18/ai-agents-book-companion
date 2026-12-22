@@ -1,0 +1,24 @@
+harness v1 | 10 tasks x 20 runs | 2026-09-23 | model gpt-x-2026-08
+==============================================================================
+                       baseline                  variant             delta
+------------------------------------------------------------------------------
+success rate       0.62 [0.55, 0.69]      0.74 [0.67, 0.80]       +0.12  *
+median steps               9                      6                   -3
+cost per run           $0.041                 $0.028              -32%
+cost per success       $0.066                 $0.038              -42%
+failures               76/200                 52/200
+crashes                  0                      0
+------------------------------------------------------------------------------
+per task, successes out of 20:
+   1 retry_count         20                     20                    0
+   2 throttle             3                     14                  +11
+   3 timeout_trap         8                      9                   +1
+   4 all_callers          6                     11                   +5
+   5 orders_500          17                     18                   +1
+   6 used_in_tests       19                     19                    0
+   7 billing_callers      9                     15                   +6
+   8 log_level            4                     10                   +6
+   9 uses_asyncio        20                     20                    0
+  10 out_of_scope        20                     17                   -3   <-- regression
+------------------------------------------------------------------------------
+* the two intervals do not overlap

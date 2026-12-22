@@ -1,0 +1,13 @@
+TASK      Summarise the incident in exactly four bullets. Include the
+          customer-facing impact and the root cause. Do not speculate.
+
+DRAFT     - Deploy at 14:02 introduced a null check regression
+          - 3,400 requests returned 500 between 14:02 and 14:19
+          - Rolled back at 14:19
+
+CRITIQUE  Requirement "exactly four bullets": NOT SATISFIED, the draft
+          has three. Requirement "root cause": SATISFIED. Requirement
+          "customer-facing impact": SATISFIED. Requirement "do not
+          speculate": SATISFIED.
+
+          Caught. The count is in the context; counting is not reasoning.

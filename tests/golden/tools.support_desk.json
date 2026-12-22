@@ -1,0 +1,110 @@
+[
+ {
+  "description": "Add an internal note to an order.",
+  "name": "add_note",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "order_id": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "order_id",
+    "text"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Ask a person a question you cannot answer with the tools you have. The run stops until they reply, which may take hours. Use it when you have tried different approaches and none has worked, not as a first resort.",
+  "name": "ask_human",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "question": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "question"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Refund an order.",
+  "name": "create_refund",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "amount_cents": {
+     "type": "integer"
+    },
+    "order_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "order_id",
+    "amount_cents"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Read an order.",
+  "name": "lookup_order",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "order_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "order_id"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Purge a cache scope.",
+  "name": "purge_cache",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "scope": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "scope"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Email the customer.",
+  "name": "send_email",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "subject": {
+     "type": "string"
+    },
+    "to": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "to",
+    "subject"
+   ],
+   "type": "object"
+  }
+ }
+]

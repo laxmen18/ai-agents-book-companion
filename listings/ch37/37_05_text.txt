@@ -1,0 +1,13 @@
+USELESS
+  "The summary is incomplete and could be clearer. Consider adding more
+   detail about the root cause and tightening the second paragraph."
+
+USABLE
+  C3  FAIL
+      location: "the root cause was a null dereference"
+      evidence: the source names api/orders.py:212
+      required_change: add the file and line to that sentence
+  C1  FAIL
+      location: "error rate peaked at 11%"
+      evidence: no figure of 11% appears in the source
+      required_change: remove the claim or replace it with a sourced figure

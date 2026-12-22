@@ -1,0 +1,8 @@
+Stop when you can state the answer with evidence, or when you have established
+that the code does not contain the answer.
+
+Do not continue searching once you have the answer. Do not read additional
+files "for completeness".
+
+If you have taken more than 12 steps without converging, stop and report what
+you found and what you were still trying to determine.

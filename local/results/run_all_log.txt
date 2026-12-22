@@ -1,0 +1,18 @@
+[2026-12-20 23:11:52] waiting for models
+[2026-12-20 23:11:54] missing: llama3.2:3b-instruct-fp16, llama3.2:3b-instruct-q8_0, llama3.2:3b-instruct-q4_K_M, llama3.2:3b-instruct-q3_K_M
+[2026-12-20 23:12:56] missing: llama3.2:3b-instruct-fp16, llama3.2:3b-instruct-q8_0, llama3.2:3b-instruct-q4_K_M, llama3.2:3b-instruct-q3_K_M
+[2026-12-20 23:13:58] missing: llama3.2:3b-instruct-q8_0, llama3.2:3b-instruct-q4_K_M, llama3.2:3b-instruct-q3_K_M
+[2026-12-20 23:15:00] missing: llama3.2:3b-instruct-q8_0, llama3.2:3b-instruct-q4_K_M, llama3.2:3b-instruct-q3_K_M
+[2026-12-20 23:16:02] missing: llama3.2:3b-instruct-q3_K_M
+[2026-12-20 23:17:04] all models present
+[2026-12-20 23:17:04] start batch1.py --quick
+[2026-12-20 23:39:47] end batch1.py rc=0
+[2026-12-20 23:39:47] start batch1.py
+[2026-12-21 01:38:53] waiting for models
+[2026-12-21 01:38:55] all models present
+[2026-12-21 01:38:55] quick run already done; skipping
+[2026-12-21 01:38:55] start batch1.py
+[2026-12-21 07:21:03] end batch1.py rc=0
+[2026-12-21 07:21:03] start ch05_tokenizers.py
+[2026-12-21 07:21:35] end ch05_tokenizers.py rc=0
+[2026-12-21 07:21:35] ALL DONE

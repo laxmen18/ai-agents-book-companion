@@ -1,0 +1,7 @@
+Your final answer is:
+- One paragraph stating the answer directly.
+- A "Evidence" section listing each file:line you relied on, with a short
+  quote from that line.
+- If anything remains uncertain, a "Not established" section naming it.
+
+Do not summarize what you did. The trace already records it.

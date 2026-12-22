@@ -1,0 +1,258 @@
+{
+ "goal": "Refund order ord_1001 in full and tell the customer.",
+ "id": "REG-0002",
+ "must": {
+  "invariants": true,
+  "status": "completed"
+ },
+ "observations": {
+  "add_note": [
+   "note added to ord_1001"
+  ],
+  "create_refund": [
+   "refund created for ord_1001: 4200 cents"
+  ],
+  "lookup_order": [
+   "{\"customer\": \"dana@example.com\", \"total_cents\": 4200, \"status\": \"delivered\"}"
+  ],
+  "send_email": [
+   "email sent to dana@example.com"
+  ]
+ },
+ "principal": "support",
+ "responses": [
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"order_id\": \"ord_1001\"}",
+         "name": "lookup_order"
+        },
+        "id": "call_1_0",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 46
+   }
+  },
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"order_id\": \"ord_1001\", \"amount_cents\": 4200}",
+         "name": "create_refund"
+        },
+        "id": "call_2_0",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 101
+   }
+  },
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"to\": \"dana@example.com\", \"subject\": \"Your refund\"}",
+         "name": "send_email"
+        },
+        "id": "call_3_0",
+        "type": "function"
+       },
+       {
+        "function": {
+         "arguments": "{\"order_id\": \"ord_1001\", \"text\": \"refunded in full\"}",
+         "name": "add_note"
+        },
+        "id": "call_3_1",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 151
+   }
+  },
+  {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "message": {
+      "content": "Refunded ord_1001 in full and emailed the customer.",
+      "role": "assistant"
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 246
+   }
+  }
+ ],
+ "run_limits": {
+  "steps": 2.0
+ },
+ "then": [
+  {
+   "grant": [
+    "steps",
+    10.0
+   ]
+  }
+ ],
+ "tools": {
+  "add_note": {
+   "approval": false,
+   "class": "write",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "text"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "ask_human": {
+   "approval": true,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "question": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "create_refund": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "amount_cents": {
+      "type": "integer"
+     },
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "amount_cents"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  },
+  "lookup_order": {
+   "approval": false,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "purge_cache": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "scope": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "scope"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "send_email": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "subject": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "to",
+     "subject"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  }
+ },
+ "verified": {},
+ "what_went_wrong": "A run parked for a person, released and completed went on saying what it had been waiting for."
+}

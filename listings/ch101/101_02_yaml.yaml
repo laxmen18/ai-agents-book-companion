@@ -1,0 +1,34 @@
+# policy/pager.yaml (excerpt), bundle 2026.09.14-3
+base: platform-base@41
+rules:
+  - id: pager-read-telemetry
+    when:
+      tool: {in: [telemetry.query_metrics, telemetry.search_logs,
+                 deploys.list_recent, runbooks.search]}
+    then: allow
+
+  - id: pager-rollback
+    when: {tool: deploys.rollback}
+    then: {approve: {by: "oncall:{context.alert.service}", expires_in: 10m}}
+
+  - id: pager-runbook-safe-steps
+    when:
+      tool: runbooks.execute_step
+      args.step.risk: {in: [read_only, restart_single_replica]}
+      context.alert.severity: {in: [sev1, sev2]}
+    then: {approve: {by: "oncall:{context.alert.service}", expires_in: 10m}}
+
+  - id: pager-runbook-cumulative
+    when:
+      tool: runbooks.execute_step
+      run.count(tool=runbooks.execute_step): {gte: 3}
+    then: {approve: {by: "oncall_secondary:{context.alert.service}",
+                     note: "fourth runbook action in one run"}}
+
+  - id: pager-runbook-other
+    when: {tool: runbooks.execute_step}
+    then: deny                 # anything riskier is done by a person, not Pager
+
+  - id: pager-post-summary
+    when: {tool: chat.post_incident_summary, args.channel: {matches: "^inc-"}}
+    then: allow_and_record

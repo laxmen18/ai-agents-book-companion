@@ -1,0 +1,11 @@
+ def drive(rs: RunState, ctx) -> RunState:
+     while rs.state not in TERMINAL:
+         event = ctx.next_event(rs)
+-        rs = step(rs, event, ctx)
+-        ctx.checkpoint(rs)              # a no-op in Chapter 18
++        rs, emitted = step_and_emit(rs, event, ctx)
++        ctx.store.commit(rs, emitted)                   # one transaction
++        maybe_snapshot(ctx.store, rs)
+         if rs.state in SUSPENDABLE and ctx.should_suspend(rs):
+             return rs
+     return rs

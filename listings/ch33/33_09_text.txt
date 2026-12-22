@@ -1,0 +1,3 @@
+
+Two additions that the companion repository makes and that matter enough to show. Transpositions, which turn the tree into a graph under §33.1.1's option B or C:
+

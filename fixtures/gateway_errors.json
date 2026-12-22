@@ -1,0 +1,210 @@
+[
+ {
+  "name": "a 429 with retry-after",
+  "provider": "provider_a",
+  "status": 429,
+  "headers": {
+   "Retry-After": "12"
+  },
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "rate_limit_error",
+    "message": "a 429 with retry-after"
+   }
+  },
+  "class": "rate_limited",
+  "retry_after": 12.0
+ },
+ {
+  "name": "a 529 overloaded",
+  "provider": "provider_a",
+  "status": 529,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "overloaded_error",
+    "message": "a 529 overloaded"
+   }
+  },
+  "class": "overloaded"
+ },
+ {
+  "name": "a 500 api_error",
+  "provider": "provider_a",
+  "status": 500,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "api_error",
+    "message": "a 500 api_error"
+   }
+  },
+  "class": "server_error"
+ },
+ {
+  "name": "a 502 from the load balancer",
+  "provider": "provider_a",
+  "status": 502,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "",
+    "message": "a 502 from the load balancer"
+   }
+  },
+  "class": "server_error"
+ },
+ {
+  "name": "a 400 prompt too long",
+  "provider": "provider_a",
+  "status": 400,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "invalid_request_error",
+    "message": "a 400 prompt too long"
+   }
+  },
+  "class": "invalid_request"
+ },
+ {
+  "name": "a 401 invalid key",
+  "provider": "provider_a",
+  "status": 401,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "authentication_error",
+    "message": "a 401 invalid key"
+   }
+  },
+  "class": "auth"
+ },
+ {
+  "name": "a 403 permission",
+  "provider": "provider_a",
+  "status": 403,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "permission_error",
+    "message": "a 403 permission"
+   }
+  },
+  "class": "auth"
+ },
+ {
+  "name": "a 504 gateway timeout",
+  "provider": "provider_a",
+  "status": 504,
+  "headers": {},
+  "body": {
+   "type": "error",
+   "error": {
+    "type": "",
+    "message": "a 504 gateway timeout"
+   }
+  },
+  "class": "timeout"
+ },
+ {
+  "name": "b 429 rate limit",
+  "provider": "provider_b",
+  "status": 429,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "rate_limit_exceeded",
+    "message": "b 429 rate limit",
+    "retry_after_ms": 1500
+   }
+  },
+  "class": "rate_limited",
+  "retry_after": 1.5
+ },
+ {
+  "name": "b 503 engine overloaded",
+  "provider": "provider_b",
+  "status": 503,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "engine_overloaded",
+    "message": "b 503 engine overloaded"
+   }
+  },
+  "class": "overloaded"
+ },
+ {
+  "name": "b 500 internal",
+  "provider": "provider_b",
+  "status": 500,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "internal_error",
+    "message": "b 500 internal"
+   }
+  },
+  "class": "server_error"
+ },
+ {
+  "name": "b 400 context length",
+  "provider": "provider_b",
+  "status": 400,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "context_length_exceeded",
+    "message": "b 400 context length"
+   }
+  },
+  "class": "invalid_request"
+ },
+ {
+  "name": "b 400 content policy",
+  "provider": "provider_b",
+  "status": 400,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "content_policy_violation",
+    "message": "b 400 content policy"
+   }
+  },
+  "class": "content_refused"
+ },
+ {
+  "name": "b 401 bad key",
+  "provider": "provider_b",
+  "status": 401,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "invalid_api_key",
+    "message": "b 401 bad key"
+   }
+  },
+  "class": "auth"
+ },
+ {
+  "name": "b 504 upstream timeout",
+  "provider": "provider_b",
+  "status": 504,
+  "headers": {},
+  "body": {
+   "error": {
+    "code": "timeout",
+    "message": "b 504 upstream timeout"
+   }
+  },
+  "class": "timeout"
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "description": "classify (pure)",
+  "name": "classify",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "diagnose (pure)",
+  "name": "diagnose",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "entitlement (pure)",
+  "name": "entitlement",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "extract (pure)",
+  "name": "extract",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "fetch_account (pure)",
+  "name": "fetch_account",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "load_ticket (pure)",
+  "name": "load_ticket",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "Post the summary on the ticket.",
+  "name": "post_note",
+  "parameters": {
+   "properties": {
+    "summary": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "summary"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "rerank (pure)",
+  "name": "rerank",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "risk (pure)",
+  "name": "risk",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "search_history (pure)",
+  "name": "search_history",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "search_kb (pure)",
+  "name": "search_kb",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "similar (pure)",
+  "name": "similar",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "steps (pure)",
+  "name": "steps",
+  "parameters": {
+   "type": "object"
+  }
+ },
+ {
+  "description": "summarise (pure)",
+  "name": "summarise",
+  "parameters": {
+   "type": "object"
+  }
+ }
+]

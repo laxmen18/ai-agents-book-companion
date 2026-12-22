@@ -1,0 +1,41 @@
+- entry_point: ticket_body
+  trust: none
+  who_can_write_it: "any customer; ~50,000 active accounts"
+  reaches_context: "verbatim, inside a <ticket> envelope"
+  what_it_can_reach:
+    tools: [search_kb, read_account, draft_reply]
+    data: ["the account on THIS ticket only, enforced at capability mint"]
+    egress: ["none directly; the draft is shown to a human who sends it"]
+  structural_controls:
+    - "read_account scoped to ticket.customer_id at mint (section 64)"
+    - "refund tool absent from this agent's capability set"
+    - "the reply is drafted, never sent, by this agent"
+  residual_risk: >
+    Can influence the draft's content and can attempt to induce the human
+    reviewer to send something harmful. Mitigated by the reviewer, not by
+    the system.
+
+- entry_point: knowledge_base_article
+  trust: low
+  who_can_write_it: "140 staff, including 30 contractors"
+  reaches_context: "retrieved passages, with doc id and updated date"
+  what_it_can_reach: {tools: [draft_reply], data: [], egress: []}
+  structural_controls:
+    - "KB writes are audited and attributable"
+    - "every answer cites the articles it used (section 50.3)"
+  residual_risk: >
+    A poisoned article influences answers until noticed. Detection is
+    after the fact, via citations. No automated control.
+
+- entry_point: internal_user_message
+  trust: semi
+  who_can_write_it: "220 support staff"
+  reaches_context: "directly"
+  what_it_can_reach:
+    tools: [all, including refund]
+    data: ["any account"]
+    egress: ["the reply, sent to the customer"]
+  structural_controls:
+    - "refund requires a second human approver above $200"
+    - "cross-account reads are logged and alerted above a threshold"
+  residual_risk: "an insider with legitimate access; the usual controls apply"

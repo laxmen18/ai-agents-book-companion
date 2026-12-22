@@ -1,0 +1,4 @@
+attempt 1 failed (503 Service Unavailable); waiting 0.1 s
+attempt 2 failed (503 Service Unavailable); waiting 0.2 s
+attempt 3 failed (503 Service Unavailable); waiting 0.4 s
+INV-1042: $49.00, paid twice

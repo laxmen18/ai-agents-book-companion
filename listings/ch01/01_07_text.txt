@@ -1,0 +1,13 @@
+q: "Where does this project decide how many times to retry a failed HTTP request?"
+
+step 1  act  search(pattern="retry")
+        obs  11 matches across 4 files; http/client.py:88 defines RETRY_POLICY
+step 2  act  read_file(path="http/client.py", start=70, end=120)
+        obs  RETRY_POLICY = Retry(total=4, backoff_factor=0.4,
+             status_forcelist=(429, 502, 503, 504))
+step 3  act  search(pattern="RETRY_POLICY")
+        obs  2 matches: definition, and http/session.py:23 mounting the adapter
+step 4  answer
+
+  "Four retries with exponential backoff (factor 0.4), on 429 and 5xx only.
+   Defined at http/client.py:88, applied at http/session.py:23."

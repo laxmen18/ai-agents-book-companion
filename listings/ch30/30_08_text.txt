@@ -1,0 +1,4 @@
+[showing 12 of 847 matching lines, ranked by proximity to the stack trace]
+api/orders.py:212:    return f"{customer.billing_address.line1}, ..."
+...
+[compressed from 9,400 tokens; full output: expand("obs_8812")]

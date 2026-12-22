@@ -1,0 +1,25 @@
+INCIDENT 4471  checkout-api 5xx rate    sev2    opened 02:14 UTC
+
+IMPACT   5xx 7.8% (baseline 0.2%) on POST /v2/checkout, eu-west only
+         ~1,900 failed checkouts in 11 min
+
+TIMELINE
+  01:52  deploy checkout-api v2026.09.24-3 to eu-west (canary 10%)
+  02:03  canary promoted to 100% eu-west (auto, health checks green)
+  02:09  p95 latency checkout-api -> payments-gw 180 ms -> 2.4 s
+  02:14  alert: checkout-api 5xx > 5% for 5 min
+
+LOG SIGNATURES (new since 02:03)
+  1,847  PaymentsClient: timeout after 2000ms (pool exhausted)
+     62  circuit open: payments-gw
+
+HYPOTHESES
+  1. v2026.09.24-3 reduced payments client pool size or raised
+     concurrency. Evidence: errors begin after promotion; pool
+     exhaustion signature. Test: diff config between -2 and -3.
+  2. payments-gw degraded independently. Evidence against: its own
+     error rate and latency are flat for other callers.
+
+RUNBOOK  "checkout 5xx after deploy" (step 3 of 6: compare config)
+SIMILAR  INC-3902 (June): pool size regression; fixed by rollback
+UNKNOWN  payments-gw internal metrics (no read access from here)

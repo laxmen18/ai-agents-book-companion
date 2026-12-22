@@ -1,0 +1,5 @@
+After clicking [15] "Add to cart":
+  + [31] status "1 item in cart"
+  ~ [15] button "Add to cart" -> "In cart" disabled=true
+  + [32] link "View cart"
+  (41 elements unchanged)

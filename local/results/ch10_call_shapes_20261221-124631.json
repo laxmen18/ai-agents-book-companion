@@ -1,0 +1,212 @@
+{
+  "name": "ch10_call_shapes",
+  "when": "2026-12-21 12:46:31 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "models": [
+    {
+      "name": "llama3.2:3b",
+      "digest": "a80c4f17acd5",
+      "size_bytes": 2019393189,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    },
+    {
+      "name": "qwen3:1.7b",
+      "digest": "8f68893c685c",
+      "size_bytes": 1359293444,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "shape": "Tool-call step",
+      "model": "llama3.2:3b",
+      "target_input": 18000,
+      "target_output": 40,
+      "input_tokens": 17970,
+      "output_tokens": 40,
+      "ttft_s_p50": 9.256008499999552,
+      "decode_s_p50": 1.435566,
+      "runs": [
+        {
+          "ttft_s": 9.158922200000234,
+          "total_s": 10.619380600000113,
+          "prompt_eval_count": 17967,
+          "eval_count": 40,
+          "prompt_eval_duration": 8590147000,
+          "eval_duration": 1435566000
+        },
+        {
+          "ttft_s": 9.552875100000165,
+          "total_s": 11.028320400000666,
+          "prompt_eval_count": 17970,
+          "eval_count": 40,
+          "prompt_eval_duration": 8852044000,
+          "eval_duration": 1450083000
+        },
+        {
+          "ttft_s": 9.245860699999866,
+          "total_s": 10.712689699999828,
+          "prompt_eval_count": 17970,
+          "eval_count": 40,
+          "prompt_eval_duration": 8687641000,
+          "eval_duration": 1442035000
+        },
+        {
+          "ttft_s": 9.256008499999552,
+          "total_s": 10.711296499999662,
+          "prompt_eval_count": 17969,
+          "eval_count": 40,
+          "prompt_eval_duration": 8646376000,
+          "eval_duration": 1433863000
+        },
+        {
+          "ttft_s": 9.378755400000045,
+          "total_s": 10.841752799999995,
+          "prompt_eval_count": 17972,
+          "eval_count": 40,
+          "prompt_eval_duration": 8720392000,
+          "eval_duration": 1430565000
+        }
+      ]
+    },
+    {
+      "shape": "Reasoning step",
+      "model": "qwen3:1.7b",
+      "target_input": 18000,
+      "target_output": 4200,
+      "input_tokens": 18055,
+      "output_tokens": 1562,
+      "ttft_s_p50": 5.189400100000057,
+      "decode_s_p50": 22.242904,
+      "runs": [
+        {
+          "ttft_s": 5.155669499999931,
+          "total_s": 26.434775800000352,
+          "prompt_eval_count": 18055,
+          "eval_count": 1497,
+          "prompt_eval_duration": 4419235000,
+          "eval_duration": 21379306000
+        },
+        {
+          "ttft_s": 5.090945699999793,
+          "total_s": 35.975601399999505,
+          "prompt_eval_count": 18056,
+          "eval_count": 2147,
+          "prompt_eval_duration": 4417417000,
+          "eval_duration": 30879129000
+        },
+        {
+          "ttft_s": 5.189400100000057,
+          "total_s": 27.43694559999949,
+          "prompt_eval_count": 18055,
+          "eval_count": 1562,
+          "prompt_eval_duration": 4447045000,
+          "eval_duration": 22242904000
+        },
+        {
+          "ttft_s": 5.2200360000006185,
+          "total_s": 31.990558399999827,
+          "prompt_eval_count": 18056,
+          "eval_count": 1869,
+          "prompt_eval_duration": 4486632000,
+          "eval_duration": 26762587000
+        },
+        {
+          "ttft_s": 5.233519700000215,
+          "total_s": 25.813888399999996,
+          "prompt_eval_count": 18055,
+          "eval_count": 1445,
+          "prompt_eval_duration": 4460628000,
+          "eval_duration": 20576787000
+        }
+      ]
+    },
+    {
+      "shape": "Final answer",
+      "model": "llama3.2:3b",
+      "target_input": 20000,
+      "target_output": 600,
+      "input_tokens": 20043,
+      "output_tokens": 600,
+      "ttft_s_p50": 11.157323099999303,
+      "decode_s_p50": 57.646208,
+      "runs": [
+        {
+          "ttft_s": 11.44018430000051,
+          "total_s": 70.47290500000054,
+          "prompt_eval_count": 20041,
+          "eval_count": 600,
+          "prompt_eval_duration": 10826481000,
+          "eval_duration": 59007125000
+        },
+        {
+          "ttft_s": 11.157323099999303,
+          "total_s": 68.91727619999983,
+          "prompt_eval_count": 20041,
+          "eval_count": 600,
+          "prompt_eval_duration": 10534219000,
+          "eval_duration": 57734595000
+        },
+        {
+          "ttft_s": 11.285517399999662,
+          "total_s": 67.47263780000048,
+          "prompt_eval_count": 20043,
+          "eval_count": 600,
+          "prompt_eval_duration": 10438705000,
+          "eval_duration": 56163344000
+        },
+        {
+          "ttft_s": 11.12207750000016,
+          "total_s": 68.56085879999955,
+          "prompt_eval_count": 20044,
+          "eval_count": 600,
+          "prompt_eval_duration": 10400051000,
+          "eval_duration": 57416401000
+        },
+        {
+          "ttft_s": 11.083601899999849,
+          "total_s": 68.76081669999985,
+          "prompt_eval_count": 20045,
+          "eval_count": 600,
+          "prompt_eval_duration": 10364460000,
+          "eval_duration": 57646208000
+        }
+      ]
+    }
+  ]
+}

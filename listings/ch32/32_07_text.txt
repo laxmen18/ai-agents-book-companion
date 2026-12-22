@@ -1,0 +1,16 @@
+migrate_all(400 customers)                      [compound]
+  1. snapshot_v2                                [primitive] snapshot_tables
+     produces: snapshot_id          done_when: artifact_valid
+  2. partition(customers, 50)                   [primitive] partition
+     produces: batches              done_when: assertion len(batches) == 8
+  3. for each batch:  migrate_batch(batch)      [compound] x8, parallel
+     consumes: snapshot_id, batches
+     produces: converted[batch]     done_when: tool_check verify_batch(batch)
+       3a. validate(batch)                      [primitive]
+       3b. convert(batch)                       [primitive]
+       3c. verify(batch)                        [primitive] done_when: tool_check
+  4. reconcile(v2, v3)                          [primitive] reconcile_totals
+     consumes: converted[*]         done_when: assertion difference_cents == 0
+  5. disable_v2_endpoints                       [primitive] requires approval
+     done_when: tool_check endpoints_disabled()
+  6. [dropped: "monitor for 24 hours" is not an agent task]

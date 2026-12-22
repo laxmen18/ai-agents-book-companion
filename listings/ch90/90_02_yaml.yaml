@@ -1,0 +1,16 @@
+server: acme-crm-tools
+alias: crm
+source: registry:io.example/acme-crm-tools     # where it was found
+version: 2.4.1
+artifact_sha256: 9f2c...e1                      # the package that was reviewed
+transport: stdio                                # runs locally, in the sandbox
+sandbox_profile: tools-network-restricted       # chapter 64
+egress: [api.acme-crm.example]                  # nothing else
+tools:
+  search_contacts:  {effect: read,  description_sha256: 51ab..., approval: none}
+  get_contact:      {effect: read,  description_sha256: 07cd..., approval: none}
+  update_contact:   {effect: write, description_sha256: e93f..., approval: policy}
+  delete_contact:   {denied: true}              # present on the server, never exposed
+reviewed_by: sec-review / j.alvarez
+reviewed_at: 2026-08-30
+re_review: on any version or description change; at most every 90 days

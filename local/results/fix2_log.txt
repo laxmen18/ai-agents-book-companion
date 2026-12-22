@@ -1,0 +1,20 @@
+== ch74needle
+  ch74needle failed: <HTTPError 500: 'Internal Server Error'>
+  saved companion\local\results\ch74needle_error_20261221-123637.json
+== ch10
+  Tool-call step: ttft 9.26s decode 1.44s
+  Reasoning step: ttft 5.19s decode 22.24s
+  Final answer: ttft 11.16s decode 57.65s
+  saved companion\local\results\ch10_call_shapes_20261221-124631.json
+== ch73 (extra)
+  5000: uncached 1.59s cached 0.69s
+  15000: uncached 6.44s cached 1.15s
+  30000: uncached 23.60s cached 2.35s
+  saved companion\local\results\ch73_prefix_cache_20261221-125156.json
+== ch74conc (extra)
+  unloaded llama3.2:3b
+  c=1: 0.37 steps/s ttft p50 2.35s
+  c=2: 0.66 steps/s ttft p50 2.42s
+  c=4: 1.09 steps/s ttft p50 2.65s
+  c=8: 1.81 steps/s ttft p50 2.69s
+  saved companion\local\results\ch74_concurrency_20261221-125336.json

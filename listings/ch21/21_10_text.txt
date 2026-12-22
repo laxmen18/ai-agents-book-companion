@@ -1,0 +1,6 @@
+result_r91f: 42 rows, columns [order_id, country, total_cents, placed_at]
+  top 3 by total_cents:
+    ord_8812k3m9x2qa  DE  412900  2026-03-14
+    ord_71bb92kd0p1s  FR  388100  2026-03-12
+    ord_5m2k9xx01waa  DE  355000  2026-03-11
+  operate on this with: filter_result, sort_result, aggregate_result

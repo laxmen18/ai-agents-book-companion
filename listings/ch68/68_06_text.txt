@@ -1,0 +1,7 @@
+support-core@2026-10   (from 2026-09)
+  added        31   (22 mined failures, 6 mined successes, 3 handwritten)
+  changed       4   (refund policy revision 2026-09-18: expected amounts)
+  quarantined   2   (fixture depends on retired shipping API)
+  retired       3   (legacy gift-card flow removed)
+  held-out     +6   (drawn at random from the 31 added)
+  total       412

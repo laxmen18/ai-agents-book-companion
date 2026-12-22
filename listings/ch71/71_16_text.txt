@@ -1,0 +1,10 @@
+ step | pinned | included | dropped
+------+--------+----------+---------
+    1 | t      | t        | f
+  ... | t      | t        | f
+   45 | t      | t        | f
+   46 | t      | t        | f
+   47 | f      | f        | t        <- dropped, reason: budget
+   48 | f      | f        | f
+  ... | f      | f        | f
+  212 | f      | f        | f

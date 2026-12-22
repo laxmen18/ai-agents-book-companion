@@ -1,0 +1,2 @@
+look_up_invoice took 50 ms
+{'id': 'INV-1042', 'amount': 49.0}

@@ -1,0 +1,11 @@
+BEFORE
+  search(query: str) -> str
+      Search the knowledge base.
+
+AFTER
+  search(query: str, top_k: int = 5) -> str
+      Search the internal knowledge base by meaning, not keywords.
+      Returns up to top_k passages, each with a doc_id and a score.
+      Does NOT search customer tickets; use search_tickets for those.
+      query: a natural-language question, 3 to 200 characters. Not an id.
+      Example: search("what is the refund window for annual plans")

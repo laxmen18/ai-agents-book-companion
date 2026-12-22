@@ -1,0 +1,10 @@
+package_policy:
+  registries:
+    pypi: {via: "pypi-proxy.internal", hash_check: required}
+    npm:  {via: "npm-proxy.internal",  install_scripts: disabled}
+  lockfile: required                 # refuse installs without one
+  cache:
+    mount: /opt/pkgcache
+    mode: read-only
+    writer: "cache-warmer job, not an agent"
+  blocked_versions: ./security/blocked_packages.txt

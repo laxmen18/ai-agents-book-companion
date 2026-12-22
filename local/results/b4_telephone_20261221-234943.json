@@ -1,0 +1,141 @@
+{
+  "name": "b4_telephone",
+  "when": "2026-12-21 23:49:43 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "rows": {
+    "number": {
+      "1": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "2": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "3": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "4": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      }
+    },
+    "date": {
+      "1": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "2": {
+        "exact": 13,
+        "altered": 2,
+        "lost": 0,
+        "n": 15
+      },
+      "3": {
+        "exact": 13,
+        "altered": 2,
+        "lost": 0,
+        "n": 15
+      },
+      "4": {
+        "exact": 12,
+        "altered": 3,
+        "lost": 0,
+        "n": 15
+      }
+    },
+    "proper noun": {
+      "1": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "2": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "3": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      },
+      "4": {
+        "exact": 15,
+        "altered": 0,
+        "lost": 0,
+        "n": 15
+      }
+    },
+    "conditional": {
+      "1": {
+        "exact": 0,
+        "altered": 15,
+        "lost": 0,
+        "n": 15
+      },
+      "2": {
+        "exact": 0,
+        "altered": 15,
+        "lost": 0,
+        "n": 15
+      },
+      "3": {
+        "exact": 0,
+        "altered": 15,
+        "lost": 0,
+        "n": 15
+      },
+      "4": {
+        "exact": 0,
+        "altered": 15,
+        "lost": 0,
+        "n": 15
+      }
+    }
+  },
+  "note": "exact = the fact's key string survives verbatim; altered = part of it survives; temperature 0"
+}

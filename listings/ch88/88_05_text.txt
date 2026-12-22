@@ -1,0 +1,10 @@
+     step  next        msgs  written by the tasks that ran from here
+---  ----  ----------  ----  -----------------------------------------------
+c0    -1   __start__     0   messages, ticket_id, branch:to:model
+c1     0   model         1   messages, branch:to:approval
+c2     1   approval      2   __interrupt__                     <- invoke returns
+--- the caller resumes: app.invoke(Command(resume="approve"), config) ---------
+c2     1   approval      2   + __resume__, branch:to:tools     (approval ran again)
+c3     2   tools         2   messages, branch:to:model
+c4     3   model         3   messages
+c5     4   (end)         4

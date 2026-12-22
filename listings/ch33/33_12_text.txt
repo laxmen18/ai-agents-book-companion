@@ -1,0 +1,12 @@
+[ ] Name the check that tells you a candidate is correct.
+    If it is "a model reads it and says so", stop here.
+[ ] Confirm every action the search will take is reversible in a sandbox.
+    If any is not, stop here.
+[ ] Confirm there are genuinely several plausible first moves.
+    Measure it: sample the policy 8 times at the root and look at the
+    spread. If 7 of 8 propose the same thing, greedy already has it.
+[ ] Compute the cost delta (section 33.5.5) and the value of a success.
+    Read the required gain off section 33.7's table.
+[ ] Measure the greedy baseline first, with the same task set and the
+    same budget. A search compared against nothing is a search that will
+    look good.

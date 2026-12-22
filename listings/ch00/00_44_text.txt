@@ -1,0 +1,7 @@
+worker-2 handled ticket 1
+worker-1 handled ticket 2
+worker-2 handled ticket 3
+worker-1 handled ticket 4
+worker-2 handled ticket 5
+worker-1 handled ticket 6
+all tickets handled

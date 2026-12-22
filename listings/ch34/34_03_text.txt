@@ -1,0 +1,5 @@
+state             V(s)     pi(s)
+start             1.93     search
+found_candidate   3.98     read
+verified          8.50     answer
+answered          0.00     (terminal)

@@ -1,0 +1,8 @@
+BEFORE (0.71)
+  search_knowledge_base(query: str)
+      Search the knowledge base.
+
+AFTER (0.88)
+  search_knowledge_base(query: str)
+      Search internal documentation and policy articles.
+      Does NOT search customer tickets; use search_tickets for those.

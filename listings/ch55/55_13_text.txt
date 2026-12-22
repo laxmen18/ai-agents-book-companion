@@ -1,0 +1,1 @@
+click(15, expect="a cart indicator showing at least one item appears")

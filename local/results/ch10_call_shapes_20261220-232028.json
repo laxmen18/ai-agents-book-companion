@@ -1,0 +1,115 @@
+{
+  "name": "ch10_call_shapes",
+  "when": "2026-12-20 23:20:28 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "models": [
+    {
+      "name": "llama3.2:3b",
+      "digest": "a80c4f17acd5",
+      "size_bytes": 2019393189,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    },
+    {
+      "name": "qwen3:1.7b",
+      "digest": "8f68893c685c",
+      "size_bytes": 1359293444,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "shape": "Tool-call step",
+      "model": "llama3.2:3b",
+      "target_input": 1800,
+      "target_output": 40,
+      "input_tokens": 1799,
+      "output_tokens": 4,
+      "ttft_s_p50": 2.9070909000001848,
+      "decode_s_p50": 0.089891,
+      "runs": [
+        {
+          "ttft_s": 2.9070909000001848,
+          "total_s": 3.00177910000275,
+          "prompt_eval_count": 1799,
+          "eval_count": 4,
+          "prompt_eval_duration": 793043000,
+          "eval_duration": 89891000
+        }
+      ]
+    },
+    {
+      "shape": "Reasoning step",
+      "model": "qwen3:1.7b",
+      "target_input": 1800,
+      "target_output": 4200,
+      "input_tokens": 1826,
+      "output_tokens": 420,
+      "ttft_s_p50": 32.3561286999975,
+      "decode_s_p50": 50.085419,
+      "runs": [
+        {
+          "ttft_s": 32.3561286999975,
+          "total_s": 52.85241060000044,
+          "prompt_eval_count": 1826,
+          "eval_count": 420,
+          "prompt_eval_duration": 646652000,
+          "eval_duration": 50085419000
+        }
+      ]
+    },
+    {
+      "shape": "Final answer",
+      "model": "llama3.2:3b",
+      "target_input": 2000,
+      "target_output": 600,
+      "input_tokens": 1984,
+      "output_tokens": 60,
+      "ttft_s_p50": 2.828574099999969,
+      "decode_s_p50": 2.314683,
+      "runs": [
+        {
+          "ttft_s": 2.828574099999969,
+          "total_s": 5.1488625000019965,
+          "prompt_eval_count": 1984,
+          "eval_count": 60,
+          "prompt_eval_duration": 719437000,
+          "eval_duration": 2314683000
+        }
+      ]
+    }
+  ]
+}

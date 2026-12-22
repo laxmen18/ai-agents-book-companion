@@ -1,0 +1,11 @@
+->  {"jsonrpc":"2.0","id":4,"method":"resources/list","params":{"_meta":{...}}}
+<-  {"jsonrpc":"2.0","id":4,"result":{"resultType":"complete","resources":[
+      {"uri":"ticket://tkt_4410","name":"Double charge on my order",
+       "mimeType":"text/plain"}],
+      "ttlMs":300000,"cacheScope":"private"}}
+
+->  {"jsonrpc":"2.0","id":5,"method":"resources/read",
+     "params":{"uri":"ticket://tkt_4410","_meta":{...}}}
+<-  {"jsonrpc":"2.0","id":5,"result":{"resultType":"complete","contents":[
+      {"uri":"ticket://tkt_4410","mimeType":"text/plain","text":"..."}],
+      "ttlMs":60000,"cacheScope":"private"}}

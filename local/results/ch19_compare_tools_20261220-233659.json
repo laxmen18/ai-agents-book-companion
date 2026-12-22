@@ -1,0 +1,50 @@
+{
+  "name": "ch19_compare_tools",
+  "when": "2026-12-20 23:36:59 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "argv": [
+    "C:\\Users\\laxme\\AI_Agents_Book\\companion\\scripts\\ch19_compare.py",
+    "--endpoint",
+    "http://localhost:11434/v1/chat/completions",
+    "--model",
+    "llama3.2:3b",
+    "--variant",
+    "tools",
+    "--n",
+    "1",
+    "--concurrency",
+    "1"
+  ],
+  "seconds": 180.0232048034668,
+  "returncode": 0,
+  "stdout": "harness v1 | 10 tasks x 1 runs | 2026-12-20 | model llama3.2:3b\n==============================================================================\n                             baseline                 variant         delta\n------------------------------------------------------------------------------\nsuccess rate        0.40 [0.17, 0.69]       0.20 [0.06, 0.51]         -0.20\nmedian steps                        2                       2             0\ncost per run                   $0.004                  $0.004           -3%\ncost per success               $0.009                  $0.019          +98%\nfailures                         6/10                    8/10              \ncrashes                             0                       0              \n------------------------------------------------------------------------------\nper task, successes out of 1:\n   1 retry_count                    0                       0             0\n   2 throttle                       0                       0             0\n   3 timeout_trap                   0                       0             0\n   4 all_callers                    0                       0             0\n   5 orders_500                     0                       0             0\n   6 used_in_tests                  1                       1             0\n   7 billing_callers                1                       0            -1   <-- regression\n   8 log_level                      0                       0             0\n   9 uses_asyncio                   1                       0            -1   <-- regression\n  10 out_of_scope                   1                       1             0\n------------------------------------------------------------------------------\n\nbaseline -> variant: -0.200 (no significant difference)\nREGRESSIONS on: billing_callers, uses_asyncio\n",
+  "stderr": ""
+}

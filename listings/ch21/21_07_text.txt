@@ -1,0 +1,2 @@
+[showing 5 of 42 results, ranked by score]
+[to see more: search_knowledge_base(..., cursor="c_8812_5")]

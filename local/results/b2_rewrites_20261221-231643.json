@@ -1,0 +1,74 @@
+{
+  "name": "b2_rewrites",
+  "when": "2026-12-21 23:16:43 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "rows": [
+    {
+      "change": "Added one negative clause naming the neighboring tool",
+      "n": 40,
+      "before": 13,
+      "after": 11
+    },
+    {
+      "change": "Named the return shape (\"returns doc_id and score\")",
+      "n": 40,
+      "before": 20,
+      "after": 28
+    },
+    {
+      "change": "Added one worked example call",
+      "n": 40,
+      "before": 40,
+      "after": 40
+    },
+    {
+      "change": "Units moved into the parameter name (amount_cents)",
+      "n": 40,
+      "before": 33,
+      "after": 40
+    },
+    {
+      "change": "Expanded from 1 line to 6 lines of prose, no new facts",
+      "n": 40,
+      "before": 24,
+      "after": 29
+    },
+    {
+      "change": "Moved a cross-tool policy from the description to the system prompt",
+      "n": 40,
+      "before": 17,
+      "after": 17
+    }
+  ],
+  "background_tools": 36,
+  "note": "each change measured alone, same request set before and after; temperature 0"
+}

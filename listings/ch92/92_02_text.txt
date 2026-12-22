@@ -1,0 +1,6 @@
+lookup_order(order_id: str) -> Order
+  Fetch one order by its order number: 8 digits, no prefix
+  (for "#40021733" pass "40021733").
+  To find orders from an email address, use find_orders_by_email.
+  Orders older than 18 months are archived and return
+  ARCHIVED; tell the user and offer escalation.

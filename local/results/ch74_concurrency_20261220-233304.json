@@ -1,0 +1,65 @@
+{
+  "name": "ch74_concurrency",
+  "when": "2026-12-20 23:33:04 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "input_tokens": 800,
+  "output_tokens": 32,
+  "rows": [
+    {
+      "concurrency": 1,
+      "steps_per_s": 0.3199233514837317,
+      "ttft_p50": 2.375393399999666,
+      "ttft_p95": 2.3907223799991697,
+      "ms_per_output_token": 22.837890625
+    },
+    {
+      "concurrency": 2,
+      "steps_per_s": 0.5261764427204064,
+      "ttft_p50": 2.7389021500002855,
+      "ttft_p95": 2.8725301250018673,
+      "ms_per_output_token": 32.706953125
+    },
+    {
+      "concurrency": 4,
+      "steps_per_s": 0.4601959045912338,
+      "ttft_p50": 3.4488750000000437,
+      "ttft_p95": 10.246751334999317,
+      "ms_per_output_token": 65.655859375
+    },
+    {
+      "concurrency": 8,
+      "steps_per_s": 0.999594295912589,
+      "ttft_p50": 3.86038335000012,
+      "ttft_p95": 5.020236150000528,
+      "ms_per_output_token": 124.309046875
+    }
+  ]
+}

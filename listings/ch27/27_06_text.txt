@@ -1,0 +1,6 @@
+original   "test_addr.py::test_null_billing fails with AttributeError at
+            api/orders.py:212, 'NoneType' has no attribute 'line1'"
+after 1    "a test fails in the address formatting path with a null
+            attribute error in orders.py"
+after 2    "there are failing tests related to address handling"
+after 3    "the address module has some issues"

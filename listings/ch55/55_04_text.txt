@@ -1,0 +1,12 @@
+[main] Products
+  [12] searchbox "Search products" value=""
+  [13] button "Filters" expanded=false
+  region "Results, 240 items, showing 1-20"
+    [14] link "Blue running shoe" $89.00
+    [15] button "Add to cart" (for: Blue running shoe)
+    [16] link "Red trail shoe" $112.00
+    ... 17 more results, scroll to see
+[dialog] Cookie preferences  *** COVERS THE PAGE ***
+  [3] button "Accept all"
+  [4] button "Reject non-essential"
+  [5] link "Manage preferences"

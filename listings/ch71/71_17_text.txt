@@ -1,0 +1,8 @@
+context.assemble  step 47
+  budget_tokens        64,000
+  compacted            true   (before 64,110, after 23,480)
+  sections             system 2,210 | pinned 1,180 | plan 940 | summary 6,020
+                       recent 12,330 | tools 800
+  pinned_ids           P2 P3 P4 P5 A19 A26 A31 A38 A45
+  dropped              P1 (constraint, 212 tok, budget)
+                       + 41 messages (compacted into summary)

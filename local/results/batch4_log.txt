@@ -1,0 +1,41 @@
+  WARNING: Failed to write executable - trying to use .deleteme logic
+ERROR: Could not install packages due to an OSError: [WinError 2] The system cannot find the file specified: 'C:\\Python312\\Scripts\\datasets-cli.exe' -> 'C:\\Python312\\Scripts\\datasets-cli.exe.deleteme'
+
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+== pal
+  Multi-step arithmetic: computes 2/40  writes code 4/40  (code did not run: 0)
+  Date arithmetic: computes 3/40  writes code 40/40  (code did not run: 0)
+  Sorting and counting over 40 items: computes 1/40  writes code 40/40  (code did not run: 0)
+  Set operations: computes 5/40  writes code 38/40  (code did not run: 2)
+  saved companion\local\results\b4_pal_20261221-232943.json
+== confidence
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/90447 [00:00<?, ? examples/s]Generating train split:   1%|1         | 1000/90447 [00:00<00:12, 7136.07 examples/s]Generating train split:  10%|9         | 9000/90447 [00:00<00:02, 40447.47 examples/s]Generating train split:  20%|#9        | 18000/90447 [00:00<00:01, 56187.57 examples/s]Generating train split:  30%|##9       | 27000/90447 [00:00<00:00, 64401.72 examples/s]Generating train split:  40%|###9      | 36000/90447 [00:00<00:00, 65833.34 examples/s]Generating train split:  51%|#####1    | 46224/90447 [00:00<00:00, 67240.02 examples/s]Generating train split:  60%|#####9    | 54224/90447 [00:00<00:00, 69365.40 examples/s]Generating train split:  70%|######9   | 63224/90447 [00:00<00:00, 72437.36 examples/s]Generating train split:  80%|#######9  | 72224/90447 [00:01<00:00, 74595.50 examples/s]Generating train split:  89%|########8 | 80224/90447 [00:01<00:00, 74443.89 examples/s]Generating train split: 100%|##########| 90447/90447 [00:01<00:00, 68991.53 examples/s]
+Generating validation split:   0%|          | 0/7405 [00:00<?, ? examples/s]Generating validation split:  81%|########1 | 6000/7405 [00:00<00:00, 51724.38 examples/s]Generating validation split: 100%|##########| 7405/7405 [00:00<00:00, 60693.53 examples/s]
+  greedy accuracy 0.49; ECE 0.455; AUROC {'verbalized': 0.5077007700770076, 'agreement_k5': 0.5357035703570358, 'cross_model_agreement': 0.525002500250025}
+  vote accuracy {'same': 0.49, 'varied': 0.51, 'models': 0.48, 'models_v': 0.485}; error correlation {'same': 0.7039822740883617, 'varied': 0.5531903266922223, 'models': 0.3689438786945625, 'models_v': 0.28170672819080095}; single sample 0.48
+  saved companion\local\results\b4_confidence_20261221-233951.json
+== json
+  flat, 3 fields: raw parse 100/100, after extracting the braces 100, schema-valid 100, constrained decoding valid 100
+  flat, 10 fields with enums: raw parse 100/100, after extracting the braces 100, schema-valid 100, constrained decoding valid 100
+  nested, with an array of objects: raw parse 100/100, after extracting the braces 100, schema-valid 97, constrained decoding valid 100
+  saved companion\local\results\b4_json_20261221-234701.json
+== telephone
+  number: hop 1: 15/15  hop 2: 15/15  hop 3: 15/15  hop 4: 15/15
+  date: hop 1: 15/15  hop 2: 13/15  hop 3: 13/15  hop 4: 12/15
+  proper noun: hop 1: 15/15  hop 2: 15/15  hop 3: 15/15  hop 4: 15/15
+  conditional: hop 1: 0/15  hop 2: 0/15  hop 3: 0/15  hop 4: 0/15
+  saved companion\local\results\b4_telephone_20261221-234943.json
+== briefs
+  {'prose': {'constraints_preserved': 0.96, 'n_constraints': 300, 'mean_words': 223.84}, 'structured': {'constraints_preserved': 0.8333333333333334, 'n_constraints': 300, 'mean_words': 20.14}}
+  saved companion\local\results\b4_briefs_20261221-235310.json
+batch 4 done in 33 min
+== pal
+  Multi-step arithmetic: computes 1/40  writes code 1/40  (code did not run: 0)
+  Date arithmetic: computes 2/40  writes code 40/40  (code did not run: 0)
+  Sorting and counting over 40 items: computes 0/40  writes code 40/40  (code did not run: 0)
+  Set operations: computes 7/40  writes code 38/40  (code did not run: 2)
+  saved companion\local\results\b4_pal_20261222-010937.json
+batch 4 done in 9 min

@@ -1,0 +1,6 @@
+s ← initial(g)
+while not T(s):
+    a ← π(s)                     # the model chooses
+    assert a satisfies C          # the system enforces
+    o ← environment(a)            # the world responds
+    s ← update(s, a, o)           # the agent's picture changes

@@ -1,0 +1,1197 @@
+{
+ "get_order": [
+  "Retrieve the order for customer \"Johndoe123\" with ID \"ORD20231015-001\".",
+  "Get the order details for \"Customer456\" from October 14, 2023."
+ ],
+ "list_orders": [
+  "List all orders placed in Q2 2024, filtered by status \"completed\".",
+  "ORDER_2024Q2_COMPLETED"
+ ],
+ "create_order": [
+  "User requested to create an order for a customer named Alice Smith, dated October 5, 2023, with items \"Book 1\" and \"Book 2\".",
+  "User requested to create an order for a customer named Bob Johnson, dated November 1, 2023, with items \"Electronics A\" and \"Electronics B\"."
+ ],
+ "update_order": [
+  "Update order ID 2023-09-15T14:22:00Z with a new status: \"Shipped\" and adjust delivery date to 2023-09-17T08:00:00Z.",
+  "Modify order name to \"Customized Widget Set\" for order number 2023-09-16T12:30:00Z, changing the product category to \"Electronics\"."
+ ],
+ "cancel_order": [
+  "Cancel order ID:XYZ123 with reason: Low inventory.",
+  "Cancel order ID:ABC456 with reason: Customer complaint."
+ ],
+ "search_orders": [
+  "Search for orders placed in March 2023 related to product X.",
+  "OrderID: 2023MAR001"
+ ],
+ "export_orders": [
+  "Export all orders created in January 2024 as CSV.",
+  "ORDERID: JAN2024001"
+ ],
+ "archive_order": [
+  "Archive order ID:WXYZ123 with order number 456789 to remove from inventory listings.",
+  "Archive order date:2023-10-15 for order number 789012 to prevent future display in customer reports."
+ ],
+ "assign_order": [
+  "Assign order ID 2023-04-15-789 to Jane Doe via email.",
+  "Assign order ID 2023-04-15-790 to John Smith via email."
+ ],
+ "comment_on_order": [
+  "A user wants to add a comment to order ID 2023-09-15-CL89.",
+  "Comment on order: \"The product was delivered late, please contact support."
+ ],
+ "get_invoice": [
+  "Retrieve the invoice for customer \"XYZ-123\" dated April 5, 2024.",
+  "Find the invoice associated with order \"ORD-456\" issued on June 10, 2024."
+ ],
+ "list_invoices": [
+  "List all invoices for customer \"XYZ Corp\" from April 2024, status active",
+  "Show invoices issued in July 2023, excluding the invoice with ID 12345"
+ ],
+ "create_invoice": [
+  "Create an invoice for the product \"Widget X\" with a date of March 5, 2025, and a total amount of $249.99.",
+  "Generate an invoice for the service \"Consultation Services\" for the customer \"Client A\" on April 10, 2025, with a total charge of $125.00."
+ ],
+ "update_invoice": [
+  "Update invoice ID 20231005-RC47 with new customer name: \"Green Valley Solutions",
+  "Modify invoice date for order 20231012-AP12 to 2023-10-15"
+ ],
+ "cancel_invoice": [
+  "Cancel invoice ID:TX20230915-CLS-001 with reason: \"Customer requested refund due to product defect\".",
+  "Cancel invoice ID:TX20231003-CLS-002 with reason: \"Customer no longer needs the service\"."
+ ],
+ "search_invoices": [
+  "Search for invoice with ID \"INV20231005-123456\" that mentions \"shipping cost\" in the description.",
+  "Find all invoices from October 2023 that were processed after 10:00 AM UTC."
+ ],
+ "export_invoices": [
+  "Export invoices for July 15, 2023, as JSON.",
+  "Export invoices for August 5, 2023, as CSV."
+ ],
+ "archive_invoice": [
+  "Archive invoice ID:WXYZ123 with name \"Sample Invoice 2023\" on 2023-09-15.",
+  "Archive invoice ID:ABC456 with name \"Client A - Q4 2023\" on 2023-10-01."
+ ],
+ "assign_invoice": [
+  "Assign invoice INV-2023-045 to John Doe via email.",
+  "Assign invoice INV-2023-046 to Jane Smith via email."
+ ],
+ "comment_on_invoice": [
+  "A user wants to add a comment to invoice ID 20230915-0012, stating \"Payment received for product X.\"",
+  "A user wants to add a comment to invoice ID 20230915-0013, noting \"Invoice processed and approved."
+ ],
+ "get_customer": [
+  "GET_CUSTOMER: \"Retrieve customer with ID 2023-09-15-CL-001\"",
+  "GET_CUSTOMER: \"Find customer named 'Ethan Reed' from October 2023"
+ ],
+ "list_customers": [
+  "List customers from Q4 2023 with status \"Active\", newest first. ID: CUSTOMER_2023Q4_001",
+  "Retrieve customer details for client \"Greenfield Industries\" as of March 15, 2024. ID: CLIENT_GREENFIELD_20240315"
+ ],
+ "create_customer": [
+  "Create a customer named \"Elena Martinez\" with date of birth 1995-08-12 and email \"elena.martinez@domain.com\".",
+  "Create a customer named \"Global Tech Inc.\" with registration date 2023-04-15 and contact phone \"555-1234-5678\"."
+ ],
+ "update_customer": [
+  "Update customer's email address to \"john.doe@example.com\" for customer ID \"cust_123456789\" on July 15, 2025.",
+  "Change the customer's preferred language to Spanish for customer ID \"cust_987654321\" on August 2, 2025."
+ ],
+ "cancel_customer": [
+  "Cancel customer ID:XYZ123 with reason: High customer churn",
+  "Cancel customer ID:ABC456 with reason: Unsubscribed from services"
+ ],
+ "search_customers": [
+  "Search for customers who purchased products from Q4 2023. Customer ID: CUSTOMER20230915",
+  "Find all customers with a last name starting with \"M\". Customer Name: MARY_SHARED"
+ ],
+ "export_customers": [
+  "Export all customers created in March 2024 as CSV.",
+  "Export customers created in July 2023 as JSON."
+ ],
+ "archive_customer": [
+  "Archive customer \"JAN2023\" so they are no longer in the customer list.",
+  "Archive customer \"LOD2023\" to remove them from all customer databases."
+ ],
+ "assign_customer": [
+  "Assign customer \"Eve Green\" to operator \"John Smith\" via email. Customer ID: CID-789234",
+  "Assign customer \"Lila Brown\" to operator \"Maria Lopez\" via email. Customer ID: CID-567432"
+ ],
+ "comment_on_customer": [
+  "A customer named Elise Smith reported a problem with her order on May 5th, 2025. Please comment on her experience.",
+  "A customer named Marco Rossi received a defective product on June 3rd, 2025. Please comment on his dissatisfaction."
+ ],
+ "get_ticket": [
+  "Retrieve the ticket with ID \"2023-09-15-12345\"",
+  "Get the ticket for customer \"Lena Moore\" on September 14, 2023"
+ ],
+ "list_tickets": [
+  "List all tickets from October 15, 2023, status: open",
+  "Retrieve tickets with ID 7892 and 4567, status: resolved"
+ ],
+ "create_ticket": [],
+ "update_ticket": [
+  "Update ticket ID: TX20230915-0123 with field: priority, value: high",
+  "Modify ticket name to \"New Project Launch\" for ID: TX20231001-0456"
+ ],
+ "cancel_ticket": [
+  "Cancel ticket ID: XYZ123 with reason: Equipment malfunction due to overheating.",
+  "Cancel ticket ID: ABC456 with reason: Customer requested cancellation due to personal reasons."
+ ],
+ "search_tickets": [
+  "Search for tickets related to \"April 5th service outage\" dated 2023-04-05.",
+  "Find all tickets involving the customer \"Jane Doe\" from the past week."
+ ],
+ "export_tickets": [
+  "Export tickets from July 1, 2023, to July 31, 2023, in CSV format.",
+  "Export tickets created in August 2023, including the ticket ID \"TICKET123456\"."
+ ],
+ "archive_ticket": [
+  "Archive ticket with id 123456789 for the customer support team.",
+  "Archive ticket dated 2023-10-15 for the sales department."
+ ],
+ "assign_ticket": [
+  "Assign ticket \"QWERTY123\" to John Smith via email.",
+  "Assign ticket \"ASDFG123\" to Jane Doe via email."
+ ],
+ "comment_on_ticket": [
+  "A user wants to add a comment about a ticket with ID 2023-04-15-0012, stating that the issue is resolved.",
+  "A user requests to add a comment to ticket 2023-04-15-0013, noting that the system is now stable."
+ ],
+ "get_shipment": [
+  "Retrieve the shipment with ID 2023-09-15-ship-001",
+  "Get the shipment for the date September 14, 2023"
+ ],
+ "list_shipments": [
+  "List shipments for customer \"Z32145\" status \"in_transit\"",
+  "List shipments for date \"2023-10-15\" status \"delivered"
+ ],
+ "create_shipment": [
+  "Create a shipment for client \"XYZ-123\" with parcel number \"P-456\" and destination \"New York, NY\" on 2023-10-15.",
+  "Create a shipment for client \"ABC-789\" with parcel number \"S-321\" and destination \"Los Angeles, CA\" on 2023-10-16."
+ ],
+ "update_shipment": [
+  "Update the shipment date to 2023-10-15 for shipment ID \"XYZ-123456\".",
+  "Modify the destination to \"New York, NY\" for shipment ID \"XYZ-123457\"."
+ ],
+ "cancel_shipment": [
+  "Cancel shipment ID: TX20230415-FLY-001 with reason: \"Customer requested return due to size mismatch.",
+  "Cancel shipment ID: TX20230415-FLY-002 with reason: \"Product not suitable for delivery due to weight restrictions."
+ ],
+ "search_shipments": [
+  "Search for shipments with delivery date between March 1, 2023, and March 31, 2023.",
+  "shipment_id: 2023-03-05-DRV-123"
+ ],
+ "export_shipments": [
+  "Export all shipments created in March 2024 as CSV.",
+  "Export shipments created in July 2023 as JSON."
+ ],
+ "archive_shipment": [
+  "Archive shipment ID:XYZ123 with date:2023-10-05",
+  "Archive shipment name:Summer Delivery 2023, date:2023-10-06"
+ ],
+ "assign_shipment": [
+  "Assign shipment ID 12345 to John Doe via email.",
+  "Assign shipment ID 67890 to Jane Smith via email."
+ ],
+ "comment_on_shipment": [
+  "A shipment with ID 789234567 was received on March 12, 2024, and needs immediate attention.",
+  "A shipment with ID 789234568 was delayed at port and requires a status update."
+ ],
+ "get_refund_request": [
+  "I need to process a refund request for customer JANE123 dated 2023-09-15.\"",
+  "Please retrieve the refund request with ID REFUND456."
+ ],
+ "list_refund_requests": [
+  "Request ID: 2023-09-15-CLR-001: A customer named Alice Johnson submitted a refund request for a defective product purchased on September 14, 2023. The request is pending approval."
+ ],
+ "create_refund_request": [
+  "A customer named Elara requested a refund for a defective product purchased on July 15, 2024, and wants a full refund.",
+  "A customer named Sam filed a refund request for a missing charge on April 20, 2024, and wants a partial refund of $50."
+ ],
+ "update_refund_request": [
+  "Update the refund request for customer JON123 with a new reason: \"Payment processed successfully\".",
+  "Modify the refund status for invoice DATE20231005 to \"Approved\"."
+ ],
+ "cancel_refund_request": [
+  "User request: \"Cancel refund request for customer JN87 for late shipment, 2023-09-15.\"",
+  "User request: \"Cancel refund request for customer KL22 due to product damage, 2023-10-01."
+ ],
+ "search_refund_requests": [
+  "Search for refund requests related to the purchase of \"Galaxy Ring\" made on 2023-09-15.",
+  "Find all refund requests where the customer's name is \"Linda Taylor\" and the refund amount was $250."
+ ],
+ "export_refund_requests": [
+  "Export refund requests for March 5, 2025, as JSON.",
+  "Export refund requests for July 12, 2024, as CSV."
+ ],
+ "archive_refund_request": [
+  "User wants to archive a refund request with ID \"RD20230915-001\" to prevent it from appearing in customer lists.",
+  "User needs to archive a refund request with ID \"RD20231003-002\" to remove it from the sales team's reference database."
+ ],
+ "assign_refund_request": [
+  "Assign refund_request \"2023-09-15_XXX\" to johndoe@example.com",
+  "Assign refund_request \"2023-09-16_YYY\" to sarahlopez@example.com"
+ ],
+ "comment_on_refund_request": [
+  "A user wants to add a comment to a refund request for a customer who bought a product 3 months ago. The request ID is REF-12345.",
+  "Another user wants to add a comment to a refund request for a customer who purchased a service last week. The request ID is REF-67890."
+ ],
+ "get_product": [
+  "Retrieve the product with id \"QW3R2T5\".",
+  "Find the product named \"Silver Spoon\" from July 15, 2023."
+ ],
+ "list_products": [
+  "List the latest 5 products from the catalog, including their IDs and statuses. Date: 2023-10-05",
+  "Retrieve the status of products with IDs 'G7T8L' and 'R4F3W', sorted by newest first. Date: 2023-10-06"
+ ],
+ "create_product": [
+  "Create a new product with the ID \"EcoBottle2023\" and name \"Reusable Water Bottle\" released in Q2 2023.",
+  "Add a new product with the ID \"GreenTowel2023\" and name \"Organic Cotton Towel\" launched in March 2023."
+ ],
+ "update_product": [
+  "Update the product name to \"Wireless Echo 2\" with ID \"WD-045678\" on April 12, 2025.",
+  "Modify the price of product \"SmartSync Pro\" with ID \"PD-987654\" to $199.99 on May 3, 2025."
+ ],
+ "cancel_product": [
+  "Cancel product ID: XYZ123 with reason: Low inventory.",
+  "Cancel product name: Solar Panel Kit with reason: Excessive demand."
+ ],
+ "search_products": [
+  "Search for a product named \"Wireless Headphones X-100\" from the \"Electronics\" category released in Q3 2024.",
+  "Find all products tagged with \"Smart Home\" and released after January 1, 2024."
+ ],
+ "export_products": [
+  "Export all products created in March 2024 as CSV. ProductID: MAR2024prod123",
+  "Export products created between April 1, 2024, and April 30, 2024 as JSON. ProductID: APR2024prod456"
+ ],
+ "archive_product": [
+  "Archive product ID: XYZ123 with name \"Classic Sofa\" on 2023-09-15.",
+  "Archive product name \"Modern Lamp\" with ID \"LM456\" on 2023-10-02."
+ ],
+ "assign_product": [
+  "Assign product \"XYZ-123\" to person \"Jane Doe\" via email.",
+  "Assign product \"ABC-456\" to person \"John Smith\" on 2025-03-15."
+ ],
+ "comment_on_product": [
+  "A user wants to add a comment to product ID 2023-04-15-001 with the title \"Great quality!\" and content \"This product is amazing and well-made.\"",
+  "A user wants to add a comment to product ID 2023-04-15-002 with the title \"Poor quality!\" and content \"This product is defective and not reliable."
+ ],
+ "get_stock_item": [
+  "Retrieve the stock_item with id \"QW3R2T5\"",
+  "Get the stock_item for the date \"2023-10-15"
+ ],
+ "list_stock_items": [
+  "List all stock items for warehouse \"North Distribution Center\" with status \"In Stock\", newest first. ID: WD20230915-001",
+  "Retrieve stock items for warehouse \"South Warehouse\" that were updated after July 15, 2023. ID: WD20230915-002"
+ ],
+ "create_stock_item": [
+  "Create a new stock item for product \"Quixote Lenses\" with a quantity of 100, dated 2023-10-05.",
+  "Add a stock item for \"Spectacle Frames\" with a quantity of 250, dated 2023-10-06."
+ ],
+ "update_stock_item": [
+  "Update the \"quantity\" field of the stock item with id \"Q92T3V\" to 120, effective date \"2023-10-15\".",
+  "Modify the \"price\" field of the stock item named \"Blue Widget\" to 29.99, effective date \"2023-09-22\"."
+ ],
+ "cancel_stock_item": [
+  "Cancel stock_item ID:XYZ123 with reason: Low inventory.",
+  "Cancel stock_item ID:ABC456 with reason: Out of stock."
+ ],
+ "search_stock_items": [
+  "Search for items related to \"Q4 2023\" in the warehouse.",
+  "Item ID: WARE-2023-Q4-001"
+ ],
+ "export_stock_items": [
+  "Export all stock items created in January 2024 as CSV.",
+  "Export stock items created in April 2024 as JSON."
+ ],
+ "archive_stock_item": [
+  "Archive the stock item \"B2345\" on March 15, 2024.",
+  "Archive the stock item \"C6789\" on June 2, 2024."
+ ],
+ "assign_stock_item": [
+  "Assign stock item \"XYZ-123\" to person \"Jane Doe\" via email.",
+  "Assign stock item \"ABC-456\" to person \"John Smith\" on 2025-03-15."
+ ],
+ "comment_on_stock_item": [
+  "Add a comment to the stock item \"B3215\" regarding the delayed shipment.",
+  "Update the comment for stock item \"C789\" about the quality issue."
+ ],
+ "get_supplier": [
+  "Retrieve information about supplier XYZ-2023 with a contact address in San Francisco.",
+  "Get details for supplier ABC-2022 that supplied the latest batch of widgets."
+ ],
+ "list_suppliers": [
+  "List the latest 5 suppliers, including those with a status of \"Active\". SupplierID: SUP-12345, Date: 2023-10-05",
+  "Get a summary of all suppliers, filtered by status \"Inactive\" and sorted by newest first. SupplierID: SUP-67890, Date: 2023-09-15"
+ ],
+ "create_supplier": [
+  "Create a new supplier named \"GreenLime Supplies\" with contact details and supplier code \"SUP-2023-0456\".",
+  "Add a new supplier \"BlueWave Logistics\" with invoice number \"INV-2023-1234\" and contact information."
+ ],
+ "update_supplier": [
+  "Update supplier name to \"Green Valley Supplies\" for ID \"SUP-001234\" on 2023-09-15.",
+  "Change contact phone number to \"555-123-4567\" for supplier \"Blue Co.\" with ID \"SUP-005678\" on 2023-10-02."
+ ],
+ "cancel_supplier": [
+  "Cancel supplier ID:XYZ-123 with reason: Insufficient inventory supply.",
+  "Cancel supplier name:GreenTech Supplies with reason: Financial instability."
+ ],
+ "search_suppliers": [
+  "Search for suppliers involved in the production of smartwatches in 2022.",
+  "Supplier ID: SW2022-0045"
+ ],
+ "export_suppliers": [
+  "Export suppliers created on May 5, 2023 as CSV.",
+  "Export suppliers created after July 10, 2022 as JSON."
+ ],
+ "archive_supplier": [
+  "Archive supplier with ID \"SUP-1012\" so it no longer appears in the supplier list.",
+  "Archive supplier named \"Green Valley Farm\" on March 5, 2025."
+ ],
+ "assign_supplier": [
+  "Assign supplier \"GreenLawn\" to person \"Eva Martinez\" via email \"evamartinez@company.com\" on 2023-10-15.",
+  "Assign supplier \"BrightDyne\" to person \"Mark Wilson\" via email \"markwilson@company.com\" on 2023-11-02."
+ ],
+ "comment_on_supplier": [
+  "Add a comment to supplier \"Voyageur Inc.\" regarding their late shipment of April 5th.",
+  "Comment on supplier \"Global Metals\" for their poor quality in June 12th."
+ ],
+ "get_employee": [
+  "Retrieve the employee with ID \"ENG-2023-0456\".",
+  "Find the employee named \"Maria Lopez\" from April 2023."
+ ],
+ "list_employees": [
+  "List all employees from Q4 2023, including those on leave.",
+  "Retrieve a list of active employees who started in 2022."
+ ],
+ "create_employee": [
+  "Create an employee named Alex Thompson with the date of employment 2024-03-15.",
+  "Add a new employee called Maya Lee starting on 2024-04-02."
+ ],
+ "update_employee": [
+  "Update employee's birthdate to 1985-03-15 for John Doe",
+  "Change employee's department to Sales for Sarah Williams"
+ ],
+ "cancel_employee": [
+  "Cancel employee \"JL345\" due to health issues on 2023-09-15.",
+  "Cancel employee \"EM678\" for personal reasons on 2023-10-02."
+ ],
+ "search_employees": [
+  "Search for an employee named \"Lila Morgan\" who started in 2021.",
+  "Find the employee responsible for the project \"QuantumSync\" launched in March 2022."
+ ],
+ "export_employees": [
+  "Export employees created in May 2024 as CSV.",
+  "Export employees created in June 2024 as JSON."
+ ],
+ "archive_employee": [
+  "Archive employee \"Jenny Doe\" with ID 123456 on July 15, 2025.",
+  "Archive employee \"Mark Taylor\" with ID 789012 on March 3, 2024."
+ ],
+ "assign_employee": [
+  "Assign employee \"Eve Smith\" to person \"Johanna Doe\" via email \"johanna.doe@company.com\" on 2023-10-15.",
+  "Assign employee \"Marcus Lee\" to person \"Amina Patel\" via email \"amina.patel@company.com\" on 2023-11-02."
+ ],
+ "comment_on_employee": [
+  "Add a comment to employee \"Johanna Lee\" regarding her performance review dated 2023-10-15.",
+  "Comment on employee \"Mark Thompson\" for his recent project completion on 2023-11-02."
+ ],
+ "get_payslip": [
+  "Retrieve payslip for employee \"JACK-20230915\" on 2023-09-15.",
+  "Get payslip for employee \"MILL-20231001\" issued on 2023-10-01."
+ ],
+ "list_payslips": [
+  "List the latest 3 payslips for employee \"JDOE123\" with status \"Paid\"",
+  "Retrieve payslips for the month of April 2024 for employee \"XYZ456\" filtered by status \"Pending"
+ ],
+ "create_payslip": [
+  "Create a payslip for employee \"Jane Doe\" with ID \"EMP-12345\" for the month of April 2025, including a salary of $6000 and deductions of $500.",
+  "Generate a payslip for employee \"John Smith\" with ID \"EMP-67890\" for the month of March 2025, including a salary of $5500 and deductions of $400."
+ ],
+ "update_payslip": [
+  "Update the \"gross_pay\" field of payslip ID \"2023-09-15-001\" to $4850.",
+  "Modify the \"deductions\" field of payslip ID \"2023-10-02-002\" to include a $500 tax deduction."
+ ],
+ "cancel_payslip": [
+  "Cancel payslip for employee \"JAN-001\" due to unpaid overtime.",
+  "Cancel payslip for employee \"MAR-002\" because of incorrect payment details."
+ ],
+ "search_payslips": [
+  "Search for payslips related to \"John Doe\" issued in April 2023.",
+  "Find all payslips from the month of June 2023 related to \"Project X\"."
+ ],
+ "export_payslips": [
+  "Export payslips for January 1, 2025, to CSV.",
+  "Export payslips for March 5, 2024, to JSON."
+ ],
+ "archive_payslip": [
+  "Archive payslip for employee \"JANE DOE\" with ID 20231001-123456.",
+  "Archive payslip for employee \"MARCUS GREEN\" with ID 20231002-789012."
+ ],
+ "assign_payslip": [
+  "Assign payslip to John Doe with email notification on 2023-10-15.",
+  "Distribute payslip to Jane Smith via email on 2023-10-16."
+ ],
+ "comment_on_payslip": [
+  "Add a comment to the payslip for employee \"Johndoe\" regarding the payment for April 2023.",
+  "Update the comment on the payslip for employee \"JaneSmith\" related to the vacation pay adjustment for May 2023."
+ ],
+ "get_timesheet": [
+  "Get the timesheet for employee \"Jane Doe\" from April 5-6, 2024.",
+  "Retrieve the timesheet for employee \"Bob Smith\" on July 12, 2024."
+ ],
+ "list_timesheets": [
+  "List timesheets for employee \"JONES\" from January 1, 2024, filtered by status \"completed\".",
+  "List timesheets for employee \"SMITH\" from March 15, 2024, filtered by status \"in progress\"."
+ ],
+ "create_timesheet": [
+  "User requests: \"I need to create a timesheet for John Doe for April 5-10, 2025, with 8 hours each day.\"",
+  "ID: TS20250405-08HRS"
+ ],
+ "update_timesheet": [
+  "Update the \"hours_worked\" field for the timesheet with id \"TX20230915-001\" to 48 hours.",
+  "Modify the \"status\" field for the timesheet with id \"TX20231003-002\" to \"completed\"."
+ ],
+ "cancel_timesheet": [
+  "Cancel timesheet for John Doe on 2023-10-15 due to personal reason.",
+  "Cancel timesheet for Jane Smith on 2023-10-16 due to illness."
+ ],
+ "search_timesheets": [
+  "Search for timesheets of John Smith from April 5-10, 2024, showing shifts between 8 AM and 5 PM.",
+  "Find all timesheets where the employee's name is Linda Taylor and the work period includes a weekend shift on June 15, 2024."
+ ],
+ "export_timesheets": [
+  "Export timesheets for June 1, 2023, as JSON.",
+  "Export timesheets for July 5, 2023, as CSV."
+ ],
+ "archive_timesheet": [
+  "Archive timesheet for employee \"JW23\" on 2023-09-15.",
+  "Archive timesheet for employee \"LM47\" on 2023-10-02."
+ ],
+ "assign_timesheet": [
+  "Assign timesheet for John Doe with email submission by 5pm today. Timesheet ID: TID-20231015-001",
+  "Update timesheet for Jane Smith with additional hours logged. Timesheet ID: TID-20231015-002"
+ ],
+ "comment_on_timesheet": [
+  "A user typed: \"Add a comment to timesheet for project XYZ-001, dated 2023-10-15, regarding the delay in delivery.\"",
+  "A user typed: \"Comment on timesheet for project ABC-002, dated 2023-09-22, about the missing deadline notice."
+ ],
+ "get_meeting": [
+  "Retrieve the meeting titled \"Project Launch Discussion\" from the database. Meeting ID: MEETING123456",
+  "Find the meeting scheduled for Wednesday, April 15th, 2025, related to the new product rollout. Meeting ID: MEETING789012"
+ ],
+ "list_meetings": [
+  "List the latest 5 meetings for the team, including status updates. Meeting IDs: MEETING123, MEETING456, MEETING789, MEETING101, MEETING124",
+  "Retrieve meeting details for status \"Completed\" from the last week. Meeting IDs: MEETING235, MEETING347, MEETING568, MEETING679, MEETING890"
+ ],
+ "create_meeting": [
+  "Create a meeting for the Product Launch Workshop on April 5th, 2024, with participants John Doe and Jane Smith.",
+  "Schedule a review session for the Q4 budget plan with the finance team, scheduled for March 15th, 2024."
+ ],
+ "update_meeting": [
+  "Update meeting \"XYZ123\" with new location \"Conference Room 4\" and updated time \"14:00-15:00\".",
+  "Modify the status of meeting \"JAN2025\" to \"Cancelled\" and add note \"Technical issues encountered\"."
+ ],
+ "cancel_meeting": [
+  "Cancel meeting ID:ABC123 with reason: \"Unexpected scheduling conflict",
+  "Cancel meeting DATE20231015 with reason: \"Requesting participant substitution"
+ ],
+ "search_meetings": [
+  "Search for all meetings held in April 2024 related to project X.",
+  "MeetingID: APR2024X-001"
+ ],
+ "export_meetings": [
+  "Export all meetings from March 5, 2024, as JSON.",
+  "Export meetings created in April 2024 as CSV."
+ ],
+ "archive_meeting": [
+  "Archive the meeting titled \"Q4 Strategy Review\" held on April 5, 2024.",
+  "Archive the meeting named \"Client Launch Preparation\" scheduled for June 10, 2024."
+ ],
+ "assign_meeting": [
+  "Assign a meeting with Jane Doe for Monday, 10 AM, using the meeting ID \"MEET123456\".",
+  "Schedule a lunch meeting with John Smith for Wednesday, 2 PM, using the meeting ID \"MEET789012\"."
+ ],
+ "comment_on_meeting": [
+  "A meeting titled \"Project Launch Review\" was held on 2023-10-15, and a comment should be added regarding the timeline adjustments.",
+  "A meeting titled \"Q4 Strategy Discussion\" was held on 2023-10-12, and a comment should be added about the budget allocation."
+ ],
+ "get_calendar_event": [
+  "GET calendar_event/2023-10-15T14:30:00Z",
+  "GET calendar_event/2023-10-16T09:15:00EST"
+ ],
+ "list_calendar_events": [
+  "List calendar events for user \"JennySmith\" status \"confirmed\" newest first, including event ID \"20231015-14:30:00\"",
+  "Retrieve calendar events for user \"AlexandraLee\" status \"pending\" newest first, including event ID \"20231016-09:15:00"
+ ],
+ "create_calendar_event": [
+  "Create a calendar event for John Doe's birthday on March 5, 2025, at 3:00 PM, with the title \"Birthday Celebration\" and description \"Family gathering\".",
+  "Schedule a meeting between Sarah Lee and Alex Chen on April 10, 2025, at 2:00 PM, titled \"Project Review\", with the description \"Discuss upcoming project milestones\"."
+ ],
+ "update_calendar_event": [
+  "Update the start time of the meeting scheduled for April 5, 2024, to 10:00 AM.",
+  "Change the location of the workshop scheduled for June 10, 2024, to Conference Hall 3."
+ ],
+ "cancel_calendar_event": [
+  "Cancel the meeting scheduled for March 5, 2025, due to personal obligations.",
+  "Cancel the workshop on April 10, 2025, because of a last-minute change in schedule."
+ ],
+ "search_calendar_events": [
+  "Search for calendar events scheduled for April 5, 2024, related to project planning.",
+  "Find all events involving the team meeting on June 10, 2024."
+ ],
+ "export_calendar_events": [
+  "Export all calendar events created in July 2023 as CSV. EventID: 20230701-07-01-001, EventName: Project Launch Meeting, Location: Conference Hall, Date: 2023-07-01T14:00:00Z",
+  "Export calendar events created in August 2023 as JSON. EventID: 20230801-08-01-001, EventName: Product Release Party, Location: Event Venue, Date: 2023-08-01T20:30:00Z"
+ ],
+ "archive_calendar_event": [
+  "Archive the meeting scheduled for March 5, 2025, under the project \"Project X\".",
+  "Remove the event titled \"Quarterly Review\" from the calendar archive."
+ ],
+ "assign_calendar_event": [
+  "Assign calendar event \"Project Review - 2023-10-15\" to Sarah via email.",
+  "Schedule meeting \"Q3 Strategy Discussion\" for November 5, 2023, with John."
+ ],
+ "comment_on_calendar_event": [
+  "Add a comment to calendar event \"Project Launch Meeting - 2024-03-15\" regarding the new product launch timeline.",
+  "Update the comment for calendar event \"Q4 Sales Targets - 2024-04-01\" with the latest sales figures."
+ ],
+ "get_document": [
+  "Retrieve the design specification for the new engine model from Q3 2024.",
+  "GET_DOCUMENT(id=\"ENG-2024-Q3-DS-001\")"
+ ],
+ "list_documents": [
+  "List the latest 5 documents related to project X, including their status and date created. Document IDs: DOC-12345, DOC-67890, DOC-90123, DOC-45678, DOC-56789",
+  "Retrieve all documents from the engineering team, filtered by status \"approved\" and date between July 1, 2023, and July 31, 2023. Document IDs: DOC-12345, DOC-67890, DOC-90123, DOC-45678, DOC-56789"
+ ],
+ "create_document": [
+  "Create a technical specification document for the new battery pack, dated April 5, 2025, with the ID BP-2025-0405.",
+  "Draft a maintenance plan for the HVAC system, including all necessary safety procedures, dated June 10, 2025, with the ID HP-2025-0610."
+ ],
+ "update_document": [
+  "Update the \"release_date\" field of document ID \"RD2023-0456 with title \"Quantum Leap\" to April 15, 2023.",
+  "Change the \"status\" field of document ID \"OD2023-0789 with title \"Solar System\" to \"in progress\" on July 22, 2023."
+ ],
+ "cancel_document": [
+  "Cancel document ID:ENG-1234 with reason: \"Device not available for testing.\"",
+  "Cancel document ID:ENG-5678 with reason: \"Requesting department has changed its policy."
+ ],
+ "search_documents": [
+  "Search for the technical specification for the new battery pack design from Q3 2024.",
+  "Find all documents related to the deployment of the IoT sensors in the manufacturing facility from June 2023."
+ ],
+ "export_documents": [
+  "Export all documents created in January 2024 as CSV. DocID: J20240101",
+  "Export the documents from February 1, 2024, related to project X. DocID: X20240201"
+ ],
+ "archive_document": [
+  "Archive \"Project Q4202_report.pdf\" so it no longer appears in the client list.",
+  "Archive \"Client_Sales_2023Q3.xlsx\" to prevent it from showing in the vendor directory."
+ ],
+ "assign_document": [
+  "Assign the document \"QWERTY123.pdf\" to Sarah Williams via email. Request ID: DOC20231015-001",
+  "Assign the document \"XYZABC456.docx\" to James Taylor via email. Request ID: DOC20231015-002"
+ ],
+ "comment_on_document": [
+  "Add a comment to the document regarding the project timeline update from July 5th.",
+  "Add a comment to the document explaining the new process for handling customer inquiries."
+ ],
+ "get_contract": [
+  "Retrieve the contract signed between \"Green Valley Innovations\" and \"SolarEdge Inc.\" on 2023-09-15.",
+  "Find the contract with the id \"EV34567890\" that was finalized on 2023-11-02."
+ ],
+ "list_contracts": [
+  "List all contracts signed in Q3 2024, filtered by status \"active\"",
+  "Show the latest 5 contracts signed in December 2023, including their partner names"
+ ],
+ "create_contract": [
+  "Create a contract for XYZ Corp dated April 5, 2024, regarding the sale of 100 units of Product A.",
+  "Draft a contract between John Doe and Jane Smith for the provision of services starting June 1, 2024."
+ ],
+ "update_contract": [
+  "Update the \"terms_of_use\" field of contract \"2023-09-15-TermSheet\" to \"https://newterms.example.com\"",
+  "Modify the \"delivery_method\" field of contract \"2023-10-02-ShipNow\" to \"ground_shipping"
+ ],
+ "cancel_contract": [
+  "Cancel contract ID:TX-2023-Q4-001 with reason: Financial constraints.",
+  "Cancel contract ID:TX-2023-Q4-002 with reason: Operational efficiency."
+ ],
+ "search_contracts": [
+  "Search for all contracts signed in Q3 2024 related to project X.",
+  "CONTRACTS-2024-Q3-PROJECT-X"
+ ],
+ "export_contracts": [
+  "Export contracts created on 2023-09-15 as CSV.",
+  "Export contracts created in Q3 2023 as JSON."
+ ],
+ "archive_contract": [
+  "Archive contract ID:WXYZ123 with name \"Sample Agreement\" on 2023-09-15",
+  "Archive contract name \"New Partnership\" dated 2023-10-01"
+ ],
+ "assign_contract": [
+  "Assign contract \"E2023-Q4-01\" to Sarah Johnson via email.",
+  "Assign contract \"F2023-MY-02\" to Michael Lee via email."
+ ],
+ "comment_on_contract": [
+  "Add a comment to contract ID:XYZ123 regarding the delivery schedule delay.",
+  "Update contract comment for date 2024-03-15 with additional details about the payment terms."
+ ],
+ "get_lead": [
+  "GET LEAD BY ID: \"F2023-04-15-LEAD-001\"",
+  "GET LEAD BY ID: \"G2023-04-16-LEAD-002"
+ ],
+ "list_leads": [
+  "List leads from April 5th, status: potential, newest first",
+  "List leads from July 12th, status: interested, newest first"
+ ],
+ "create_lead": [
+  "Create a lead for the product launch event on April 5, 2025, with the name \"Elena Martinez\" and contact information \"elena.martinez@company.com\".",
+  "Create a lead for the new service launch in October 2024, with the name \"James Wilson\" and contact information \"james.wilson@company.com\"."
+ ],
+ "update_lead": [
+  "Update lead \"E32F4G\" with new contact information: \"john.doe@domain.com\" and \"555-1234\".",
+  "Modify lead \"L98VXZ\" to reflect the latest payment status: \"Paid - 2023-10-15\"."
+ ],
+ "cancel_lead": [
+  "Cancel lead ID:WXYZ123 with reason: High conversion risk.",
+  "Cancel lead ID:ABC456 with reason: Customer no longer interested."
+ ],
+ "search_leads": [
+  "Search for leads related to the launch of a new product in Q2 2024.",
+  "Lead ID: L2024Q2NEWPROD"
+ ],
+ "export_leads": [
+  "Export leads created on 2023-10-01 as CSV.",
+  "Export leads created between 2023-09-01 and 2023-10-01 as JSON."
+ ],
+ "archive_lead": [
+  "Archive lead ID:WXYZ123 with name \"Jane Doe\" on 2023-04-15",
+  "Archive lead ID:ABC456 with name \"John Smith\" on 2023-04-16"
+ ],
+ "assign_lead": [
+  "Assign lead \"E92X3Y4\" to John Smith via email.",
+  "Assign lead \"F5G7B9\" to Maria Lopez via email."
+ ],
+ "comment_on_lead": [
+  "Add a comment to lead ID:2023-04-15-CL-001 regarding the recent update to the product specifications.",
+  "Update lead status to \"In Progress\" for lead ID:2023-04-16-LE-002 with the note about the delayed delivery timeline."
+ ],
+ "get_campaign": [
+  "Retrieve the campaign with id \"QWERTY1234\" for the month of April 2025.",
+  "Get the campaign named \"Summer Promotion\" from June 2024."
+ ],
+ "list_campaigns": [
+  "List the latest 5 campaigns for the month of April 2024, filtered by status \"completed\".",
+  "CAMPAIGN_ID: APR24-001, STATUS: COMPLETED"
+ ],
+ "create_campaign": [
+  "Create a marketing campaign for the \"Spring Sales\" event starting April 15th, targeting customers aged 18-35, with a focus on social media outreach. Campaign ID: SPRING2025-001."
+ ],
+ "update_campaign": [
+  "Update campaign \"Spring2024Ad\" with new budget of $25000 and deadline of April 15, 2024.",
+  "Modify campaign \"Summer2024Promo\" to include a new target audience of 18-34 years old."
+ ],
+ "cancel_campaign": [
+  "Cancel campaign ID:XYZ123 with reason: High costs.",
+  "Cancel campaign ID:ABC456 with reason: Low engagement."
+ ],
+ "search_campaigns": [
+  "Search for the campaign titled \"Summer Sales Drive\" launched on April 15, 2024.",
+  "Find all campaigns related to the product line \"Electronics\" launched in the last quarter."
+ ],
+ "export_campaigns": [
+  "Export campaigns created on April 5, 2023 as CSV.",
+  "Export campaigns created after June 10, 2022 as JSON."
+ ],
+ "archive_campaign": [
+  "Archive the \"SummerSales2023\" campaign on July 15th.",
+  "Archive the \"WinterPromo2023\" campaign on February 20th."
+ ],
+ "assign_campaign": [
+  "Assign campaign \"SummerSale2023\" to person \"JaneDoe\" via email.",
+  "Assign campaign \"WinterPromo2023\" to person \"JohnSmith\" via email."
+ ],
+ "comment_on_campaign": [
+  "Add a comment to campaign ID:2023-04-01-abc123 regarding the performance of the \"Summer Sale\" campaign.",
+  "Comment on the effectiveness of the \"Winter Special\" campaign, including a note about customer engagement metrics."
+ ],
+ "get_subscription": [
+  "Get the subscription for customer \"Johndoe123\" with plan \"MonthlyBasic2023\".",
+  "Retrieve the subscription for user \"LindaSmith456\" active in April 2024."
+ ],
+ "list_subscriptions": [
+  "List subscriptions for customer \"AliceSmith\" status \"active\"",
+  "List subscriptions for customer \"BobJones\" status \"cancelled"
+ ],
+ "create_subscription": [
+  "Create a subscription for user \"JACK23\" with plan \"MONTHLY_PLAN_A\" starting on 2023-09-15.",
+  "Create a subscription for user \"LISA45\" with plan \"YEARLY_PLAN_B\" starting on 2023-10-20."
+ ],
+ "update_subscription": [
+  "Update the subscription name to \"Green Valley Solutions\" for the subscription with id 2023-04-15-001.",
+  "Change the payment method to \"PayPal\" for the subscription with id 2023-04-15-002."
+ ],
+ "cancel_subscription": [
+  "Cancel subscription for user \"Johanna Smith\" with reason \"Health reason\" and date 2023-10-15",
+  "Cancel subscription for user \"Mark Johnson\" with reason \"Job change\" and date 2023-11-02"
+ ],
+ "search_subscriptions": [
+  "Search for subscriptions related to \"cloud storage\" starting December 1, 2023.",
+  "Find all subscriptions that include \"premium\" and were active before March 15, 2024."
+ ],
+ "export_subscriptions": [
+  "Export all subscriptions created in March 2024 as CSV.",
+  "Export subscriptions created in July 2023 as JSON."
+ ],
+ "archive_subscription": [
+  "Archive the subscription for user \"johndoe123\" with ID \"sub123456\" as of July 15, 2024.",
+  "Archive the subscription for user \"marysmith789\" with ID \"sub777888\" as of August 2, 2024."
+ ],
+ "assign_subscription": [
+  "Assign subscription to Emily Johnson with email confirmation on 2023-10-15",
+  "Assign subscription to David Lee via email on 2023-10-16"
+ ],
+ "comment_on_subscription": [
+  "Add a comment to subscription ID:XYZ123, stating that the payment was processed successfully.",
+  "Add a comment to subscription ID:ABC456, noting that the service was upgraded as requested."
+ ],
+ "get_payment": [
+  "Retrieve payment with id \"QWERTY1234\"",
+  "Get payment for customer \"Jane Doe\" dated 2023-09-15"
+ ],
+ "list_payments": [
+  "List all payments made in January 2024, filtered by status \"Completed\".",
+  "PAY20240101-001"
+ ],
+ "create_payment": [
+  "User requests to create a payment for order ID \"XYZ123\" with a value of $150.00, dated 2023-10-15.",
+  "User requests to create a payment for order ID \"ABC456\" with a value of $200.00, dated 2023-11-02."
+ ],
+ "update_payment": [
+  "Update payment ID 2023-09-15, payment method to \"Credit Card\"",
+  "Modify payment name to \"New Payment Plan\" for invoice 2023-10-01"
+ ],
+ "cancel_payment": [
+  "Cancel payment for order 2023-09-15_abc123 with reason \"Customer requested refund\".",
+  "Cancel payment for customer Jane Doe, order ID 2023-10-01_janedoe, due to billing dispute."
+ ],
+ "search_payments": [
+  "Search for all payments made by \"Jane Smith\" in the last 30 days. PaymentID: PAY20231015-001",
+  "Find any payments related to the product \"XYZ Widget\" from June 1, 2023. PaymentID: PAY20230615-002"
+ ],
+ "export_payments": [
+  "Export all payments made in January 2025 as CSV.",
+  "Export payments from April 1, 2024, to June 30, 2024, as JSON."
+ ],
+ "archive_payment": [
+  "Archive payment ID:XYZ123 for customer John Doe on 2023-09-15.",
+  "Archive payment ID:ABC456 for customer Jane Smith on 2023-10-01."
+ ],
+ "assign_payment": [
+  "Assign payment to John Doe via email with reference ID 2023-09-15-001",
+  "Assign payment to Jane Smith via email with reference ID 2023-09-15-002"
+ ],
+ "comment_on_payment": [
+  "A customer paid $250 for a service on April 5th, and wants to add a comment about the quality of the work.",
+  "comment_on_payment: customer_001, service_001, payment_001"
+ ],
+ "get_coupon": [
+  "Retrieve the coupon with ID \"QWERTY1234\" for the customer \"Alice Johnson\" on 2023-09-15.",
+  "Get the coupon for the product \"Laptop Pro\" issued to \"Bob Brown\" on 2023-09-16."
+ ],
+ "list_coupons": [
+  "List all active coupons from April 2024, including their expiration dates and discount amounts.",
+  "Coupon IDs: APR24-001, APR24-002"
+ ],
+ "create_coupon": [
+  "Create a coupon for product \"Laptop X\" with code \"LX2023\" valid for 30 days.",
+  "Issue a coupon for service \"Cloud Support\" with code \"CS2023\" expiring on 2024-03-15."
+ ],
+ "update_coupon": [
+  "Update the expiration date of the \"SummerSale2024\" coupon to 2025-06-30.",
+  "Change the discount percentage of the \"TechBucks2024\" coupon to 15%."
+ ],
+ "cancel_coupon": [
+  "User request: Cancel coupon EXP-2023-0412 for invalid reason.",
+  "User request: Cancel coupon DEV-2023-0515 for incorrect usage."
+ ],
+ "search_coupons": [
+  "Search for the coupon with ID \"2023-09-15-XYZ\" to check its validity.",
+  "Find all coupons issued between March 1, 2023, and April 1, 2023."
+ ],
+ "export_coupons": [
+  "Export all coupons created on July 15, 2025 as CSV.",
+  "Export coupons created between August 1, 2024, and August 15, 2024, as JSON."
+ ],
+ "archive_coupon": [
+  "Archive coupon ID:ABC123 with name \"Summer Sale Discount\" to remove from customer lists.",
+  "Archive coupon dated 2023-10-15 named \"Winter Special\" to prevent future listings."
+ ],
+ "assign_coupon": [
+  "Assign coupon CODE-2023-045 to user JAKE with email notification.",
+  "Assign coupon DATE-2023-051 to user LISA via email."
+ ],
+ "comment_on_coupon": [
+  "Add a comment to the coupon for customer support: \"Please resolve the payment issue for customer john_doe_2023-04-15.\"",
+  "Add a comment to the coupon for customer service: \"Update the expiration date for coupon xyz_2023-04-16 to 2024-04-16."
+ ],
+ "get_review": [
+  "Get the review with id \"2023-04-15-review-123\"",
+  "Retrieve the review for the product \"SmartPhonePro\" from March 2023"
+ ],
+ "list_reviews": [
+  "List the latest 5 reviews for product XYZ-2023Q2, including status and rating.",
+  "Retrieve reviews from July 2023 for item ABC-2023-04-15, filtered by \"positive\" rating."
+ ],
+ "create_review": [
+  "Create a review for product \"EcoBelt-200\" with rating 5, written by \"GreenLifestyle\" on 2023-10-15.",
+  "Create a review for product \"SolarChargePlus\" with rating 4, written by \"EnergySaver\" on 2023-11-02."
+ ],
+ "update_review": [
+  "Update the \"rating\" field of review ID 2023-04-15-001 to 4.",
+  "Change the \"comment\" field of review name \"Luna\" to \"This product is amazing!\" with ID 2023-04-16-002."
+ ],
+ "cancel_review": [
+  "Cancel review for product \"XYZ-2023-09-15\" with reason \"Customer requested cancellation due to personal reasons\".",
+  "Cancel review for product \"ABC-2023-08-22\" with reason \"Product was not received by customer\"."
+ ],
+ "search_reviews": [
+  "Search for reviews from July 2023 related to the \"QuantumSync Pro 2000\" device.",
+  "Find recent customer feedback on the \"EcoCharge 3000\" model from December 2022."
+ ],
+ "export_reviews": [
+  "Export all reviews from January 1, 2025, as JSON.",
+  "Export reviews created in March 2024 as CSV."
+ ],
+ "archive_review": [
+  "Archive review ID:TX2023R123 for user \"Jane Doe\" with date \"2023-10-15\".",
+  "Archive review ID:RX2023E456 for user \"John Smith\" with date \"2023-09-22\"."
+ ],
+ "assign_review": [
+  "Assign review for user \"Alice Johnson\" with email \"alice.johnson@example.com\" to review \"Project Q4201\" by 10 AM EST.",
+  "Assign review for user \"Bob Smith\" with email \"bob.smith@company.com\" to review \"Product Launch 2023\" by 2 PM PST."
+ ],
+ "comment_on_review": [
+  "A review for the product \"SolarBlight 2023 Edition\" was posted, and the operations assistant should comment on the feedback regarding the shipping timeline.",
+  "A review for the service \"CloudSync Pro 2023 Q1\" received a negative comment about the customer support response time, and the operations assistant should add a comment addressing the concern."
+ ],
+ "get_warehouse": [
+  "Retrieve the warehouse located at 456 Main Street with the id \"WL456-2023\".",
+  "Find the warehouse that was established in July 2022 and is named \"Green Valley Storage\"."
+ ],
+ "list_warehouses": [
+  "List the latest warehouses with status \"active\"",
+  "ID: WAREHOUSE_20231015_0930"
+ ],
+ "create_warehouse": [
+  "Create a warehouse named \"Northwest Distribution Hub\" with a capacity of 1000 units and located in Seattle, WA, dated 2023-10-15.",
+  "Create a warehouse named \"East Coast Storage Facility\" with a capacity of 1500 units and located in Boston, MA, dated 2023-09-20."
+ ],
+ "update_warehouse": [
+  "Update the warehouse name to \"Green Valley Distribution Center\" for the warehouse with ID 42789.",
+  "Change the inventory level of the warehouse named \"Northwest Supply\" to 1425 on 2023-10-15."
+ ],
+ "cancel_warehouse": [
+  "Cancel warehouse ID:XYZ123 with reason: Low inventory levels.",
+  "Cancel warehouse NAME:StorageHub with reason: Unneeded space."
+ ],
+ "search_warehouses": [
+  "Search for all warehouses with the date \"2023-10-05\" and containing the keyword \"inventory\".",
+  "WarehouseID: WSH20231005INV"
+ ],
+ "export_warehouses": [
+  "Export all warehouses created in January 2024 as CSV.",
+  "Export the warehouse named 'Warehouse Alpha' from March 2024 as JSON."
+ ],
+ "archive_warehouse": [
+  "Archive warehouse \"Project X-2023\" on 2023-10-15",
+  "Archive warehouse \"Inventory Hub\" on 2023-09-22"
+ ],
+ "assign_warehouse": [
+  "Assign warehouse \"North Distribution Center\" to person \"Jenny Smith\" with email \"jenny.smith@company.com\" on 2023-10-15.",
+  "Assign warehouse \"South Storage Facility\" to person \"David Lee\" with email \"david.lee@company.com\" on 2023-10-16."
+ ],
+ "comment_on_warehouse": [
+  "Add a comment to warehouse \"E-12\" regarding the delay in inventory replenishment, dated 2023-10-15.",
+  "Comment on the warehouse \"F-9\" about the need for additional storage space, dated 2023-11-02."
+ ],
+ "get_vehicle": [
+  "Retrieve the vehicle with ID \"VLD-2023-0045\".",
+  "Get the delivery van named \"Blue Titan\" from July 2023."
+ ],
+ "list_vehicles": [
+  "List all delivery vans that are currently operational, including their vehicle IDs and latest arrival dates.",
+  "Vehicle IDs: VLD-9872, VLD-9873"
+ ],
+ "create_vehicle": [
+  "Create a delivery van with model \"DLC-789\" assigned to delivery route \"EAST-23\" on date \"2023-10-15\".",
+  "Assign vehicle \"VAN-421\" to warehouse \"WRS-10\" and set its operational status to \"active\" on date \"2023-11-05\"."
+ ],
+ "update_vehicle": [
+  "Update the vehicle model to \"Tesla Model 3\" for the vehicle with ID \"V123456789\" on April 5, 2024.",
+  "Change the vehicle license plate to \"NY123456\" for the vehicle with ID \"V987654321\" on March 15, 2024."
+ ],
+ "cancel_vehicle": [
+  "User requested to cancel vehicle ID 2023-04-15 with reason \"equipment malfunction\".",
+  "User requested to cancel vehicle ID 2023-04-16 with reason \"driver not available\"."
+ ],
+ "search_vehicles": [
+  "Search for a delivery van with license plate \"XYZ-1234\" and registered in March 2022.",
+  "Find a vehicle named \"Blue Express\" that was last serviced in July 2023."
+ ],
+ "export_vehicles": [
+  "Export vehicles created on July 15, 2023 as CSV.",
+  "Export vehicles created in December 2022 as JSON."
+ ],
+ "archive_vehicle": [
+  "Archive vehicle ID: TX45678 with name \"Blue Lightning\" on 2023-09-15",
+  "Archive vehicle ID: LA98765 with name \"Green Express\" on 2023-10-02"
+ ],
+ "assign_vehicle": [
+  "Assign vehicle ID 9872 to person \"Elena Martinez\" via email.",
+  "Assign vehicle DATE_20231015 to person \"James Wilson\" via email."
+ ],
+ "comment_on_vehicle": [
+  "Add a comment to vehicle ID:2023-04-15, titled \"Good condition, needs minor repairs.\"",
+  "Add a comment to vehicle ID:2023-04-16, titled \"Excellent, no issues reported."
+ ],
+ "get_route": [
+  "Retrieve the route for delivery ID 7F3R9L.",
+  "Get the route for the delivery scheduled on March 15, 2025."
+ ],
+ "list_routes": [
+  "List the latest 5 routes for delivery scheduled today. RouteIDs: DR1234, DR5678, DR9101, DR1122, DR1456",
+  "Show the status of routes from last week. RouteIDs: RW2023, RW2024, RW2025, RW2026, RW2027"
+ ],
+ "create_route": [
+  "Create a route for delivery of 100 units of product A to customer B, scheduled for Monday, 15th March 2025. Route ID: RD20250315A1",
+  "Plan a route for delivery of 200 units of product C to customer D, scheduled for Tuesday, 16th March 2025. Route ID: RD20250316C1"
+ ],
+ "update_route": [
+  "Update the route name to \"New Route Alpha\" for the route with ID \"RTH-2023-0456\".",
+  "Modify the route description to \"High-speed access to downtown\" for the route with ID \"RTH-2023-0789\"."
+ ],
+ "cancel_route": [
+  "Cancel route ID:WD4567 with reason: Delivery conflict.",
+  "Cancel route ID:XL8923 with reason: Vehicle maintenance."
+ ],
+ "search_routes": [
+  "Search for routes involving delivery date 2023-10-15 and route name \"Greenway Delivery Route 3\"",
+  "Find all routes that include the stop \"Central Park\" and were scheduled for the week of 2023-11-01"
+ ],
+ "export_routes": [
+  "Export all routes created in May 2023 as CSV.",
+  "Export routes created in July 2023 as JSON."
+ ],
+ "archive_route": [
+  "Archive the route \"Blue Sky Express\" on 2023-09-15.",
+  "Archive the route \"Golden Route\" on 2023-09-16."
+ ],
+ "assign_route": [
+  "Assign route \"EAST-2023-09-15\" to John Smith via email.",
+  "Assign route \"WEST-2023-09-16\" to Jane Doe via email."
+ ],
+ "comment_on_route": [
+  "Add a comment to route ID 2023-09-15-RC123 regarding maintenance work scheduled for Monday, October 1st.",
+  "Update comment on route name \"Main Street Delivery Route\" with a note about traffic delays expected during peak hours."
+ ],
+ "get_incident": [
+  "Retrieve the incident with id \"2023-09-15-INC-001\"",
+  "Find the incident named \"Database Outage on Sep 14"
+ ],
+ "list_incidents": [
+  "List all incidents from April 2023, including status updates. Incidents: 2023-04-01, 2023-04-12",
+  "Retrieve incidents related to the \"database outage\" event, filtered by status as \"resolved\". Incidents: 2023-04-08, 2023-04-15"
+ ],
+ "create_incident": [
+  "Create an incident for the production system affected by the bug fix in the morning release, with a status of \"In Progress\" and a priority of \"High\". Incident ID: INC-20231015-001.",
+  "Record an incident related to the outage during the evening update, with a status of \"Closed\" and a priority of \"Medium\". Incident ID: INC-20231015-002."
+ ],
+ "update_incident": [
+  "Update the \"status\" field of incident ID 2023-09-15T14:30:00Z to \"closed\"",
+  "Change the \"priority\" field of incident name \"Project Alpha\" to \"high"
+ ],
+ "cancel_incident": [
+  "Cancel incident ID:TX20230915-0812 with reason: \"System maintenance required due to unexpected high traffic.\"",
+  "Cancel incident ID:RX20231003-1430 with reason: \"Outage resolved successfully, no further action needed."
+ ],
+ "search_incidents": [
+  "Search for incidents related to \"server D23456789\" occurring between April 5, 2023, and April 10, 2023.",
+  "Find all incidents involving the \"database schema change\" event on July 12, 2023."
+ ],
+ "export_incidents": [
+  "Export all incidents created in January 2024 as CSV. IncId: JAN2024INC001",
+  "Export incidents created between March 1, 2024, and March 31, 2024 as JSON. IncId: MAR2024INC002"
+ ],
+ "archive_incident": [
+  "Archive incident ID:WXYZ123 with name \"Customer Complaints\" dated 2023-10-15.",
+  "Archive incident ID:ABC456 with name \"System Downtime\" dated 2023-09-22."
+ ],
+ "assign_incident": [
+  "Assign incident \"XYZ-123\" to John Doe via email.",
+  "Assign incident \"ABC-456\" to Jane Smith via email."
+ ],
+ "comment_on_incident": [
+  "A user typed: \"Add a comment to incident ID 2023-04-15-0012 about the delayed shipment.\"",
+  "A user typed: \"Comment on incident name 'Shipping Delays - April 2023' regarding the warehouse issue."
+ ],
+ "get_deployment": [
+  "Retrieve the deployment with id \"2023-04-15-dev-release\".",
+  "Get the deployment for the project \"GreenProject\" from March 2023."
+ ],
+ "list_deployments": [
+  "List the latest deployments for the \"user_interface\" project, including status details. Deployment ID: D2023-09-15-1234",
+  "Show all deployments that were successfully deployed within the last 24 hours. Deployment ID: D2023-09-14-5678"
+ ],
+ "create_deployment": [
+  "Create a deployment for the \"GreenLake-2023-Q2\" project with the release \"v1.2.3\" and include the \"user_authentication\" feature.",
+  "Deploy the \"SpringCloud-2023-March\" application with the release \"v2.1.0\" and add the \"realtime_data_processing\" module."
+ ],
+ "update_deployment": [
+  "Update the deployment status to \"in progress\" for the deployment \"D001-2023-Q2-DEV\".",
+  "Modify the environment of the deployment \"D002-2023-Q3-TEST\" to \"production\"."
+ ],
+ "cancel_deployment": [
+  "Cancel deployment ID:XYZ-123 with reason: \"Insufficient resources\".",
+  "Cancel deployment ID:ABC-456 with reason: \"Customer feedback indicates issues with performance\"."
+ ],
+ "search_deployments": [
+  "Search for deployments released in Q2 2024 related to user interface improvements.",
+  "Find all deployments involving the \"secure-login\" feature released before July 15, 2024."
+ ],
+ "export_deployments": [
+  "Export all deployments created on July 15, 2023 as CSV.",
+  "Export deployments from August 1, 2023, to August 15, 2023 as JSON."
+ ],
+ "archive_deployment": [
+  "Archive deployment \"XYZ-2023-Q4-DEV-01\" so it no longer appears in the deployment lists.",
+  "Archive deployment \"ABC-2023-MAY-TEST-02\" to remove it from the active deployment tracking."
+ ],
+ "assign_deployment": [
+  "Assign deployment for user \"johndoe\" with email \"johndoe@example.com\" to person \"alice\" on 2023-10-05.",
+  "Assign deployment for user \"jane_smith\" with email \"jane.smith@domain.com\" to person \"bob\" on 2023-10-06."
+ ],
+ "comment_on_deployment": [
+  "A user wants to add a comment to the deployment of the \"Summer2024\" release on July 15th.",
+  "Comment on deployment: Summer2024-2024-07-15-Comment-1"
+ ],
+ "get_repository": [
+  "Retrieve the repository for project \"XYZ-2023-Q1\"",
+  "Get the source code repository for the project \"DevOps-2023-09"
+ ],
+ "list_repositorys": [
+  "List the latest repositories status: open, status: open, created_after: 2023-01-01",
+  "Show repository details for repository_id: XYZ123, status: closed"
+ ],
+ "create_repository": [
+  "Create a new repository for the project \"MyProject2023\" with the initial branch \"main\" and a description \"Initial repository for MyProject2023\".",
+  "Set up a new repository for the product \"WidgetV3\" with the branch \"develop\" and a description \"Development branch for WidgetV3\"."
+ ],
+ "update_repository": [
+  "Update the \"last_updated\" field of the repository \"ProjectX-2023-Q3\" to \"2023-10-15\".",
+  "Change the \"description\" field of the repository \"ProductY-2023-Q4\" to \"New product launch with enhanced features\"."
+ ],
+ "cancel_repository": [
+  "Cancel repository \"proj-01-qa\" with reason \"Testing complete\"",
+  "Cancel repository \"feat-02-dev\" with reason \"No longer needed"
+ ],
+ "search_repositorys": [
+  "Search for a repository containing the word \"database\" in the last 30 days. RepoID: DB_20231015_001",
+  "Find a repository with the name \"ECommerceSystem\" from February 2023. RepoID: ECS_20230210_002"
+ ],
+ "export_repositorys": [
+  "Export all repositories created in April 2023 as CSV. RepoId: APR2023REPO001",
+  "Export repositories created between May 1, 2023, and May 31, 2023 as JSON. RepoId: MAY2023REPO002"
+ ],
+ "archive_repository": [
+  "Archive repository \"MyProject-2023\" so it no longer appears in the public list.",
+  "Archive repository \"UserFeedback-2023-04\" to remove it from the directory listings."
+ ],
+ "assign_repository": [
+  "Assign repository \"ProjectX-2023\" to user \"jane.doe@company.com\" by 2023-10-15.",
+  "Assign repository \"DataWarehouse-2023\" to user \"john.smith@company.com\" by 2023-11-01."
+ ],
+ "comment_on_repository": [
+  "Add a comment to repository \"MyProject\" regarding the new feature implementation in the \"v1.2.3\" release.",
+  "Comment on the code changes in the \"users\" repository for the \"2023-10-15\" update."
+ ],
+ "get_build": [
+  "Get the build for project \"MyProject\" with id \"20231015-123456\"",
+  "Retrieve the build for repository \"SampleRepo\" with id \"20231015-789012"
+ ],
+ "list_builds": [
+  "List the latest 5 builds for repository \"myrepo-2023\" filtered by status \"success",
+  "Show builds from April 5, 2023, for project \"project-2023\" excluding any failed builds"
+ ],
+ "create_build": [
+  "Create a build for repository \"proj123\" with name \"build_456\" and date \"2023-10-05\".",
+  "Create a build for repository \"repo789\" with name \"build_777\" and date \"2023-10-06\"."
+ ],
+ "update_build": [
+  "Update the build status to \"in progress\" for build_id=2023-09-15T14:30:00Z.",
+  "Change the deployment environment to \"staging\" for build_id=2023-09-15T14:35:00Z."
+ ],
+ "cancel_build": [
+  "Cancel build ID:5f3a7c9b with reason: \"Insufficient resources\"",
+  "Cancel build ID:8e4d6f22 with reason: \"Testing complete"
+ ],
+ "search_builds": [
+  "Search for all builds created in Q1 2024 related to the \"security-patch\" repository.",
+  "Build ID: SEC2024Q1-001"
+ ],
+ "export_builds": [
+  "Export all builds from March 5, 2024, as JSON.",
+  "Export builds created in April 2024 as CSV."
+ ],
+ "archive_build": [
+  "Archive the build with ID 20231015-qr87v9 to remove it from the release list.",
+  "Archive the build named \"Summer Release 2023\" with timestamp 20230922-kl3x4z to prevent future visibility."
+ ],
+ "assign_build": [
+  "Assign build \"QW3R4S2\" to John Doe via email.",
+  "Assign build \"T5V9X1B7\" to Jane Smith via email."
+ ],
+ "comment_on_build": [
+  "Add a comment to the build for the \"feature-release-2023-10-05\" build with the message \"This build includes the new user interface.\"",
+  "Add a comment to the build for the \"bug-fix-2023-09-28\" build with the message \"The issue with the payment processor has been resolved."
+ ],
+ "get_alert": [
+  "GET /alerts/20231015-req123456",
+  "GET /alerts/20231015-req789012"
+ ],
+ "list_alerts": [
+  "List the latest alerts for the system, including status of \"active\" alerts. AlertID: SYS-ALERT-20231015-001",
+  "Retrieve all alerts that were triggered today, excluding any that are in a pending state. AlertID: SYS-ALERT-20231015-002"
+ ],
+ "create_alert": [
+  "Create an alert for system downtime at 2023-10-05 14:00 UTC for the finance department servers.",
+  "Generate a warning alert for high CPU usage on the dev team's testing environment on 2023-10-06 09:30 EST."
+ ],
+ "update_alert": [
+  "Update the status of the \"Project Q3-2024\" alert to \"Resolved\" on 2024-03-15.",
+  "Modify the priority of the \"System Update 2024-03-12\" alert to \"High\" and add a new note."
+ ],
+ "cancel_alert": [
+  "Cancel alert ID:MX9L4T2 with reason: \"System maintenance\" on date:2023-10-15",
+  "Cancel alert ID:QW3R7F with reason: \"Hardware failure\" on date:2023-10-16"
+ ],
+ "search_alerts": [
+  "Search for alerts related to system downtime on May 15, 2024, involving the \"Finance\" department. Alert ID: FIN-20240515-01",
+  "Retrieve all alerts triggered between October 1, 2023, and October 31, 2023, involving the \"IT Support\" team. Alert ID: IT-20231001-02"
+ ],
+ "export_alerts": [
+  "Export all alerts created in April 2023 as CSV.",
+  "Export alerts from June 1, 2022, to August 31, 2022, as JSON."
+ ],
+ "archive_alert": [
+  "Archive alert with id 5678 for the event \"WinterStorm2023\"",
+  "Archive alert with name \"SystemOverloadWarning\" for the date 2023-10-15"
+ ],
+ "assign_alert": [
+  "Assign alert \"XYZ-2023-Q4-001\" to John Smith via email.",
+  "Assign alert \"ABC-2023-MAY-002\" to Maria Alvarez via email."
+ ],
+ "comment_on_alert": [
+  "A user typed: \"Add a comment to alert ID 2023-04-15-001 regarding the system outage on April 15th.\"",
+  "A user typed: \"Update alert name for ID 2023-04-14-002 to reflect the new service release."
+ ]
+}

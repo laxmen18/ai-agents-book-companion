@@ -1,0 +1,4 @@
+{
+  "name": "issue_refund",
+  "arguments": {"invoice_id": "INV-1042", "amount": 49.0, "reason": "duplicate_charge"}
+}

@@ -1,0 +1,9 @@
+[ identity + policy        ]  static          ← cache prefix
+[ tool schemas             ]  session-static  ← cache prefix
+[ task statement           ]  run-static      ← cache prefix
+--------------------------------- cache boundary ---------------------------------
+[ compacted history        ]  rewritten
+[ retrieved knowledge      ]  per-step
+[ trajectory (verbatim)    ]  append
+[ progress state           ]  rewritten
+[ task restatement + now   ]  rewritten       ← positional salience, end of context

@@ -1,0 +1,19 @@
+PROPOSAL  runbook checkout-5xx-after-deploy, step 5: rollback
+  target      checkout-api, prod eu-west
+  from -> to  v2026.09.24-3 -> v2026.09.24-2
+  checked     no schema migration in -3 (release manifest)      ok
+              service is stateless (service catalogue)          ok
+              -2 ran 41 h in eu-west with 5xx < 0.3%            ok
+  plan        deployment/checkout-api: image tag changes;
+              12 pods replaced, maxUnavailable 25%;
+              no other resources change                   hash 9c41e2
+  unusual     none
+  approver    incident commander
+
+APPROVED 02:27 by IC (plan 9c41e2)
+02:27  credential minted: rollout checkout-api prod-eu-west, ttl 5 min
+02:27  re-plan: hash 9c41e2                                     match
+02:27  apply
+02:31  verify: 12/12 pods on -2                                   ok
+02:33  verify: 5xx 0.3% (target < 0.5% within 10 min)             ok
+02:33  runbook step 6 (watch 15 min) started; will report at 02:48

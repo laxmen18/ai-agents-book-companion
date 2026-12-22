@@ -1,0 +1,21 @@
+FIRST-N (the default)
+  ============================= test session starts ==============
+  platform linux -- Python 3.12.3, pytest-8.1.1, pluggy-1.4.0
+  rootdir: /srv/app
+  plugins: anyio-4.3.0, cov-5.0.0, xdist-3.5.0
+  collected 847 items
+  tests/test_addr.py ..........................................
+  tests/test_api.py ...............................
+  [truncated]
+
+  Contains: the pytest version. Not the failure.
+
+HEAD + TAIL
+  ============================= test session starts ==============
+  collected 847 items
+  [... 3,200 tokens elided ...]
+  E   AttributeError: 'NoneType' object has no attribute 'line1'
+  api/orders.py:212: AttributeError
+  ============ 1 failed, 846 passed in 41.20s ====================
+
+  Contains: what failed, where, and that everything else passed.

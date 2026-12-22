@@ -1,0 +1,55 @@
+[
+ {
+  "description": "List a directory of the repository.",
+  "name": "list_dir",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "path": {
+     "type": "string"
+    }
+   },
+   "type": "object"
+  }
+ },
+ {
+  "description": "Read lines start..end of a file, with line numbers.",
+  "name": "read_file",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "end": {
+     "default": 200,
+     "type": "integer"
+    },
+    "path": {
+     "type": "string"
+    },
+    "start": {
+     "default": 1,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "path"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Search the repository for a literal string. Returns matching lines with file and line number.",
+  "name": "search",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "pattern": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "pattern"
+   ],
+   "type": "object"
+  }
+ }
+]

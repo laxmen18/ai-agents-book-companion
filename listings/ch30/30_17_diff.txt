@@ -1,0 +1,7 @@
+         if rs.state is S.AWAITING_MODEL:
++            assembled = self.assembler.assemble(rs, window=self.window)
++            self.last_context = assembled        # the trace reads it (30.9.3)
+             try:
+-                c = complete(model=self.model, messages=rs.messages,
++                c = complete(model=self.model, messages=assembled.messages,
+                              tools=self.registry.definitions())

@@ -1,0 +1,93 @@
+{
+  "name": "ch73_prefix_cache",
+  "when": "2026-12-21 04:05:01 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "rows": [
+    {
+      "prompt_tokens": 5000,
+      "ttft_uncached_p50": 11.349685799999861,
+      "ttft_cached_p50": 3.2970820999998978,
+      "uncached": [
+        11.270637599998736,
+        11.349685799999861,
+        11.502614199998789,
+        11.283579199998712,
+        11.364682500001436
+      ],
+      "cached": [
+        3.2488368000012997,
+        3.2939835999986826,
+        3.3048287000001437,
+        3.3328452999994624,
+        3.2970820999998978
+      ]
+    },
+    {
+      "prompt_tokens": 15000,
+      "ttft_uncached_p50": 35.54474089999894,
+      "ttft_cached_p50": 4.28271069999937,
+      "uncached": [
+        32.93167529999846,
+        36.61306270000023,
+        35.54474089999894,
+        37.0700379000009,
+        35.40738270000111
+      ],
+      "cached": [
+        4.226956000000428,
+        4.336894100000791,
+        4.28271069999937,
+        4.249382199999673,
+        4.300429300001269
+      ]
+    },
+    {
+      "prompt_tokens": 30000,
+      "ttft_uncached_p50": 82.91060260000086,
+      "ttft_cached_p50": 5.674366400000508,
+      "uncached": [
+        84.94298200000048,
+        82.3600852999989,
+        78.61988800000108,
+        83.4394812999999,
+        82.91060260000086
+      ],
+      "cached": [
+        5.56731580000087,
+        5.674366400000508,
+        5.682041099998969,
+        5.526649199999156,
+        5.67783159999999
+      ]
+    }
+  ],
+  "note": "cached = same prefix as the previous call, only the last 2,000 tokens new"
+}

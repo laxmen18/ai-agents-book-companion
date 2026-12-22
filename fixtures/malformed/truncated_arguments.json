@@ -1,0 +1,25 @@
+{
+ "choices": [
+  {
+   "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+     {
+      "id": "call_1",
+      "type": "function",
+      "function": {
+       "name": "lookup_order",
+       "arguments": "{\"order_id\": \"ord_10"
+      }
+     }
+    ]
+   },
+   "finish_reason": "tool_calls"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10,
+  "completion_tokens": 5
+ }
+}

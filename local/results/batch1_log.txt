@@ -1,0 +1,51 @@
+Batch 1 started 2026-12-20 23:39:47.233313
+Waiting for approval to start the full run (results/GO_BATCH1)
+Batch 1 started 2026-12-21 01:38:55.826230
+Waiting for approval to start the full run (results/GO_BATCH1)
+Approved; full run starting
+== ch10
+  Tool-call step: ttft 19.98s decode 19.31s
+  Reasoning step: ttft 19.97s decode 1458.26s
+  Final answer: ttft 25.02s decode 3.74s
+  saved companion\local\results\ch10_call_shapes_20261221-034121.json
+== ch73
+  5000: uncached 11.35s cached 3.30s
+  15000: uncached 35.54s cached 4.28s
+  30000: uncached 82.91s cached 5.67s
+  saved companion\local\results\ch73_prefix_cache_20261221-040501.json
+== ch74cpu
+  llama3.2:1b GPU: prefill 11031 tok/s decode 159.63841898100802
+  llama3.2:1b CPU: prefill 106 tok/s decode 17.898483159484993
+  llama3.2:3b GPU: prefill 2599 tok/s decode 61.61416582773933
+  llama3.2:3b CPU: prefill 73 tok/s decode 9.172920735358657
+  saved companion\local\results\ch74_cpu_gpu_20261221-040903.json
+== ch74quant
+  llama3.2:3b-instruct-fp16: tool-call valid 0.950, retrieval@16k 0.50
+  ch74quant failed: <HTTPError 500: 'Internal Server Error'>
+  saved companion\local\results\ch74quant_error_20261221-053953.json
+== ch74conc
+  ch74conc failed: <HTTPError 500: 'Internal Server Error'>
+  saved companion\local\results\ch74conc_error_20261221-054024.json
+== ch11
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch11_trace.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --runs 20
+  saved companion\local\results\ch11_trace_20261221-054913.json
+== ch19
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch19_compare.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --variant tools --n 10 --concurrency 1
+  saved companion\local\results\ch19_compare_tools_20261221-063815.json
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch19_compare.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --variant planner --n 10 --concurrency 1
+  saved companion\local\results\ch19_compare_planner_20261221-072059.json
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+English sentence   43 10 10 10
+Class name         32 5 4 4
+UUID               36 34 34 36
+SHA-1 hash         40 20 20 35
+Number             7 3 3 7
+Currency           9 6 6 9
+Date, ISO          25 16 16 25
+Hindi sentence     41 12 22 37
+Japanese sentence  17 13 13 12
+Indented code      78 16 16 16
+JSON object        65 25 25 30
+  saved companion\local\results\ch05_tokenizers_20261221-072131.json
+BATCH 1 FINISHED 2026-12-21 07:21:35.826363

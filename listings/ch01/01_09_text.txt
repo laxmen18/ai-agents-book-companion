@@ -1,0 +1,11 @@
+q: "What is the default request timeout?"
+
+step 1  act  search(pattern="timeout")
+        obs  23 matches; first shown: tests/fixtures/conftest.py:14
+             DEFAULT_TIMEOUT = 30
+step 2  act  read_file(path="tests/fixtures/conftest.py", start=1, end=40)
+        obs  (fixture file; DEFAULT_TIMEOUT = 30 on line 14)
+step 3  answer
+
+  "The default request timeout is 30 seconds, defined as DEFAULT_TIMEOUT
+   at tests/fixtures/conftest.py:14."

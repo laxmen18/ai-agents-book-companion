@@ -1,0 +1,108 @@
+[
+ {
+  "description": "Settle an account through the old client.",
+  "name": "legacy_settlement",
+  "parameters": {
+   "properties": {
+    "account": {
+     "type": "string"
+    },
+    "seconds": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "account"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Read a file.",
+  "name": "read_file",
+  "parameters": {
+   "properties": {
+    "path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "path"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Search, and note what was found.",
+  "name": "search",
+  "parameters": {
+   "properties": {
+    "confidence": {
+     "type": "number"
+    },
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Send an email.",
+  "name": "send_email",
+  "parameters": {
+   "properties": {
+    "seconds": {
+     "type": "number"
+    },
+    "to": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "to"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Read a file, slowly.",
+  "name": "slow_read",
+  "parameters": {
+   "properties": {
+    "path": {
+     "type": "string"
+    },
+    "seconds": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "path"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Write a file.",
+  "name": "write_file",
+  "parameters": {
+   "properties": {
+    "path": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "path",
+    "text"
+   ],
+   "type": "object"
+  }
+ }
+]

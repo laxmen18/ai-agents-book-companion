@@ -1,0 +1,8 @@
+Weak:   Do not mention internal service names. Do not speculate about
+        the cause. Do not include PII in the summary.
+
+Strong: The summary contains exactly three things: what the customer
+        reported, which policy applies, and the action taken. Use the
+        customer's order ID, never their email or name. If the cause is
+        not established by the evidence you retrieved, write
+        "cause not determined".

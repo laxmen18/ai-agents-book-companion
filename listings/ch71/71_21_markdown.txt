@@ -1,0 +1,16 @@
+## INC-2026-0914: EUR adjustments posted in USD
+Severity: SEV-2       Detected: recon-monitor, Mon 07:12     Contained: 07:31
+Config: c_71d0        First bad step: 47 (decision) / 48 (effect)
+Runs affected: 1      Effects: 4 adjustments, all reversed Tue 10:40
+
+Root-cause class:  [x] context  [ ] model  [ ] tool  [ ] policy
+                   [ ] runtime  [ ] data   [ ] injection  [ ] human
+Cause: constraint pin evicted at compaction; budget enforced on one path only
+Why eval missed it: no suite task combined many self-added pins with compaction
+Controls that should have caught it: tool-level currency validation (absent)
+
+Fixes: constraint pins non-evictable; single enforcement path;
+       post_adjustment validates currency
+Tests added: property test (assembler); replay fixture INC-2026-0914;
+             eval task recon-long-pins-001
+Wrong hypotheses and how each was ruled out: (see investigation log)

@@ -1,0 +1,22 @@
+{"root": "n0", "nodes": [
+  {"id": "n0", "parent": null, "kind": "compound",
+   "goal": "migrate 400 customers from billing v2 to v3",
+   "done_when": {"kind": "tool_check",
+                 "expr": "reconcile_totals(v2, v3).difference_cents == 0"}},
+
+  {"id": "n1", "parent": "n0", "kind": "primitive", "tool": "snapshot_tables",
+   "args": {"tables": ["billing_v2"]},
+   "goal": "snapshot the v2 billing tables",
+   "produces": [{"name": "snapshot_id", "kind": "value",
+                 "schema": {"type": "string", "pattern": "^snap_"}}],
+   "done_when": {"kind": "artifact_valid"},
+   "est_steps": 1, "est_cost_usd": 0.02},
+
+  {"id": "n2", "parent": "n0", "kind": "compound",
+   "goal": "convert all customers in batches of 50",
+   "depends_on": ["n1"], "consumes": ["snapshot_id"],
+   "produces": [{"name": "converted_rows", "kind": "value"}],
+   "done_when": {"kind": "assertion",
+                 "expr": "converted_rows == 400"},
+   "est_steps": 32, "est_cost_usd": 1.40}
+]}

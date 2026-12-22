@@ -1,0 +1,6 @@
+step 7   agent produces a patch that changes the retry count from 4 to 6
+step 8   system: "Review the patch above. Is it correct and complete?"
+         model:  "Yes, the patch correctly addresses the timeout issue by
+                  increasing the retry count. The change is minimal and
+                  well-targeted."
+step 9   agent reports success

@@ -1,0 +1,8 @@
+[2026-12-22 00:22:38] one-slot server up
+[2026-12-22 00:22:38] start batch3.py 
+[2026-12-22 00:50:47] end rc=0
+[2026-12-22 00:50:47] chained: batch2.py --only errors
+[2026-12-22 01:00:14] chained end rc=0
+[2026-12-22 01:00:14] chained: batch4.py --only pal
+[2026-12-22 01:09:39] chained end rc=0
+[2026-12-22 01:09:39] BATCH DONE

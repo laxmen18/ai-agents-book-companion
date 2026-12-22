@@ -1,0 +1,35 @@
+# deploy/kernel-worker-urgent.yaml
+# Section 104.1's urgent-class kernel workers. The book prints this file whole
+# except the service account and the probes, which follow the PodDisruptionBudget.
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: kernel-worker-urgent, labels: {plane: kernel, class: urgent}}
+spec:
+  replicas: 4                            # floor; the autoscaler raises it (§104.2)
+  strategy: {rollingUpdate: {maxUnavailable: 0, maxSurge: 2}}
+  template:
+    spec:
+      nodeSelector: {pool: kernel}
+      terminationGracePeriodSeconds: 180  # longest step p99 plus lease release
+      topologySpreadConstraints:
+        - {maxSkew: 1, topologyKey: topology.kubernetes.io/zone,
+           whenUnsatisfiable: DoNotSchedule,
+           labelSelector: {matchLabels: {class: urgent}}}
+      containers:
+        - name: worker
+          image: registry.internal/platform/kernel@sha256:...   # pinned by digest
+          args: ["--classes=urgent", "--max-concurrent-runs=8"]
+          lifecycle:
+            preStop: {exec: {command: ["/bin/worker-ctl", "drain", "--wait"]}}
+          resources:
+            requests: {cpu: "1", memory: 2Gi}
+            limits: {memory: 2Gi}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: {name: kernel-worker-urgent}
+spec: {minAvailable: 3, selector: {matchLabels: {class: urgent}}}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata: {name: kernel-worker, labels: {plane: kernel}}

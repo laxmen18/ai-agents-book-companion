@@ -1,0 +1,6 @@
+POST /v1/refunds HTTP/1.1
+Host: billing.example.com
+Authorization: Bearer <your API key>
+Content-Type: application/json
+
+{"invoice_id": "INV-1042", "amount": 49.0, "reason": "duplicate_charge"}

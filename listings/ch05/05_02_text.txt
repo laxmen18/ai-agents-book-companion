@@ -1,0 +1,2 @@
+"Pay" | "ment" | "Reconcil" | "iation" | "Service" | "Impl"
+6 tokens, 38 characters, 6.3 characters per token

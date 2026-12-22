@@ -1,0 +1,110 @@
+{
+  "name": "ch05_tokenizers",
+  "when": "2026-12-21 07:21:31 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "tokenizers": [
+    "o200k_base (OpenAI)",
+    "Llama 3",
+    "Qwen3"
+  ],
+  "rows": [
+    {
+      "sample": "English sentence",
+      "text": "The invoice was paid on the third of March.",
+      "characters": 43,
+      "o200k_base (OpenAI)": 10,
+      "Llama 3": 10,
+      "Qwen3": 10
+    },
+    {
+      "sample": "Class name",
+      "text": "PaymentReconciliationServiceImpl",
+      "characters": 32,
+      "o200k_base (OpenAI)": 5,
+      "Llama 3": 4,
+      "Qwen3": 4
+    },
+    {
+      "sample": "UUID",
+      "text": "a7f3d9e2-4b1c-4e8a-9f21-6c0d3b5e7a19",
+      "characters": 36,
+      "o200k_base (OpenAI)": 34,
+      "Llama 3": 34,
+      "Qwen3": 36
+    },
+    {
+      "sample": "SHA-1 hash",
+      "text": "3f786850e387550fdab836ed7e6dc881de23001b",
+      "characters": 40,
+      "o200k_base (OpenAI)": 20,
+      "Llama 3": 20,
+      "Qwen3": 35
+    },
+    {
+      "sample": "Number",
+      "text": "1234567",
+      "characters": 7,
+      "o200k_base (OpenAI)": 3,
+      "Llama 3": 3,
+      "Qwen3": 7
+    },
+    {
+      "sample": "Currency",
+      "text": "$1,234.56",
+      "characters": 9,
+      "o200k_base (OpenAI)": 6,
+      "Llama 3": 6,
+      "Qwen3": 9
+    },
+    {
+      "sample": "Date, ISO",
+      "text": "2026-12-20T21:52:00+05:30",
+      "characters": 25,
+      "o200k_base (OpenAI)": 16,
+      "Llama 3": 16,
+      "Qwen3": 25
+    },
+    {
+      "sample": "Hindi sentence",
+      "text": "चालान का भुगतान तीन मार्च को किया गया था।",
+      "characters": 41,
+      "o200k_base (OpenAI)": 12,
+      "Llama 3": 22,
+      "Qwen3": 37
+    },
+    {
+      "sample": "Japanese sentence",
+      "text": "請求書は3月3日に支払われました。",
+      "characters": 17,
+      "o200k_base (OpenAI)": 13,
+      "Llama 3": 13,
+      "Qwen3": 12
+    },
+    {
+      "sample": "Indented code",
+      "text": "        if order.status == 'shipped':\n            return refund(order, amount)",
+      "characters": 78,
+      "o200k_base (OpenAI)": 16,
+      "Llama 3": 16,
+      "Qwen3": 16
+    },
+    {
+      "sample": "JSON object",
+      "text": "{\"order_id\": \"A48213\", \"amount_cents\": 1250, \"reason\": \"damaged\"}",
+      "characters": 65,
+      "o200k_base (OpenAI)": 25,
+      "Llama 3": 25,
+      "Qwen3": 30
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "name": "b4_pal",
+  "when": "2026-12-22 01:09:37 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "rows": {
+    "Multi-step arithmetic": {
+      "n": 40,
+      "prose": 1,
+      "code": 1,
+      "code_refused_or_crashed": 0
+    },
+    "Date arithmetic": {
+      "n": 40,
+      "prose": 2,
+      "code": 40,
+      "code_refused_or_crashed": 0
+    },
+    "Sorting and counting over 40 items": {
+      "n": 40,
+      "prose": 0,
+      "code": 40,
+      "code_refused_or_crashed": 0
+    },
+    "Set operations": {
+      "n": 40,
+      "prose": 7,
+      "code": 38,
+      "code_refused_or_crashed": 2
+    }
+  },
+  "samples": [
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 288 crates of 66 units each. It ships 8349 units, then splits what is left equally across 12 stores, discarding any remainder. How many units does each store get?",
+      "gold": "888",
+      "prose_tail": " we'll round down to the nearest whole number. However, in this case, we can't divide the units evenly, so we'll round down to 892 units per store.\n\nAnswer: 892",
+      "code": "```python\nprint(288*66-8349)//12\n```",
+      "ran": "10659"
+    },
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 610 crates of 40 units each. It ships 9276 units, then splits what is left equally across 19 stores, discarding any remainder. How many units does each store get?",
+      "gold": "796",
+      "prose_tail": " = 796.21 units per store\n\nSince the problem states that any remainder is discarded, we round down to the nearest whole number:\n796 units per store\n\nAnswer: 796",
+      "code": "```python\nprint(610*40-9276)//19\n```",
+      "ran": "15124"
+    },
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 307 crates of 77 units each. It ships 5367 units, then splits what is left equally across 3 stores, discarding any remainder. How many units does each store get?",
+      "gold": "6090",
+      "prose_tail": "'ll round down to the nearest whole number. However, in this case, we can't divide the units exactly, so we'll round down to 6184 units per store.\n\nAnswer: 6184",
+      "code": "```python\nprint(307*77-5367)//3\n```",
+      "ran": "18272"
+    },
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 134 crates of 60 units each. It ships 8515 units, then splits what is left equally across 5 stores, discarding any remainder. How many units does each store get?",
+      "gold": "-95",
+      "prose_tail": "eed to split the remaining units equally across 5 stores. To do this, we divide the remaining units by 5:\n\n470 units / 5 stores = 94 units per store\n\nAnswer: 94",
+      "code": "```python\nimport math\n\n# Total units in crates\ntotal_units = 134 * 60\n\n# Units shipped\nunits_shipped = 8515\n\n# Units left\nunits_left = total_units - units_shipped\n\n# Calculate units per store\nunits_per_store = math.floor(units_left / 5)\n\nprint(units_per_store)\n```",
+      "ran": "-95"
+    },
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 268 crates of 42 units each. It ships 5312 units, then splits what is left equally across 4 stores, discarding any remainder. How many units does each store get?",
+      "gold": "1486",
+      "prose_tail": "o split the remaining units equally across 4 stores. To do this, we divide the remaining units by 4:\n\n5584 units / 4 stores = 1396 units per store\n\nAnswer: 1396",
+      "code": "```python\nprint(268*42-5312//4)\n```",
+      "ran": "9928"
+    },
+    {
+      "kind": "Multi-step arithmetic",
+      "q": "A warehouse holds 567 crates of 65 units each. It ships 8739 units, then splits what is left equally across 4 stores, discarding any remainder. How many units does each store get?",
+      "gold": "7029",
+      "prose_tail": "ow, we need to split the remaining units equally across 4 stores. To do this, we divide the remaining units by 4:\n\n27,216 units / 4 = 6,804 units\n\nAnswer: 6,804",
+      "code": "```python\nprint(567*65 - 8739 // 4)\n```",
+      "ran": "34671"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 339 days after 2026-11-08? Answer as YYYY-MM-DD.",
+      "gold": "2027-10-13",
+      "prose_tail": " 1970 is 2059.\n\nNow, let's add 11 months and 8 days to 2059:\n\n2059 + 11 = 2070\n2070 + 8 = 2078\n\nSo, 339 days after 2026-11-08 is 2078-01-01.\n\nAnswer: 2078-01-01",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    start_date = datetime(2026, 11, 8)\n    days = 339\n    end_date = start_date + timedelta(days=days)\n    return end_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2027-10-13"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 389 days after 2026-07-09? Answer as YYYY-MM-DD.",
+      "gold": "2027-08-02",
+      "prose_tail": "To calculate the date 389 days after 2026-07-09, we need to add 389 days to the given date.\n\n2026-07-09 + 389 days = 2027-01-28\n\nAnswer: 2027-01-28",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    start_date = datetime(2026, 7, 9)\n    end_date = start_date + timedelta(days=389)\n    return end_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2027-08-02"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 110 days after 2026-07-25? Answer as YYYY-MM-DD.",
+      "gold": "2026-11-12",
+      "prose_tail": "6-08-25\n2026-08-25 + 79 days = 2026-11-23\n\nSince we still have 10 days left, we can add those to the date:\n2026-11-23 + 10 days = 2026-12-03\n\nAnswer: 2026-12-03",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    date = datetime(2026, 7, 25)\n    new_date = date + timedelta(days=110)\n    return new_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2026-11-12"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 88 days after 2026-03-05? Answer as YYYY-MM-DD.",
+      "gold": "2026-06-01",
+      "prose_tail": "To calculate the date 88 days after 2026-03-05, we need to add 88 days to the given date.\n\n2026-03-05 + 88 days = 2026-05-23\n\nAnswer: 2026-05-23",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    date = datetime(2026, 3, 5)\n    future_date = date + timedelta(days=88)\n    return future_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2026-06-01"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 135 days after 2026-07-04? Answer as YYYY-MM-DD.",
+      "gold": "2026-11-16",
+      "prose_tail": "To calculate the date 135 days after 2026-07-04, we need to add 135 days to the given date.\n\n2026-07-04 + 135 days = 2026-11-17\n\nAnswer: 2026-11-17",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    start_date = datetime(2026, 7, 4)\n    days = 135\n    end_date = start_date + timedelta(days=days)\n    return end_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2026-11-16"
+    },
+    {
+      "kind": "Date arithmetic",
+      "q": "What date is 268 days after 2026-01-21? Answer as YYYY-MM-DD.",
+      "gold": "2026-10-16",
+      "prose_tail": "To calculate the date 268 days after 2026-01-21, we need to add 268 days to the given date.\n\n2026-01-21 + 268 days = 2026-08-19\n\nAnswer: 2026-08-19",
+      "code": "```python\nfrom datetime import datetime, timedelta\n\ndef calculate_date():\n    start_date = datetime(2026, 1, 21)\n    days = 268\n    end_date = start_date + timedelta(days=days)\n    return end_date.strftime('%Y-%m-%d')\n\nprint(calculate_date())\n```",
+      "ran": "2026-10-16"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 65, 15, 41, 45, 85, 61, 64, 68, 40, 61, 59, 51, 72, 39, 90, 93, 20, 14, 71, 32, 72, 57, 87, 37, 67, 90, 90, 89, 95, 87, 99, 97, 43, 41, 71, 73, 59, 49, 88, 58. How many of them are greater than 63?",
+      "gold": "21",
+      "prose_tail": "ater than 63 are:\n\n65, 85, 64, 68, 61, 72, 90, 93, 71, 72, 87, 67, 90, 89, 95, 87, 99, 97, 71, 73, 59, 49, 88\n\nThere are 23 numbers greater than 63.\n\nAnswer: 23",
+      "code": "```python\nnumbers = [65, 15, 41, 45, 85, 61, 64, 68, 40, 61, 59, 51, 72, 39, 90, 93, 20, 14, 71, 32, 72, 57, 87, 37, 67, 90, 90, 89, 95, 87, 99, 97, 43, 41, 71, 73, 59, 49, 88, 58]\ngreater_than_63 = len([num for num in numbers if num > 63])\nprint(greater_than_63)\n```",
+      "ran": "21"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 10, 30, 50, 35, 49, 60, 28, 21, 80, 32, 20, 76, 48, 89, 58, 69, 23, 31, 65, 36, 96, 52, 57, 92, 84, 97, 34, 43, 20, 13, 51, 75, 42, 29, 97, 74, 35, 40, 86, 98. How many of them are greater than 47?",
+      "gold": "22",
+      "prose_tail": " 74, 35, 40, 86, 98\n\nThe numbers greater than 47 are:\n\n49, 50, 58, 60, 65, 69, 76, 80, 84, 86, 89, 92, 97, 97\n\nThere are 14 numbers greater than 47.\n\nAnswer: 14",
+      "code": "```python\nnumbers = [10, 30, 50, 35, 49, 60, 28, 21, 80, 32, 20, 76, 48, 89, 58, 69, 23, 31, 65, 36, 96, 52, 57, 92, 84, 97, 34, 43, 20, 13, 51, 75, 42, 29, 97, 74, 35, 40, 86, 98]\ncount = sum(1 for num in numbers if num > 47)\nprint(count)\n```",
+      "ran": "22"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 58, 30, 60, 69, 61, 65, 68, 88, 95, 45, 95, 32, 95, 59, 89, 44, 22, 34, 37, 14, 54, 90, 57, 12, 19, 74, 84, 15, 60, 87, 66, 99, 67, 40, 10, 79, 28, 22, 49, 34. How many of them are greater than 59?",
+      "gold": "19",
+      "prose_tail": "22, 49, 34\n\nThe numbers greater than 59 are:\n\n60, 61, 65, 68, 88, 89, 90, 95, 95, 95, 60, 87, 67, 74, 84, 99\n\nThere are 16 numbers greater than 59. \n\nAnswer: 16",
+      "code": "def count_numbers_greater_than_59(numbers):\n    return sum(1 for num in numbers if num > 59)\n\nnumbers = [58, 30, 60, 69, 61, 65, 68, 88, 95, 45, 95, 32, 95, 59, 89, 44, 22, 34, 37, 14, 54, 90, 57, 12, 19, 74, 84, 15, 60, 87, 66, 99, 67, 40, 10, 79, 28, 22, 49, 34]\nprint(count_numbers_greater_than_59(numbers))",
+      "ran": "19"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 57, 10, 57, 31, 27, 83, 65, 77, 16, 49, 34, 63, 61, 80, 41, 38, 83, 84, 69, 12, 94, 84, 19, 20, 65, 94, 34, 29, 17, 73, 77, 87, 78, 89, 72, 70, 96, 96, 53, 29. How many of them are greater than 47?",
+      "gold": "26",
+      "prose_tail": " 47\n33. 78 - greater than 47\n34. 89 - greater than 47\n35. 72 - greater than 47\n36. 70 - greater than 47\n37. 96 - greater than 47\n38. 96 - greater than 47\n39. 53",
+      "code": "```python\nnumbers = [57, 10, 57, 31, 27, 83, 65, 77, 16, 49, 34, 63, 61, 80, 41, 38, 83, 84, 69, 12, 94, 84, 19, 20, 65, 94, 34, 29, 17, 73, 77, 87, 78, 89, 72, 70, 96, 96, 53, 29]\ncount = sum(1 for num in numbers if num > 47)\nprint(count)\n```",
+      "ran": "26"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 29, 55, 46, 48, 91, 90, 11, 19, 95, 18, 33, 75, 22, 96, 34, 56, 44, 55, 17, 30, 14, 84, 73, 45, 97, 93, 61, 30, 14, 23, 39, 55, 78, 42, 62, 35, 98, 34, 77, 64. How many of them are greater than 35?",
+      "gold": "25",
+      "prose_tail": "* 57 (missing, but 55 is repeated, so we skip it)\n* 61\n* 62\n* 73\n* 75\n* 78\n* 84\n* 90\n* 93\n* 95\n* 96\n* 97\n* 98\n\nThere are 19 numbers greater than 35.\n\nAnswer: 19",
+      "code": "```python\nnumbers = [29, 55, 46, 48, 91, 90, 11, 19, 95, 18, 33, 75, 22, 96, 34, 56, 44, 55, 17, 30, 14, 84, 73, 45, 97, 93, 61, 30, 14, 23, 39, 55, 78, 42, 62, 35, 98, 34, 77, 64]\ngreater_than_35 = len([num for num in numbers if num > 35])\nprint(greater_than_35)\n```",
+      "ran": "25"
+    },
+    {
+      "kind": "Sorting and counting over 40 items",
+      "q": "Here are 40 numbers: 51, 38, 37, 74, 15, 55, 87, 78, 91, 90, 92, 32, 12, 57, 73, 71, 30, 66, 12, 45, 96, 17, 37, 97, 92, 88, 78, 87, 24, 49, 59, 36, 69, 99, 56, 11, 55, 32, 88, 43. How many of them are greater than 68?",
+      "gold": "17",
+      "prose_tail": "ess than 68\n32. 36 - less than 68\n33. 69 - less than 68\n34. 99 - greater than 68\n35. 56 - less than 68\n36. 11 - less than 68\n37. 55 - less than 68\n38. 32 - less",
+      "code": "```python\nnumbers = [51, 38, 37, 74, 15, 55, 87, 78, 91, 90, 92, 32, 12, 57, 73, 71, 30, 66, 12, 45, 96, 17, 37, 97, 92, 88, 78, 87, 24, 49, 59, 36, 69, 99, 56, 11, 55, 32, 88, 43]\nprint(len([num for num in numbers if num > 68]))\n```",
+      "ran": "17"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [1, 7, 8, 10, 11, 15, 18, 20, 29, 34, 39, 46, 48, 49, 50]. Set B = [1, 5, 15, 16, 19, 28, 31, 32, 34, 38, 39, 43, 46, 48, 56]. How many numbers are in A or B but not in both?",
+      "gold": "18",
+      "prose_tail": "o sets:\n\nA or B but not in both = {7, 8, 10, 11, 18, 20, 29, 49, 50, 5, 16, 28, 31, 32, 38, 43, 56}\n\nThere are 17 numbers in A or B but not in both.\n\nAnswer: 17",
+      "code": "```python\nA = [1, 7, 8, 10, 11, 15, 18, 20, 29, 34, 39, 46, 48, 49, 50]\nB = [1, 5, 15, 16, 19, 28, 31, 32, 34, 38, 39, 43, 46, 48, 56]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "18"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [14, 18, 22, 24, 30, 31, 36, 37, 38, 39, 42, 43, 44, 53, 55]. Set B = [3, 6, 10, 13, 22, 32, 35, 36, 37, 38, 41, 48, 49, 53, 59]. How many numbers are in A or B but not in both?",
+      "gold": "20",
+      "prose_tail": "but not in B and the numbers in B but not in A:\n\n10 (A but not B) + 8 (B but not A) = 18\n\nTherefore, there are 18 numbers in A or B but not in both.\n\nAnswer: 18",
+      "code": "```python\nA = [14, 18, 22, 24, 30, 31, 36, 37, 38, 39, 42, 43, 44, 53, 55]\nB = [3, 6, 10, 13, 22, 32, 35, 36, 37, 38, 41, 48, 49, 53, 59]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "20"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [6, 8, 11, 16, 19, 20, 25, 26, 32, 34, 35, 36, 41, 51, 59]. Set B = [2, 6, 12, 24, 25, 30, 38, 40, 48, 50, 51, 52, 53, 54, 56]. How many numbers are in A or B but not in both?",
+      "gold": "24",
+      "prose_tail": "o sets:\n[8, 11, 16, 19, 20, 32, 34, 35, 36, 41, 59, 2, 12, 24, 30, 38, 40, 48, 50, 52, 53, 54, 56]\n\nThere are 23 numbers in A or B but not in both. \n\nAnswer: 23",
+      "code": "```python\nA = [6, 8, 11, 16, 19, 20, 25, 26, 32, 34, 35, 36, 41, 51, 59]\nB = [2, 6, 12, 24, 25, 30, 38, 40, 48, 50, 51, 52, 53, 54, 56]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "24"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [4, 8, 12, 17, 20, 23, 27, 28, 30, 31, 34, 37, 39, 41, 53]. Set B = [2, 4, 6, 7, 12, 15, 16, 22, 23, 26, 48, 50, 53, 56, 57]. How many numbers are in A or B but not in both?",
+      "gold": "22",
+      "prose_tail": " 16, 22, 26, 48, 50, 56, 57\n\nThere are 11 numbers in B but not in A.\n\nNow, let's add the numbers in A but not in B and the numbers in B but not in A:\n\n12 (A but",
+      "code": "```python\nA = [4, 8, 12, 17, 20, 23, 27, 28, 30, 31, 34, 37, 39, 41, 53]\nB = [2, 4, 6, 7, 12, 15, 16, 22, 23, 26, 48, 50, 53, 56, 57]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "22"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [5, 8, 12, 13, 17, 18, 23, 30, 40, 45, 50, 51, 55, 56, 58]. Set B = [4, 5, 9, 11, 12, 19, 24, 27, 31, 36, 42, 47, 48, 51, 58]. How many numbers are in A or B but not in both?",
+      "gold": "22",
+      "prose_tail": "A are: 4, 9, 11, 19, 24, 27, 31, 36, 42, 47, 48\n\nThere are 11 numbers in B but not in A.\n\nNow, let's find the numbers that are in both A and B:\n\nA = [5, 8, 12, ",
+      "code": "```python\nA = [5, 8, 12, 13, 17, 18, 23, 30, 40, 45, 50, 51, 55, 56, 58]\nB = [4, 5, 9, 11, 12, 19, 24, 27, 31, 36, 42, 47, 48, 51, 58]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "22"
+    },
+    {
+      "kind": "Set operations",
+      "q": "Set A = [3, 4, 5, 7, 9, 11, 15, 19, 29, 31, 32, 36, 45, 48, 55]. Set B = [2, 4, 13, 18, 21, 25, 35, 37, 40, 43, 49, 51, 54, 57, 59]. How many numbers are in A or B but not in both?",
+      "gold": "28",
+      "prose_tail": "t not in A are: 2, 13, 18, 21, 25, 35, 37, 40, 43, 51, 54, 57, 59\n\nThere are 13 numbers in B but not in A.\n\nNow, let's add the numbers in A but not in B and the",
+      "code": "```python\nA = [3, 4, 5, 7, 9, 11, 15, 19, 29, 31, 32, 36, 45, 48, 55]\nB = [2, 4, 13, 18, 21, 25, 35, 37, 40, 43, 49, 51, 54, 57, 59]\n\ndef count_unique_elements(A, B):\n    return len(set(A) ^ set(B))\n\nprint(count_unique_elements(A, B))\n```",
+      "ran": "28"
+    }
+  ],
+  "note": "temperature 0; code run sandboxed, see batch4.py"
+}

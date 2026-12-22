@@ -1,0 +1,63 @@
+{
+  "name": "b3_mmr",
+  "when": "2026-12-22 00:33:47 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "corpus": "BEIR SciFact test queries; each relevant abstract plus two near-copies, 2,000 background abstracts",
+  "queries": 300,
+  "embedder": {
+    "name": "nomic-embed-text",
+    "digest": "0a109f422b47",
+    "size_bytes": 274302450,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "nomic-bert",
+      "families": [
+        "nomic-bert"
+      ],
+      "parameter_size": "137M",
+      "quantization_level": "F16",
+      "context_length": 2048,
+      "embedding_length": 768,
+      "runner": "ggml"
+    }
+  },
+  "rows": [
+    {
+      "lambda": 1.0,
+      "recall_at_5": 0.816,
+      "distinct_in_top5": 3.1133333333333333
+    },
+    {
+      "lambda": 0.85,
+      "recall_at_5": 0.8163888888888889,
+      "distinct_in_top5": 3.723333333333333
+    },
+    {
+      "lambda": 0.7,
+      "recall_at_5": 0.7808333333333334,
+      "distinct_in_top5": 4.433333333333334
+    },
+    {
+      "lambda": 0.5,
+      "recall_at_5": 0.6733888888888889,
+      "distinct_in_top5": 5
+    },
+    {
+      "lambda": 0.3,
+      "recall_at_5": 0.6466111111111111,
+      "distinct_in_top5": 5
+    }
+  ]
+}

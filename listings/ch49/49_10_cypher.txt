@@ -1,0 +1,5 @@
+(:Incident {id, started_at, service})
+(:Deploy   {id, at})-[:INCLUDES]->(:Commit {sha, message})
+(:Commit)-[:FROM_PR]->(:PullRequest {number, title})
+(:PullRequest)-[:APPROVED_BY]->(:Person {handle, name})
+(:Deploy)-[:TARGETS]->(:Service {name})

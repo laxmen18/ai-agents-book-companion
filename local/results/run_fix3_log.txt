@@ -1,0 +1,6 @@
+[2026-12-21 12:50:05] waiting for fix 2 to finish
+[2026-12-21 12:52:05] waiting for fix 2 to finish
+[2026-12-21 12:54:40] one-slot server up
+[2026-12-21 12:54:40] start --only ch74needle (http://127.0.0.1:11435, parallel 1)
+[2026-12-21 13:08:41] end rc=0
+[2026-12-21 13:08:41] FIX3 DONE

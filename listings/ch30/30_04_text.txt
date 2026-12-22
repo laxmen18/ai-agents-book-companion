@@ -1,0 +1,6 @@
+[Still in force, from your instructions]
+  - Output every answer as JSON matching the ReportV2 schema.
+  - Do not modify files under infra/. Propose changes instead.
+  - If you cannot verify a claim from a tool result, say so rather than
+    asserting it.
+[Current task] <the task statement, verbatim>

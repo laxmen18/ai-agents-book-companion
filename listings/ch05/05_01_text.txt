@@ -1,0 +1,2 @@
+"The" | " invoice" | " was" | " already" | " settled" | "."
+6 tokens, 30 characters, 5.0 characters per token

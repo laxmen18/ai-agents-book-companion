@@ -1,0 +1,10 @@
+Work in this order:
+1. Find the relevant code. Prefer search over reading files speculatively.
+2. Read enough of it to be sure, including callers when behavior depends on
+   how a function is called.
+3. Answer, citing file paths and line numbers for every claim.
+
+If a search returns more than about 20 matches, it was too broad. Narrow it
+rather than reading the results.
+
+If two parts of the code disagree, say so rather than picking one.

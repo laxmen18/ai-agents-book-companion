@@ -1,0 +1,60 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261220225805
+Username: MSI\laxme
+RunAs User: MSI\laxme
+Configuration Name: 
+Machine: MSI (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\laxme\AI_Agents_Book\companion\local\setup_d_drive.ps1
+Process ID: 17184
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\laxme\AI_Agents_Book\companion\local\results\setup_log.txt
+== Python
+python: python
+== Ollama
+Found Ollama [Ollama.Ollama] Version 0.40.25
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe
+  ██████████████████████████████  1.96 GB / 1.96 GB
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+== Settings (models and tokenizer cache on D:)
+== Restart Ollama with the new settings
+ollama: D:\Ollama\ollama.exe
+== Models (about 15 GB)
+-- pull llama3.2:3b
+Error: timed out waiting for server to start
+-- pull llama3.2:1b
+Error: timed out waiting for server to start
+-- pull qwen3:1.7b
+Error: timed out waiting for server to start
+-- pull llama3.2:3b-instruct-fp16
+Error: timed out waiting for server to start
+-- pull llama3.2:3b-instruct-q8_0
+Error: timed out waiting for server to start
+-- pull llama3.2:3b-instruct-q4_K_M
+Error: timed out waiting for server to start
+-- pull llama3.2:3b-instruct-q3_K_M
+Error: timed out waiting for server to start
+Error: timed out waiting for server to start
+== Tokenizer packages
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+== Space used on D:
+0.0 GB
+SETUP DONE
+**********************
+Windows PowerShell transcript end
+End time: 20261220230356
+**********************

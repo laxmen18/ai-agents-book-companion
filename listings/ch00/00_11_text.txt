@@ -1,0 +1,6 @@
+start look up invoice
+  found INV-1042
+end look up invoice: ok
+start issue refund
+end issue refund: failed
+caller saw: billing service unreachable

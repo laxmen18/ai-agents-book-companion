@@ -1,0 +1,33 @@
+{
+ "run_id": "run_7f3a",
+ "task_id": "task_91",
+ "session_id": null,
+ "principal": "support",
+ "status": "suspended",
+ "step": 6,
+ "seq": 41,
+ "goal": "Refund order ord_1001 in full.",
+ "plan": null,
+ "artifacts": {},
+ "effects": [],
+ "pinned": {
+  "identifiers": [
+   "ord_1001"
+  ]
+ },
+ "resume": null,
+ "reclaims": 0,
+ "pending_calls": [],
+ "seen_calls": {
+  "3f9c": 2
+ },
+ "repeats": 0,
+ "answer": null,
+ "note": null,
+ "started_at": 1790000000.0,
+ "suspended_at": 1790000300.0,
+ "snapshot_seq": 41,
+ "schema_version": 3,
+ "state": "awaiting_approval",
+ "tokens_in": 18400
+}

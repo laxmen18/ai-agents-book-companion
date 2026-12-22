@@ -1,0 +1,9 @@
+->  {"jsonrpc":"2.0","id":1,"method":"initialize",
+     "params":{"protocolVersion":"2025-11-25",
+               "capabilities":{},
+               "clientInfo":{"name":"acme-agent","version":"2.4.0"}}}
+<-  {"jsonrpc":"2.0","id":1,"result":
+     {"protocolVersion":"2025-11-25",
+      "capabilities":{"tools":{"listChanged":true},"resources":{}},
+      "serverInfo":{"name":"tickets","version":"0.9.1"}}}
+->  {"jsonrpc":"2.0","method":"notifications/initialized"}

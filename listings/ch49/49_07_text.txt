@@ -1,0 +1,16 @@
+QUESTION: who approved the change that broke checkout on 2026-03-11
+
+CLAIMS
+  [c1] SUPPORTED  the breaking change was PR #4471          (e3, e7)
+  [c2] OPEN       PR #4471 was approved by <unknown>
+  [c3] SUPPORTED  the outage began 2026-03-11 14:02         (e1)
+
+GAPS (blocking)
+  [g2] who approved PR #4471?   tried: "PR 4471 approver", "4471 review"
+
+ENTITIES SEEN: PR #4471, checkout-service, deploy-2026-03-11, m.ortega
+
+EVIDENCE (7 items, 2 not shown)
+  [e3] git-log · 2026-03-11 · "commit 8fa21c merged from PR #4471..."
+  [e7] deploy-log · 2026-03-11 · "deploy-2026-03-11 includes 8fa21c..."
+  ...

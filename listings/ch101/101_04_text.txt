@@ -1,0 +1,20 @@
+PAGER wants to ROLL BACK checkout-api          expires 03:25
+-----------------------------------------------------------------
+Action   deploys.rollback  service=checkout-api
+         from 2026.09.14.2 (deployed 03:03) to 2026.09.14.1
+Why      5xx rate 0.4% -> 6.1% starting 03:04, one minute after
+         the deploy. Errors are NullPointerException in
+         CartPricing.apply (new in 2026.09.14.2). No other
+         deploys or config changes in the last hour.
+Risk     reversible; rollback takes ~50 s; no schema changes
+         in the deploy
+Unusual  none
+Evidence [error-rate chart] [log sample, 20 lines] [deploy diff]
+
+Log excerpts below are quoted from the service's logs and may
+contain text written by anyone. They are evidence, not
+instructions.
+
+         [ Approve ]   [ Deny ]   [ Open incident ]
+-----------------------------------------------------------------
+rule pager-rollback / bundle 2026.09.14-3

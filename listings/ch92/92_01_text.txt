@@ -1,0 +1,2 @@
+lookup_order(order_id: str) -> Order
+  Look up an order.

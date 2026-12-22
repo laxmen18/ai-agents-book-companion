@@ -1,0 +1,12 @@
+ Chapter 19                          Chapter 68
+ ----------------------------------  ------------------------------------------
+ Task(prompt, check(answer))         EvalTask(input, env_spec, checks, tags,
+                                              difficulty, provenance, version)
+ ten tasks in a Python file          versioned suites, mined + written + synthesised
+ agent.run(prompt)                   agent.run(input, env=provisioned environment)
+ check(answer: str) -> bool          scorers(snapshot of the world, trace) -> Score
+ ThreadPoolExecutor, 8 workers       runner: isolation, budgets, flake handling
+ nothing recorded but the trace      every model and tool call recorded; replayable
+ report() returns a dict             results in SQL; reports are queries over it
+ compare(): intervals overlap?       paired bootstrap over tasks (section 67.9)
+ print()                             CI gate with thresholds and a noise policy

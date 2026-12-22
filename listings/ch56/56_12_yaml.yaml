@@ -1,0 +1,38 @@
+# flows/checkout.yaml
+flow: checkout
+entry:
+  url_pattern: "^https://shop\\.example/cart"
+  landmarks: ["Your cart", "Proceed to checkout"]
+
+steps:
+  - name: cart_review
+    url_pattern: "^https://shop\\.example/cart"
+    landmarks: ["Your cart"]
+    exit: {click_name: "Proceed to checkout"}
+    idempotent: true
+
+  - name: shipping
+    url_pattern: "^https://shop\\.example/checkout/shipping"
+    landmarks: ["Shipping address", "Continue"]
+    required_fields: [address_line_1, city, postcode]
+    exit: {click_name: "Continue"}
+    idempotent: true
+
+  - name: payment
+    url_pattern: "^https://shop\\.example/checkout/payment"
+    landmarks: ["Payment method", "Review order"]
+    exit: {click_name: "Review order"}
+    idempotent: true
+
+  - name: confirm
+    url_pattern: "^https://shop\\.example/checkout/review"
+    landmarks: ["Order summary", "Place order"]
+    committing: true                 # section 56.5: always an approval gate
+    commit_description: "Places the order and charges the saved card."
+    exit: {click_name: "Place order"}
+    idempotent: false                # section 56.2.2: never back across this
+
+  - name: done
+    url_pattern: "^https://shop\\.example/orders/\\d+"
+    landmarks: ["Order confirmed"]
+    terminal: true

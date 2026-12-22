@@ -1,0 +1,6 @@
+refunded 49.0 on INV-1042
+  checked 49.0
+refused: 120.0 is more than the invoice's 49.0
+  checked 120.0
+bad input: amount must be positive, got -5.0
+  checked -5.0

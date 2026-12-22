@@ -1,0 +1,6 @@
+pytest: 1,204 passed, 1 failed, 3 skipped in 38.2s
+
+FAILED tests/billing/test_regions.py::test_eu_west_tier
+  assert validate_region_tier(c, Tier.STANDARD) is True
+  E  BillingError: UnknownRegion: EU-WEST
+  tests/billing/test_regions.py:88

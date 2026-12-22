@@ -1,0 +1,6 @@
+IntegrityError: null value in column "tier" violates not-null constraint
+  values: {'id': 'c-991', 'region': 'EU-WEST', 'tier': None}    <-- tier is None
+  project frame: src/billing/customers.py:142
+      session.add(Customer(id=cid, region=region, tier=tier_for(region)))
+  cause chain: tier_for() -> None -> INSERT -> constraint violation
+  [18 library frames collapsed]

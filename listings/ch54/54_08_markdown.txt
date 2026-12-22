@@ -1,0 +1,21 @@
+## What changed and why
+One paragraph. The behaviour before, the behaviour after, and the cause.
+
+## How I verified it
+The reproducing test, the suites run, what passed, what was already failing.
+
+## Decisions you might disagree with
+- Extended `Customer` rather than adding a `RegionTier` model, because
+  three existing call sites already read `customer.tier`. (step 44)
+
+## What I am unsure about
+- The retry path in `sync_regions` may need the same fix; I did not change
+  it because no test covers it and I could not reproduce a failure there.
+
+## Noticed, not fixed
+- `legacy/regions_v1.py` has the same missing key. It appears unused
+  (no references, no imports) but I did not delete it.
+
+## Files touched
+src/billing/regions.py      the fix
+tests/billing/test_regions.py   the reproducing test

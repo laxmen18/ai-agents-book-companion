@@ -1,0 +1,3 @@
+small model: expected cost per ticket $1.21
+large model: expected cost per ticket $0.65
+up to 3 attempts: expected cost $0.0468, succeeds 93.6% of the time

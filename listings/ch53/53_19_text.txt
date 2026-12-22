@@ -1,0 +1,10 @@
+E       sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation)
+E       null value in column "tier" of relation "customers" violates not-null
+E       [SQL: INSERT INTO customers (id, region, tier) VALUES (%(id)s, ...)]
+E       [parameters: {'id': 'c-991', 'region': 'EU-WEST', 'tier': None}]
+../venv/lib/python3.12/site-packages/sqlalchemy/engine/base.py:1967: IntegrityError
+
+The above exception was the direct cause of the following exception:
+...
+src/billing/customers.py:142: in create_customer
+    session.add(Customer(id=cid, region=region, tier=tier_for(region)))

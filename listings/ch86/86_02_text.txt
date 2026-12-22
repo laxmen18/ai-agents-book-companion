@@ -1,0 +1,18 @@
+run reconcile:vendor-invoices:2026-09-24
+
+02:00 start (schedule)      key new: run created
+02:03 1 fetch     done      1,412 invoices, 1,398 POs (snapshot s_91c)
+02:05 2 match     done      1,188 matched, 224 exceptions
+02:06 3 resolve   running   agent over 224 exceptions
+02:31   ...                 141 resolved, 12 escalated to review
+02:32 worker lost (node preempted); step 4 not reached
+
+02:47 start (retry)         key exists, failed: resume
+02:47 1, 2        skipped   outputs from checkpoint (snapshot s_91c)
+02:47 3 resolve   resumed   agent checkpoint: 153 done, 71 left
+03:02 3 resolve   done      211 resolved, 13 escalated
+03:03 4 validate  done      totals reconcile; 0 drift alerts
+03:04 5 commit    done      211 adjustments; ledger had 0 prior
+03:04 succeeded_with_exceptions: 13 items in review queue
+
+06:00 start (operator)      key exists, succeeded: no-op

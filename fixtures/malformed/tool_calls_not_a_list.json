@@ -1,0 +1,18 @@
+{
+ "choices": [
+  {
+   "message": {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": {
+     "id": "call_1"
+    }
+   },
+   "finish_reason": "tool_calls"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10,
+  "completion_tokens": 5
+ }
+}

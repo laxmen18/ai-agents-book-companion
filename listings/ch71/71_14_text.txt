@@ -1,0 +1,6 @@
+[SEV-2] recon-monitor: post-run residuals on 4 accounts after run r_8f3a2c
+  4471-EU  residual  EUR   431.17   adjustment ADJ-20931  currency=USD  (step 47)
+  4502-EU  residual  EUR    96.40   adjustment ADJ-20944  currency=USD  (step 53)
+  4518-EU  residual  EUR 1,208.55   adjustment ADJ-20950  currency=USD  (step 61)
+  4533-EU  residual  EUR    58.02   adjustment ADJ-20962  currency=USD  (step 70)
+  expected residual 0.00 on all adjusted accounts

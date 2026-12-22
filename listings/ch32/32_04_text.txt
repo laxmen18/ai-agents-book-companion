@@ -1,0 +1,13 @@
+PLAN(tasks T, state s):
+    if T is empty: return []
+    t <- first(T)
+    if t is primitive:
+        o <- operator for t
+        if pre(o) holds in s:
+            return [o] + PLAN(rest(T), apply(eff(o), s))
+        else: FAIL
+    else:
+        for each method m for t whose pre(m) holds in s:
+            result <- PLAN(subtasks(m) + rest(T), s)
+            if result is not FAIL: return result
+        FAIL

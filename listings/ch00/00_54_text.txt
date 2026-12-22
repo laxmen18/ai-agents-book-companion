@@ -1,0 +1,5 @@
+mean   658
+median 280.0
+p90    350
+p95    4100
+mean without the slow one 275.55555555555554

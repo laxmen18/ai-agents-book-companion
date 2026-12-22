@@ -1,0 +1,15 @@
+- entry_point: retrieved_document
+  trust: low
+  reaches_context: directly, as rendered passages
+  volume: ~8 per run
+  who_can_write_it: "anyone with write access to the KB; 140 people"
+  delimited: true              # rendered inside a labelled envelope
+  filtered: "hidden-text stripping only"
+  what_it_can_reach:
+    tools: [search_kb, read_account, draft_reply]
+    data: [customer record for THIS ticket only]
+    egress: [none directly; the reply is rendered to a support agent]
+  structural_controls:
+    - "account tool scoped to the ticket's customer at capability mint"
+    - "refund tool not in this agent's capability set at all"
+  residual_risk: "can influence the drafted reply's content; a human sends it"

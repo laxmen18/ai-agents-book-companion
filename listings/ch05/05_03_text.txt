@@ -1,0 +1,2 @@
+"a" | "7" | "f" | "3" | "d" | "9" | "e" | "2" | "-" | "4" | "b" | "1" | "c"
+13 tokens, 13 characters, 1.0 characters per token

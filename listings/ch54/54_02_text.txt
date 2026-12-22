@@ -1,0 +1,7 @@
+established:
+  - "REGION_TIERS is defined only in src/billing/regions.py"
+      via: references(REGION_TIERS) at step 12
+  - "the EU-WEST region was added upstream on 2026-03-09"
+      via: git log -S 'EU-WEST' at step 19
+  - "the tier column is NOT NULL"
+      via: read of migrations/0041_add_tier.sql at step 44

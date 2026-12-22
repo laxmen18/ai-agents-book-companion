@@ -1,0 +1,11 @@
+src/billing/regions.py
+<<<<<<< SEARCH
+REGION_TIERS = {
+    "EU": Tier.STANDARD,
+    "US": Tier.STANDARD,
+=======
+REGION_TIERS = {
+    "EU": Tier.STANDARD,
+    "EU-WEST": Tier.STANDARD,
+    "US": Tier.STANDARD,
+>>>>>>> REPLACE

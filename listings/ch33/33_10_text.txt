@@ -1,0 +1,5 @@
+
+On a code-repair search with the node keyed by the diff, roughly 18% of expansions are transposition hits `[VERIFY: measure on the fixed task set]`, which is 18% of the expansion cost saved for about twelve lines. Note that `existing.parent` is not updated: a node has one parent for backpropagation purposes, and rewiring it to the shorter path is a refinement with a subtle correctness argument that is not worth making here.
+
+And batched evaluation, which changes the shape of the loop:
+

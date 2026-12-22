@@ -1,0 +1,7 @@
+# .agent/couplings.yaml
+- source: proto/billing.proto
+  affects: [services/api/gen/, services/worker/gen/, clients/web/src/gen/]
+  note: regenerate with `make proto` after any change
+- source: config/feature_flags.yaml
+  affects: [services/**]
+  note: flags are read by name; grep for the flag string

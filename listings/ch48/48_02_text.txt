@@ -1,0 +1,10 @@
+Found 3 passages (searched 2.1M, best score 0.81, threshold 0.55).
+
+[1] policy-4471 · "Refunds > EU tier" · updated 2026-03-02 · score 0.81
+    Claims from EU-tier customers may be submitted within 60 days...
+
+[2] policy-2210 · "Refunds > General" · updated 2024-11-18 · score 0.68
+    The standard refund window is 30 days from delivery...
+
+[3] faq-88 · "Common questions" · updated 2025-06-02 · score 0.57
+    Q: How long do I have to request a refund? A: Usually 30 days...

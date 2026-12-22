@@ -1,0 +1,20 @@
+{
+ "choices": [
+  {
+   "message": {
+    "role": "assistant",
+    "content": [
+     {
+      "type": "text",
+      "text": "The order is refundable."
+     }
+    ]
+   },
+   "finish_reason": "tool_calls"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 10,
+  "completion_tokens": 5
+ }
+}

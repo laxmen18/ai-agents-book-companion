@@ -1,0 +1,21 @@
+plan (shown to the user at 0:20)
+  Q1 who are the three largest vendors (by what measure?)
+  Q2 pricing model of each, 2024 vs now
+  Q3 stated reasons for each change
+  Q4 analyst and customer reaction (optional)
+
+time  srcs claims open   novelty controller
+0:02     0     0 Q1-Q4     -     research Q1
+0:06    14    19 Q2-Q4    1.4    research Q2 (Q1: 2 sources agree)
+0:15    52    71 Q3,Q4    1.1    research Q3
+0:24    88   104 Q4       0.6    research Q4
+0:29   103   112 none     0.5    strengthen weakest claims
+0:33   117   118 none     0.2    STOP: coverage + low novelty
+0:33                             assemble report (7 sections)
+0:41                             done: 9 pages, 64 citations
+                                 (5 repaired, 1 removed)
+
+cost $6.80 of $12.00; stop reason: coverage_and_low_novelty
+open in report: Q3 for vendor C (no stated reason found; says so)
+contradictions reported: 1 (vendor B change date differs by one
+  quarter between press release and earnings call; both cited)

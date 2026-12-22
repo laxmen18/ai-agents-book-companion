@@ -1,0 +1,31 @@
+== ch74quant
+  llama3.2:3b-instruct-fp16: tool-call valid 0.942, retrieval@16k 0.50
+  llama3.2:3b-instruct-q8_0: tool-call valid 0.933, retrieval@16k 0.50
+  llama3.2:3b-instruct-q4_K_M: tool-call valid 0.925, retrieval@16k 0.50
+  llama3.2:3b-instruct-q3_K_M: tool-call valid 0.733, retrieval@16k 0.50
+  saved companion\local\results\ch74_quant_20261221-112939.json
+== ch73
+  5000: uncached 5.80s cached 0.68s
+  15000: uncached 10.31s cached 1.11s
+  30000: uncached 27.52s cached 2.37s
+  saved companion\local\results\ch73_prefix_cache_20261221-113835.json
+== ch74cpu
+  llama3.2:1b GPU: prefill 10737 tok/s decode 159.16161618673638
+  llama3.2:1b CPU: prefill 86 tok/s decode 17.46713449475222
+  llama3.2:3b GPU: prefill 3747 tok/s decode 92.47779810362717
+  llama3.2:3b CPU: prefill 72 tok/s decode 9.161826049276023
+  saved companion\local\results\ch74_cpu_gpu_20261221-114203.json
+== ch10
+  Tool-call step: ttft 9.12s decode 1.41s
+  Reasoning step: ttft 5.06s decode 36.66s
+  Final answer: ttft 11.07s decode 0.53s
+  saved companion\local\results\ch10_call_shapes_20261221-114908.json
+== ch11
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch11_trace.py --endpoint http://127.0.0.1:11435/v1/chat/completions --model llama3.2:3b --runs 20
+  saved companion\local\results\ch11_trace_20261221-115021.json
+== ch74conc
+  c=1: 0.16 steps/s ttft p50 2.87s
+  c=2: 0.26 steps/s ttft p50 2.95s
+  c=4: 0.32 steps/s ttft p50 3.85s
+  c=8: 0.34 steps/s ttft p50 3.41s
+  saved companion\local\results\ch74_concurrency_20261221-115545.json

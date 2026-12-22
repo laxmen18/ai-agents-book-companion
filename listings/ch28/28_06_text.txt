@@ -1,0 +1,7 @@
+procedure  p_012  "refund a double charge"
+  preconditions  ["order has 2+ charges within 60s", "customer has no open dispute"]
+  steps          ["verify with get_charges", "refund the later charge",
+                  "note the ticket", "reply with the refund id"]
+  learned_from   [ep_8812, ep_9014, ep_9111]
+  success_rate   0.94 over 51 uses
+  last_used      2026-09-19

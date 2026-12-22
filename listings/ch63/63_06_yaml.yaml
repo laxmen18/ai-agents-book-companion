@@ -1,0 +1,9 @@
+# egress policy for the support agent
+default: deny
+allow:
+  - host: api.internal.example.com
+    ports: [443]
+  - host: kb.internal.example.com
+    ports: [443]
+dns:
+  resolver: internal-only          # external names do not resolve

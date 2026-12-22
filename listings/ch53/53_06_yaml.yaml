@@ -1,0 +1,7 @@
+# .agent/project.yaml
+build: make build
+test: pytest -q
+test_one: pytest -q {path}::{name}
+lint: ruff check .
+typecheck: mypy src/
+setup: uv sync --frozen

@@ -1,0 +1,21 @@
+runbook: checkout-5xx-after-deploy
+applies_when: {alert: "checkout-api 5xx", recent_deploy_within: 2h}
+steps:
+  - id: 1
+    type: check
+    query: "error rate by version, last 30m"
+    look_for: "errors concentrated on the new version"
+  - id: 3
+    type: check
+    action: "diff config between current and previous version"
+  - id: 4
+    type: decide
+    if: "config or code change explains the errors"
+    then: 5
+    else: escalate
+  - id: 5
+    type: act
+    action: rollback
+    target: "{service} in {region} to previous version"
+    preconditions: ["no schema migration in the release", "stateless service"]
+    approval: incident_commander

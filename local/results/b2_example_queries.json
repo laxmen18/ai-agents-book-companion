@@ -1,0 +1,1483 @@
+{
+ "get_order": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Get my order with id 123",
+  "What is the total cost of my order from last week?"
+ ],
+ "list_orders": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Orders with status 'pending' and date created after 2022-01-01",
+  "List all orders in descending order of date created"
+ ],
+ "create_order": [
+  "Create an order for John Doe with a total of $100, including a t-shirt ($20), a hoodie ($30), and a pair of jeans ($50).",
+  "Create an order for a new customer, Jane Smith, with a total of $200, including a laptop ($150), a monitor ($30), and a keyboard ($20).",
+  "Create an order for a customer who has previously purchased an item, and update their order history to include a new item, a book ($15)."
+ ],
+ "update_order": [
+  "update_order status=completed customer_name=John Doe",
+  "update_order total=100.99 delivery_address=123 Main St",
+  "update_order product=book quantity=5"
+ ],
+ "cancel_order": [
+  "Cancel my order 1234 due to product not arriving on time",
+  "Cancel the order I placed 2 days ago, I changed my mind",
+  "Cancel my order and provide a full refund"
+ ],
+ "search_orders": [
+  "search_orders for \"product: iPhone 13\"",
+  "search_orders for \"customer: John Doe\"",
+  "search_orders for \"date: 2022-01-01 to 2022-01-31"
+ ],
+ "export_orders": [
+  "export orders since 2022-01-01 as csv",
+  "export orders created after 2020-01-01 in json format",
+  "export orders with status 'shipped' and customer location 'usa' as csv"
+ ],
+ "archive_order": [
+  "Archive Order #12345",
+  "Archive Order for Customer ID 67890",
+  "Archive Order Placed on 2022-01-01"
+ ],
+ "assign_order": [
+  "Assign a order to John Smith by email, due date: 2023-02-15",
+  "Generate an order assignment email for a new employee, including job title and start date",
+  "Create an order assignment template with a default subject line and email body for a team lead to use"
+ ],
+ "comment_on_order": [
+  "Get a summary of an order's status",
+  "Add a note to an order that is about to ship",
+  "Show the history of a specific order"
+ ],
+ "get_invoice": [
+  "Here are 3 short, varied things a user might ask for that the tool handles:",
+  "get_invoice: Find all invoices sent to John Doe",
+  "get_invoice: Get the total amount of the invoice with id 123"
+ ],
+ "list_invoices": [
+  "Here are 3 short, varied things a user might ask for that this tool handles:",
+  "List all invoices, newest first",
+  "List all paid invoices, newest first"
+ ],
+ "create_invoice": [
+  "Business Owner - Create an invoice for the services rendered to John Doe on January 1st, 2024, for $1000.",
+  "Tax Professional - Generate an invoice for the tax return services provided to Jane Smith on February 15th, 2024, with a tax amount of $500 and a filing fee of $200.",
+  "Freelancer - Create an invoice for the web design services provided to ABC Corporation on March 20th, 2024, with a design fee of $1500 and a monthly maintenance fee of $200."
+ ],
+ "update_invoice": [
+  "update_invoice get_status 12345",
+  "update_invoice add_line_item 67890 description $100.00",
+  "update_invoice update_address 34567 new_address"
+ ],
+ "cancel_invoice": [
+  "cancel_invoice \"I'm disputing this invoice due to an error on my part\" - to cancel an invoice with a reason.",
+  "cancel_invoice \"I've paid the invoice in full\" - to cancel an invoice once payment has been made.",
+  "cancel_invoice \"I'm switching to a different provider\" - to cancel an invoice due to a change in business circumstances."
+ ],
+ "search_invoices": [
+  "search_invoices: Find invoices sent to a customer named \"John Doe\"",
+  "search_invoices: Get invoice numbers for all invoices sent in January 2022",
+  "search_invoices: What is the total amount of all outstanding invoices?"
+ ],
+ "export_invoices": [
+  "Here are 3 short, varied things a user might ask for that this tool handles:",
+  "Invoices created after January 1st, 2022 as CSV.",
+  "Export all invoices with a status of \"Paid\" in JSON format."
+ ],
+ "archive_invoice": [
+  "archive_invoice 12345",
+  "archive_invoice --all",
+  "archive_invoice --pending"
+ ],
+ "assign_invoice": [
+  "assign_invoice: Assign an invoice to John Doe via email, with the invoice number 12345 and payment amount $1000.",
+  "assign_invoice: Get the list of all invoices that are overdue for payment, sorted by due date.",
+  "assign_invoice: Assign an invoice to a specific group of users (e.g. \"All Employees\") via email, with a custom subject line and payment instructions."
+ ],
+ "comment_on_invoice": [
+  "Get a statement of all comments added to an invoice.",
+  "Comment on an invoice with a description.",
+  "Get a user's comment history for a specific invoice."
+ ],
+ "get_customer": [
+  "get_customer 123 to see details about John Doe, who bought from us last year",
+  "get_customer 456 to retrieve the order history of a company called XYZ Inc.",
+  "get_customer 789 to find the address of a customer who made a purchase in the last quarter"
+ ],
+ "list_customers": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Customer list, sorted newest first",
+  "List all customers, exclude inactive"
+ ],
+ "create_customer": [
+  "create_customer \"John Doe\" \"john.doe@example.com\" \"123 Main St Anytown USA 12345",
+  "create_customer \"Acme Inc.\" \"sales@acmeinc.com\" \"456 Elm St Othertown USA 67890",
+  "create_customer \"Jane Smith\", \"jane.smith@example.com\", \"789 Oak St Smalley USA 34567"
+ ],
+ "update_customer": [
+  "update_customer - update_email customer_id=12345 new_email=john.doe@example.com",
+  "update_customer - update_address customer_id=67890 new_address=123 Main St, Anytown USA",
+  "update_customer - update_phone customer_id=34567 new_phone=555-1234"
+ ],
+ "cancel_customer": [
+  "Cancel a customer named John Doe for non-payment of invoice #1234.",
+  "Cancel a recurring subscription for company XYZ due to service no longer needed.",
+  "Cancel customer account ABC Inc. for excessive returns."
+ ],
+ "search_customers": [
+  "Find all customers with the word \"software\" in their description",
+  "Get the total number of customers from New York",
+  "List the top 5 customers by total spend over the last quarter"
+ ],
+ "export_customers": [
+  "export_customers created after '2022-01-01' as csv",
+  "export_customers created before '2020-01-01' as json",
+  "export_customers with country 'USA' as csv"
+ ],
+ "archive_customer": [
+  "archive_customer user123 to remove from sales reports",
+  "hide_customer 456 from customer search results",
+  "delete_customer customer789 from all records"
+ ],
+ "assign_customer": [
+  "assign_customer \"john.doe@example.com\" \"jane_smith@example.com",
+  "assign_customer \"johndoe@example.com\" \"janesmith@example.com",
+  "assign_customer \"john.doe@domain.com\" \"jane.smith@domain.com"
+ ],
+ "comment_on_customer": [
+  "Add a comment to customer ID 1234",
+  "Add a comment to the order with product ID 5678",
+  "Add a comment to the customer with email address john.doe@example.com"
+ ],
+ "get_ticket": [
+  "get_ticket 1234 - Get the details of a ticket with ID 1234.",
+  "get_ticket --get-all - Get a list of all tickets.",
+  "get_ticket 1234 --get-status - Get the status of a ticket with ID 1234."
+ ],
+ "list_tickets": [
+  "Open tickets",
+  "Status: assigned",
+  "Priority: high"
+ ],
+ "create_ticket": [
+  "Create a new ticket for a missing package that was supposed to be delivered last week and it still hasn't arrived.",
+  "Create a new ticket for a software issue with our online ordering system that keeps crashing.",
+  "Create a new ticket for a customer complaint about a product that doesn't fit the advertised specifications."
+ ],
+ "update_ticket": [
+  "update_ticket field=subject description=bug report created_by=JohnDoe status=In Progress",
+  "update_ticket field=priority value=High project=Marketing ticket_id=12345",
+  "update_ticket field=assignee email=john.doe@example.com"
+ ],
+ "cancel_ticket": [
+  "cancel_ticket reason=\"issue with order delivery\"",
+  "cancel_ticket reason=\"product not as described\"",
+  "cancel_ticket reason=\"technical issue with website"
+ ],
+ "search_tickets": [
+  "Open \"Find all tickets related to product issue\"",
+  "Find the ticket number of a customer who has reported an issue with a product",
+  "List all tickets assigned to a specific support agent"
+ ],
+ "export_tickets": [
+  "export_tickets --since \"2022-01-01\" --format csv",
+  "export_tickets --since \"2022-01-01\" --format json --fields title,description",
+  "export_tickets --since \"2022-01-01\" --format csv --include-attached-files"
+ ],
+ "archive_ticket": [
+  "archive_ticket <ticket_number>",
+  "archive_ticket --all",
+  "archive_ticket --status <status_code>"
+ ],
+ "assign_ticket": [
+  "assign_ticket: Assign a ticket to user1@example.com.",
+  "assign_ticket: What is the current ticket assigned to John Doe?",
+  "assign_ticket: I need to assign a ticket to Jane Smith, what is the next available ticket number?"
+ ],
+ "comment_on_ticket": [
+  "Get the comment on ticket 12345",
+  "Create a new comment on ticket 67890",
+  "Get all comments on a specific ticket 12345"
+ ],
+ "get_shipment": [
+  "get_shipment 12345",
+  "get_shipment by package details",
+  "get_shipment from location"
+ ],
+ "list_shipments": [
+  "Here are 3 short, varied things a user might ask for that this tool handles:",
+  "Current shipments, in order from newest to oldest",
+  "Show me all shipments with status \"out for delivery"
+ ],
+ "create_shipment": [
+  "create_shipment Create a new shipment with tracking number and expected delivery date",
+  "create_shipment Create a shipment with specific carrier and package details",
+  "create_shipment Generate a shipment with automatic calculated shipping costs"
+ ],
+ "update_shipment": [
+  "update_shipment: Set shipment status to \"out for delivery\" and update tracking number to \"ABC123\".",
+  "update_shipment: Update shipment weight from 50 lbs to 60 lbs and add a note about additional packaging.",
+  "update_shipment: Change shipment delivery date from March 15 to March 22 and update the recipient's name to \"John Smith\"."
+ ],
+ "cancel_shipment": [
+  "Cancel shipment to address 123 Main St, Anytown USA, due to incorrect address, please.",
+  "Cancel my shipment of electronics to 456 Elm St, Othertown USA, as the item is no longer needed.",
+  "Cancel a shipment of flowers to a customer at 789 Oak St, Nowheretown USA, as the order was for the wrong date."
+ ],
+ "search_shipments": [
+  "track a parcel with tracking number XXXX",
+  "find all shipments with a specific country of origin",
+  "list all upcoming shipments for a particular customer"
+ ],
+ "export_shipments": [
+  "export_shipments -export all shipments created since 2022-01-01 as a CSV file",
+  "export_shipments -export all shipments created after 2022-01-01 as a JSON file",
+  "export_shipments -export only active shipments (status == \"shipped\") from the last 30 days as a CSV file"
+ ],
+ "archive_shipment": [
+  "archive a shipment with id 123 for delivery on 2023-02-15",
+  "remove all archived shipments from the current list",
+  "get all archived shipments that were for delivery in 2022"
+ ],
+ "assign_shipment": [
+  "Assign a shipment to John Smith at XYZ Corporation via email and include tracking information.",
+  "Send an email to Jane Doe at ABC Company with a shipment to be delivered on Friday, including a link to track the package.",
+  "Assign a shipment to a specific person based on their email address, tracking number and package details."
+ ],
+ "comment_on_shipment": [
+  "Get the status of a shipment.",
+  "Get the tracking number of a shipment.",
+  "Add a comment to a shipment with the tracking number 123456."
+ ],
+ "get_refund_request": [
+  "get_refund_request 12345",
+  "get_refund_requests_by_customer_id 12345",
+  "get_average_amount_refund_requests_for_customer 67890"
+ ],
+ "list_refund_requests": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "List all refund requests",
+  "List all refund requests that have been declined"
+ ],
+ "create_refund_request": [
+  "Create a new refund_request for a customer who purchased an item on January 1st of this year and received a damaged product, requesting a full refund of $100.",
+  "Create a refund_request for a customer who ordered a digital product, but the download link is not working, asking for a refund of $50.",
+  "Create a refund_request for a customer who received a product that was not as described, requesting a partial refund of $75."
+ ],
+ "update_refund_request": [
+  "update_refund_request customer_id=12345 status=\"pending",
+  "update_refund_request date_requested=\"2023-02-15\" amount=-10.99",
+  "update_refund_request reason=\"Order returned due to defect"
+ ],
+ "cancel_refund_request": [
+  "User might ask: \"Cancel my refund request for order 12345 due to item damaged.",
+  "User might ask: \"Cancel my refund request for purchase on 02/10/2023 because the product didn't fit.",
+  "User might ask: \"Cancel my refund request for transaction ID: ABC123, please provide a refund reason."
+ ],
+ "search_refund_requests": [
+  "Search for refund requests containing \"order failed\" and including a customer's email address \"user@example.com\".",
+  "Show me all refund requests with a status of \"pending\" and created on or after January 1st, 2022.",
+  "List the top 5 refund requests with the most requests made by a single customer."
+ ],
+ "export_refund_requests": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "export refund_requests from 2022-01-01 to 2022-12-31 as csv",
+  "export refund_requests created after 2020-01-01 in json"
+ ],
+ "archive_refund_request": [
+  "User: \"Archive my refund request from last year so it doesn't show up in the current year's reports.",
+  "User: \"Can you archive the refund request for the order #12345, it was a mistake and I don't need it anymore.",
+  "User: \"I just received my refund, can you please archive the refund request associated with this payment so it's no longer visible in my account."
+ ],
+ "assign_refund_request": [
+  "Assign a refund request to a specific employee, John Doe, with email johndoe@example.com.",
+  "Request a refund for order #1234, which was placed by Jane Smith, with email janesmith@example.com.",
+  "Assign a refund request to all customers who made a purchase in the last 30 days, with email customers@example.com."
+ ],
+ "comment_on_refund_request": [
+  "Create a refund request for $1000 and add a comment saying \"Payment was delayed",
+  "Create a refund request for $500 and add a comment saying \"Item was damaged during shipping",
+  "Get the comment for a refund request with ID 123"
+ ],
+ "get_product": [
+  "get_product 123",
+  "get_product product_name",
+  "get_product 456"
+ ],
+ "list_products": [
+  "list_products newest",
+  "list_products newest active",
+  "list_products newest cancelled"
+ ],
+ "create_product": [
+  "create_product 1 name=\"Smartphone\" description=\"A modern smartphone with advanced features",
+  "create_product 2 name=\"Laptop\" description=\"A powerful laptop for work and play",
+  "create_product 3 name=\"Gaming Console\" description=\"A high-performance gaming console for ultimate gaming experience"
+ ],
+ "update_product": [
+  "update_product price=9.99 description=\"New and Improved\"",
+  "update_product category id=123 inventory_level=50",
+  "update_product name=\"Product X\" image_url=\"https://example.com/image.jpg"
+ ],
+ "cancel_product": [
+  "Cancel_product product_id: Cancel the \"Smartwatch\" product with the reason \"outdated technology\".",
+  "Cancel_product product_id=123: Cancel the product with ID 123.",
+  "Cancel_product product_id=abc: Cancel the product with ID \"abc\" (invalid product ID)."
+ ],
+ "search_products": [
+  "search_products what are the latest products added to the catalog",
+  "search_products find products with category \"Electronics",
+  "search_products products with price range $50-$100"
+ ],
+ "export_products": [
+  "export_products --since \"2022-01-01\" --format csv",
+  "export_products --since \"2022-01-01\" --format json --output products.json",
+  "export_products --since \"2022-01-01\" --format csv --output export.csv"
+ ],
+ "archive_product": [
+  "archive_product all",
+  "hide_product \"Smartwatch",
+  "archive_product specific \"iPhone 14"
+ ],
+ "assign_product": [
+  "assign_product email \"john.doe@example.com\" \"product1",
+  "assign_product email \"jane.smith@example.com\" \"product2",
+  "assign_product email \"bob.johnson@example.com\" \"product3"
+ ],
+ "comment_on_product": [
+  "Get product comments for an item with ID 1234.",
+  "List all comments for a specific product with name \"New Smartwatch\".",
+  "Get the number of comments for a product with ID 5678."
+ ],
+ "get_stock_item": [
+  "get_stock_item 12345",
+  "get_stock_item 67890",
+  "get_stock_item GET StockItem By Name"
+ ],
+ "list_stock_items": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "List all stock items with status \"in stock\" in newest order",
+  "List stock items with status \"out of stock\" and quantity greater than 100, in newest order"
+ ],
+ "create_stock_item": [
+  "create_stock_item name=\"Product A\" quantity=100 location=\"Warehouse 1\" supplier=\"ABC Inc.",
+  "create_stock_item name=\"Product B\" quantity=50 location=\"Warehouse 2\" supplier=\"XYZ Corp.",
+  "create_stock_item name=\"Product C\" quantity=200 barcode=\"0123456789\" expiration_date=\"2024-12-31"
+ ],
+ "update_stock_item": [
+  "update_stock_item quantity=10 where item_id=123",
+  "update_stock_item description=\"New description\" where item_id=456",
+  "update_stock_item price=9.99 where item_id=789"
+ ],
+ "cancel_stock_item": [
+  "Cancel stock item because it was damaged during shipping.",
+  "Cancel stock item due to expired product code.",
+  "Cancel stock item as it was overstocked and no longer needed."
+ ],
+ "search_stock_items": [
+  "search_stock_items: Find all stock items with a quantity less than 10 and a reorder point of \"30 days\".",
+  "search_stock_items: List all stock items with a supplier name containing \"Acme\".",
+  "search_stock_items: Get the total value of all stock items with a current quantity above 50."
+ ],
+ "export_stock_items": [],
+ "archive_stock_item": [
+  "archive_stock_item 1234",
+  "show archived stock items",
+  "list all stock items with item 5678 archived"
+ ],
+ "assign_stock_item": [
+  "assign_stock_item email@example.com person_a",
+  "assign_stock_item 1234567890 item_b",
+  "assign_stock_item person_c \"123 Main St, Anytown, USA"
+ ],
+ "comment_on_stock_item": [
+  "Get a comment for an item with id 123",
+  "Create a new comment for a user with id 456 on a stock item with name \"Product A",
+  "List all comments for a specific stock item with id 789"
+ ],
+ "get_supplier": [
+  "get_supplier 1234 - Get supplier details for the company with id 1234",
+  "get_supplier 5678 - Get supplier details for the company with id 5678",
+  "get_supplier by_name \"ABC Inc.\" - Get supplier details for the company named \"ABC Inc."
+ ],
+ "list_suppliers": [
+  "Here are three short, varied things a user might ask for that the list_suppliers tool handles:",
+  "Suppliers with status 'active', sorted newest first",
+  "Suppliers from Europe, sorted newest first"
+ ],
+ "create_supplier": [
+  "Create a new supplier and add it to the list of existing suppliers, including name, email, and phone number.",
+  "Create a new supplier and add it to the list of existing suppliers, including name, email, and phone number, and also include a brief description of the supplier.",
+  "Create a new supplier and add it to the list of existing suppliers, and also generate a unique supplier ID and update the supplier's details with the ID."
+ ],
+ "update_supplier": [
+  "update_supplier: Update the supplier name for ID 12345",
+  "update_supplier: Change the contact email for supplier ID 67890 to newemail@example.com",
+  "update_supplier: Update the supplier rating for ID 11111 from 4 to 5"
+ ],
+ "cancel_supplier": [
+  "Cancel a supplier, 'they didn't deliver on time'.",
+  "Cancel a supplier, 'due to poor product quality'.",
+  "Cancel a supplier, 'due to a change in business strategy'."
+ ],
+ "search_suppliers": [
+  "Find suppliers of electronics components",
+  "Get a list of all our current suppliers for textiles",
+  "Recommend suppliers for importing furniture from Asia"
+ ],
+ "export_suppliers": [
+  "export_suppliers --export-from date=2022-01-01 --format csv",
+  "export_suppliers --export-from date=2022-01-01 --format json --include-name --exclude-price",
+  "export_suppliers --export-from date=2022-01-01 --include-id --format csv --sort column=supplier_id"
+ ],
+ "archive_supplier": [
+  "Archive supplier: Archive the supplier \"ABC Inc.\" so it no longer appears in lists.",
+  "Archive supplier: Set the supplier \"XYZ Corp.\" to be archived and remove it from the supplier list.",
+  "Archive supplier: Make the supplier \"DEF Ltd.\" inactive and remove it from the lists."
+ ],
+ "assign_supplier": [
+  "Assign a new supplier to John Doe for the electronics order, send a confirmation email to both John and the IT department.",
+  "Get a list of all assigned suppliers for the marketing team, sorted alphabetically.",
+  "Send a notification to the procurement team when a supplier's rating falls below 70%"
+ ],
+ "comment_on_supplier": [
+  "Get the status of a supplier.",
+  "Comment on a supplier with a specific reason.",
+  "Find suppliers by keyword or region."
+ ],
+ "get_employee": [
+  "get_employee 123",
+  "get_employee 456",
+  "get_employee 789"
+ ],
+ "list_employees": [
+  "list_employees - John Doe, Manager",
+  "list_employees - Jane Smith, Software Engineer",
+  "list_employees - David Lee, Developer, Available"
+ ],
+ "create_employee": [
+  "create_employee: Create a new employee named John Doe with job title \"Software Engineer\" and salary 80000.",
+  "create_employee: Create a new employee named Jane Smith with job title \"Marketing Manager\" and salary 60000.",
+  "create_employee: Create a new employee named Bob Brown with job title \"Sales Representative\" and salary 55000."
+ ],
+ "update_employee": [
+  "update_employee --name John Doe --email johndoe@example.com",
+  "update_employee --department Sales --manager Jane Smith",
+  "update_employee --salary 50000 --position Manager"
+ ],
+ "cancel_employee": [
+  "Cancel employee, reason: \"performance issues\" and employee: \"John Doe\" to delete John Doe from staff and cancel his employment.",
+  "Cancel employee, reason: \"relocation\" and employee: \"Jane Smith\" to cancel Jane Smith's employment due to her relocation.",
+  "Cancel all employees that have been with the company for more than 2 years."
+ ],
+ "search_employees": [
+  "Find all employees with the keyword \"sales\" in their name or email.",
+  "Get the email address of John Doe.",
+  "List all employees who work in the \"Marketing\" department."
+ ],
+ "export_employees": [
+  "export employees created after January 1, 2022, in CSV format",
+  "export JSON list of all employees with role 'Manager' and salary above 100000",
+  "export a list of all employees with 'John Doe' in their name, one per line, in JSON format"
+ ],
+ "archive_employee": [
+  "archive_employee John Doe to stop receiving performance reviews",
+  "archive_employee Jane Smith to remove from employee directory",
+  "archive_employee all employees to stop sending weekly company updates"
+ ],
+ "assign_employee": [
+  "assign_employee email \"john.doe@example.com\" to person \"Jane Doe",
+  "Find person assigned to \"John Smith",
+  "Assign employee \"Jane Doe\" to person \"John Smith"
+ ],
+ "comment_on_employee": [
+  "Get the most recent comment made by a specific employee.",
+  "Update an existing comment made by an employee.",
+  "Add a comment to a specific employee."
+ ],
+ "get_payslip": [
+  "get_payslip 12345 to view an employee's payslip details",
+  "get_payslip 67890 to retrieve a specific payslip by its ID",
+  "get_payslip --all to display a list of all available payslips"
+ ],
+ "list_payslips": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "\u2022 Can you list all my payslips, newest first?",
+  "\u2022 I've just been paid, can you list my latest payslip?"
+ ],
+ "create_payslip": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Request a payslip for John Doe, effective from January 1st, 2024.",
+  "Generate a payslip for a specific pay period, e.g. \"create payslip for the last pay period of 2023\"."
+ ],
+ "update_payslip": [
+  "Update payslip to include additional income from freelance work, specifying the amount and period.",
+  "Find payslip number with earnings over $10,000.",
+  "Get payslip details for employee with ID 12345."
+ ],
+ "cancel_payslip": [
+  "To cancel a payslip, enter 'cancel_payslip <reason>' where <reason> is the explanation for cancelling the payslip, e.g. 'cancel_payslip \"Medical leave\"'.",
+  "To view the status of a payslip, use 'view_payslip_status <payslip_id>' where <payslip_id> is the unique identifier for the payslip.",
+  "To update an employee's pay details, use 'update_pay_details <employee_id> <new_pay_rate> <new_pay_frequency>' where <employee_id> is the unique identifier for the employee,"
+ ],
+ "search_payslips": [
+  "Search_payslips: \"How much did I get paid last month?\"",
+  "Search_payslips: \"Can you find my payslip from 2022?",
+  "Search_payslips: \"What is my current salary?"
+ ],
+ "export_payslips": [
+  "export_payslips created since 2022-01-01 as csv",
+  "export_payslips created since 2022-01-01 as json",
+  "export_payslips created before 2020-01-01 as csv"
+ ],
+ "archive_payslip": [
+  "Hide all payslips from the current year",
+  "Remove archived payslips from the monthly payslip summary",
+  "Archive payslips for the next 6 months"
+ ],
+ "assign_payslip": [
+  "Assign a payslip to a person for the current pay period and send it to their primary email address.",
+  "Find the payslip for a specific pay period and date range, and provide the details for a particular employee.",
+  "Get a list of all payslips assigned to a specific person, grouped by pay period and date range."
+ ],
+ "comment_on_payslip": [
+  "Add a comment to a payslip stating \"Payment received for last week's work\".",
+  "Display the current date that the comment can be added to the payslip.",
+  "List all comments currently on a payslip."
+ ],
+ "get_timesheet": [
+  "get_timesheet 123 to see if the employee worked any hours on that date",
+  "What are the hours for John Doe's timesheet from last week",
+  "get_timesheet 456 to see the hours worked on that specific project"
+ ],
+ "list_timesheets": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "This tool can be used to:",
+  "List all my open timesheets in descending order, so the most recent ones are at the top."
+ ],
+ "create_timesheet": [
+  "create_timesheet for John Doe",
+  "create_timesheet for team lead",
+  "create_timesheet and add project \"Marketing Campaign"
+ ],
+ "update_timesheet": [
+  "update_timesheet: Change the status of a specific timesheet ID to \"approved\" from \"pending\".",
+  "update_timesheet: Update the hours worked for a specific project ID from 10 to 15.",
+  "update_timesheet: Change the start date of a timesheet for a particular employee to January 1, 2022."
+ ],
+ "cancel_timesheet": [
+  "Create a new timesheet for John Doe, with hours worked from 9am to 5pm.",
+  "Update the reason for canceling the current timesheet to \"Illness\" and reschedule for the next day.",
+  "Show me all upcoming timesheets for the current week."
+ ],
+ "search_timesheets": [
+  "User: How many hours did John work on the project that started last quarter?",
+  "User: I'm looking for a timesheet from January 1st to March 31st, 2022. Can you search for that date range?",
+  "User: What are the most common reasons for an employee's time being marked as \"unapproved\" on our recent timesheets?"
+ ],
+ "export_timesheets": [
+  "export_timesheets created since 2022-01-01 export_timesheets export all timesheets in CSV format export_timesheets export all timesheets in JSON format"
+ ],
+ "archive_timesheet": [
+  "archive_timesheet 1234567890",
+  "hide_completed_timesheets",
+  "archive_timesheet_user 1234567890"
+ ],
+ "assign_timesheet": [
+  "Assign a timesheet to John Doe with 5 hours worked on project ABC on Monday of this week.",
+  "Schedule a weekly timesheet reminder for all team members to be sent every Friday morning.",
+  "Send a timesheet to Jane Smith with 2 hours worked on project XYZ on Tuesday last week and 3 hours worked on project DEF on Wednesday this week."
+ ],
+ "comment_on_timesheet": [
+  "Get the latest comment on a specific timesheet ID.",
+  "Find all comments for a particular timesheet project ID.",
+  "List all timesheets with comments, sorted by date."
+ ],
+ "get_meeting": [
+  "get_meeting 1234 - Retrieves a meeting by its unique identifier.",
+  "get_meeting_by_name \"Strategy Meeting\" - Retrieves a meeting by its name.",
+  "get_meeting_by_date \"2023-03-15\" - Retrieves a meeting by its scheduled date."
+ ],
+ "list_meetings": [
+  "with status \"in progress"
+ ],
+ "create_meeting": [
+  "create_meeting --name \"Marketing Strategy\" --date 2024-02-20 --time 10:00 --location \"Conference Room A\" --attendees \"John Doe, Jane Smith, Bob Johnson",
+  "create_meeting --name \"Product Launch\" --date 2024-03-15 --time 14:00 --location \"The Hotel Ballroom\" --attendees \"Marketing Team, Sales Team",
+  "create_meeting --name \"Quarterly Review\" --date 2024-06-30 --time 10:30 --location \"Conference Room B\" --attend"
+ ],
+ "update_meeting": [
+  "update_meeting: Add a new field 'attendees' to an existing meeting with the ID 123, and populate it with the names 'John Doe' and 'Jane Smith'.",
+  "update_meeting: Update the start time of an existing meeting with the ID 456 to 2 hours earlier than its current time.",
+  "update_meeting: Replace the topic of an existing meeting with the ID 789 with 'Company Annual Review Meeting'."
+ ],
+ "cancel_meeting": [
+  "To cancel a meeting on Monday at 2 PM due to unforeseen circumstances, I would like to provide the reason \"Unexpected illness\" and invite the team to reschedule for another day.",
+  "Can you cancel my meeting with John for today at 10 AM due to technical issues?",
+  "I'm rescheduling my meeting with the marketing team for tomorrow at 1 PM, can you please update the time and send a reminder to the team?"
+ ],
+ "search_meetings": [
+  "Search_meetings can be used to find all meetings with the word \"project\" in the title, meeting notes, or attendee names.",
+  "Search_meetings can be used to find all meetings that started in 2022.",
+  "Search_meetings can be used to find a specific meeting with the meeting ID \"12345\"."
+ ],
+ "export_meetings": [
+  "export_meetings export all meetings created since January 1, 2022 as JSON",
+  "export_meetings export only meeting attendees with the title \"Weekly Team Meeting\" as CSV",
+  "export_meetings export meetings scheduled for next week as CSV"
+ ],
+ "archive_meeting": [
+  "Hide upcoming meeting on calendar",
+  "Mark meeting as archived so it no longer appears in search results",
+  "Remove meeting from meeting history to prevent it from reappearing in past lists"
+ ],
+ "assign_meeting": [
+  "Assign a meeting to John Smith for tomorrow at 2 PM about the upcoming project deadline.",
+  "Create an email invite for a team meeting on Friday at 10 AM to discuss the quarterly goals.",
+  "Remind Jane Doe about the meeting scheduled for Wednesday at 3 PM regarding the marketing campaign."
+ ],
+ "comment_on_meeting": [
+  "Add a comment to a meeting that started 10 minutes ago.",
+  "List all comments for the current meeting.",
+  "Find all comments made by a specific user in a meeting."
+ ],
+ "get_calendar_event": [
+  "get_calendar_event 123",
+  "get_calendar_event 4567",
+  "get_calendar_event abcde"
+ ],
+ "list_calendar_events": [
+  "list_calendar_events --newest-first --status=done",
+  "list_calendar_events --newest-first --status=incomplete --title=Project A",
+  "list_calendar_events --newest-first --start-date=2024-01-01 --end-date=2024-01-02"
+ ],
+ "create_calendar_event": [
+  "create_calendar_event Create a new calendar event titled \"Team Meeting\" on Monday at 2 PM, with duration 1 hour and location \"Conference Room\".",
+  "create_calendar_event Create a recurring calendar event titled \"Weekly Sync\" on every Thursday at 10 AM, with duration 1 hour, and repeat every 4 weeks.",
+  "create_calendar_event Create a calendar event titled \"Birthday Party\" on Friday at 3 PM, with a reminder set for 30 minutes prior, and invitee \"John Doe\"."
+ ],
+ "update_calendar_event": [
+  "update_calendar_event --create a new event on a user's calendar with start time 9am and end time 12pm on Friday",
+  "update_calendar_event --update the description of an existing event with id 123 to \"Team Meeting",
+  "update_calendar_event --delete an event with start time 2pm on Monday"
+ ],
+ "cancel_calendar_event": [
+  "Create a new calendar event, titled \"Team Meeting\", to take place on Friday at 2 PM, with a description of \"Discuss ongoing project progress\" and assign it to the user \"John Doe\".",
+  "Cancel a calendar event with ID 1234, titled \"Project Deadline\", due to unforeseen circumstances.",
+  "Add a recurring calendar event, titled \"Daily Stand-up\", to take place every Monday at 10 AM, with a description of \"Review daily progress\" and assign it to the user \"Jane Smith\"."
+ ],
+ "search_calendar_events": [
+  "search_calendar_events: What events are scheduled for next Friday?",
+  "search_calendar_events: Who is attending a meeting with John on Monday?",
+  "search_calendar_events: What events start and end within the next 2 hours?"
+ ],
+ "export_calendar_events": [
+  "export_calendar_events created since 2022-01-01 in CSV format",
+  "export_calendar_events created between 2020-07-01 and 2021-12-31 in JSON format",
+  "export_calendar_events created before 2019-01-01 in CSV format, including past events"
+ ],
+ "archive_calendar_event": [
+  "Archive calendar event for 2022-02-15 so it no longer appears in my list",
+  "Remove the event \"Meeting with John\" from my calendar for next week",
+  "Mark the event \"Birthday Party\" as archived so it's no longer visible in my calendar's history"
+ ],
+ "assign_calendar_event": [
+  "assign_calendar_event: Schedule a meeting with John Doe for tomorrow at 2 PM to discuss the Smith project.",
+  "assign_calendar_event: Add a recurring weekly meeting with the marketing team every Thursday at 10 AM.",
+  "assign_calendar_event: Invite Jane Smith to a one-time event on February 20th at 3 PM to review the quarterly report."
+ ],
+ "comment_on_calendar_event": [
+  "Add a comment to the upcoming birthday party on Friday at 3 PM.",
+  "Comment on a calendar event to notify the team of the meeting reschedule.",
+  "Add a reminder to myself to pick up milk from the store on Saturday."
+ ],
+ "get_document": [
+  "get_document id=1234",
+  "get_document id=5678",
+  "get_document id=9012"
+ ],
+ "list_documents": [
+  "latest_all_documents",
+  "open_documents",
+  "document_status:open"
+ ],
+ "create_document": [
+  "create_document \"Design Proposal for New Factory Floor Layout",
+  "create_document \"Engineering Report: Problems with Current Production Process",
+  "create_document \"Meeting Minutes: Project Team Meeting on 2023-02-15"
+ ],
+ "update_document": [
+  "update_document \"change name to John Smith in document with ID 12345",
+  "update_document \"add new department to employee profile in document with ID 67890",
+  "update_document \"replace company description in contract document with ID 23456"
+ ],
+ "cancel_document": [
+  "The tool might be used to ask:",
+  "Cancel a document titled 'New Circuit Design' with the reason 'Revised to meet new project requirements'.",
+  "It might be used to ask:"
+ ],
+ "search_documents": [
+  "Find all documents containing the term \"algorithm\" and \"database\" in the title.",
+  "Provide a list of all documents with a \"priority\" label of \"high\" and a \"status\" of \"in progress\".",
+  "Show me the contents of document ID 12345, if it exists in the database."
+ ],
+ "export_documents": [
+  "export all documents created in the last month as csv",
+  "get documents created before 2020 in json format",
+  "export all documents with a specific keyword \"project\" in the title"
+ ],
+ "archive_document": [
+  "archive_document 12345",
+  "archive_document --title \"Contract with ABC",
+  "archive_document -date 2020-01-01"
+ ],
+ "assign_document": [
+  "Assign a new document to John Smith at jsmith@example.com.",
+  "What is the status of the document assigned to Jane Doe?",
+  "Can you send a reminder to the team about the document assigned to the project lead?"
+ ],
+ "comment_on_document": [
+  "Add a comment to the document about the latest project updates",
+  "Create a new comment for a specific section in the document",
+  "Get all comments added to the document"
+ ],
+ "get_contract": [
+  "Get_contract 1234 to view the details of the contract with id 1234",
+  "Get_contract 5678 to view the details of the contract with id 5678",
+  "Get_contract abc123 to view the details of the contract with id abc123"
+ ],
+ "list_contracts": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "I want to see all my active contracts, newest first",
+  "What are my pending contracts, sorted by creation date"
+ ],
+ "create_contract": [
+  "Create a simple contract for a freelance writing project, including scope, payment terms, and termination clause.",
+  "Generate a standard contract for a real estate partnership, including property description, ownership percentages, and profit-sharing arrangements.",
+  "Create a customized contract for a software development project, including intellectual property protection, work schedule, and milestone payment terms."
+ ],
+ "update_contract": [
+  "update_contract field=amount value=10000 contract_id=12345",
+  "update_contract country=USA state=California contract_id=67890",
+  "update_contract start_date=2022-01-01 end_date=2023-12-31 contract_id=34567"
+ ],
+ "cancel_contract": [
+  "The user might ask to cancel a contract due to a payment dispute, and the tool can generate a formal email or message stating the reason for cancellation.",
+  "The user might ask to cancel a contract that is no longer aligned with their business goals, and the tool can suggest a template for a formal cancellation letter."
+ ],
+ "search_contracts": [],
+ "export_contracts": [
+  "export_contracts: Export all contracts with a status of \"approved\" and a value above $1000 to CSV.",
+  "export_contracts: Get all contracts created after January 1, 2022, in JSON format.",
+  "export_contracts: Export a single contract with ID \"ABC123\" to CSV."
+ ],
+ "archive_contract": [
+  "User: Can you archive the contract for the Smith company that was signed last year so I can stop seeing it in the contract list?",
+  "User: I want to archive all contracts with a value over $100,000 to declutter the list, please.",
+  "User: Can you retrieve the contract for the Johnson company that was signed in 2020 but keep it visible in the list?"
+ ],
+ "assign_contract": [
+  "assign_contract: Assign a contract to John Doe at companyemail.com.",
+  "assign_contract: What is the template for a standard contract that can be sent to a new client via email?",
+  "assign_contract: Can you send a contract to Jane Smith at janesmith@company.com and confirm the sender's email address?"
+ ],
+ "comment_on_contract": [
+  "Create a new contract with a template for a freelance writing project",
+  "Add a comment to the \"Payment Terms\" section of a contract with ID 1234",
+  "Generate a sample comment for a contract with a specific contract type and client"
+ ],
+ "get_lead": [
+  "get_lead 12345 - Retrieve a lead by its ID",
+  "get_lead --all - Get a list of all leads",
+  "get_lead --create name email phone - Create a new lead with provided details"
+ ],
+ "list_leads": [
+  "Here are three short, varied things a user might ask for that the list_leads tool handles:",
+  "New leads in the \"Prospect\" status, sorted newest first",
+  "All leads with a score above 80, sorted by creation date"
+ ],
+ "create_lead": [
+  "A user might ask \"create_lead first_name=John last_name=Doe email=john.doe@example.com industry=Software Development\" to create a new lead with the specified details.",
+  "A user might ask \"create_lead phone_number=1234567890 company_name=ABC Corp\" to create a new lead with a phone number and company name.",
+  "A user might ask \"create_lead first_name=Jane lead_status=Qualified lead_source=Social Media\" to create a new lead with a lead status and lead source."
+ ],
+ "update_lead": [
+  "update_lead status=qualified and email=john.doe@example.com",
+  "update_lead first_name=Jane and country=Canada",
+  "update_lead phone_number=123-456-7890 and company=ABC Inc."
+ ],
+ "cancel_lead": [
+  "A user might ask: \"Cancel the lead from John Smith due to lack of interest from his end.",
+  "A user might ask: \"Cancel the lead from Jane Doe because we were unable to get in touch with her after multiple attempts.",
+  "A user might ask: \"Cancel the lead from Robert Johnson and provide a reason of 'insufficient company resources' as per our company's policy."
+ ],
+ "search_leads": [
+  "User: What is the current status of lead #123?",
+  "User: Find all leads related to the software project.",
+  "User: Show me the names and email addresses of all leads that have visited our website in the past month."
+ ],
+ "export_leads": [
+  "export_leads: Export leads created on or after January 1, 2022, as CSV",
+  "export_leads: Export leads with a 'status' of 'pending' as JSON",
+  "export_leads: Export leads created in the last 30 days as CSV"
+ ],
+ "archive_lead": [
+  "Archive lead to stop it from appearing in sales pipeline lists.",
+  "Mark lead as inactive to exclude it from follow-up emails.",
+  "Remove lead from CRM to prevent it from being reactivated."
+ ],
+ "assign_lead": [
+  "assign_lead: Assign a lead to John Doe from email [johndoe@example.com](mailto:johndoe@example.com)",
+  "assign_lead: Get a list of all leads assigned to sales team",
+  "assign_lead: Unassign lead from Sarah Smith from email [sarah.smith@example.com](mailto:sarah.smith@example.com)"
+ ],
+ "comment_on_lead": [
+  "Get a list of all leads assigned to a specific user",
+  "Comment on a lead to specify the source of a new lead",
+  "Retrieve the status history of a specific lead"
+ ],
+ "get_campaign": [
+  "get_campaign 123 to retrieve a marketing email campaign by its unique id.",
+  "get_campaign create to create a new marketing email campaign with default settings.",
+  "get_campaign 123 status to retrieve the current status of a marketing email campaign with id 123."
+ ],
+ "list_campaigns": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "campaigns list",
+  "get campaigns with status=active"
+ ],
+ "create_campaign": [
+  "create_campaign start a new campaign for an e-commerce store with a focus on promoting a seasonal sale.",
+  "create_campaign create a campaign for a software company to nurture leads through a series of educational emails.",
+  "create_campaign plan a campaign for a fashion brand to promote a new collection, including an exclusive launch offer for subscribers."
+ ],
+ "update_campaign": [
+  "update_campaign - set campaign_name to \"Summer Sale",
+  "update_campaign - update campaign_budget from 1000 to 5000",
+  "update_campaign - change campaign_start_date to \"2024-06-01"
+ ],
+ "cancel_campaign": [],
+ "search_campaigns": [
+  "Search_campaigns: Find all campaigns sent in the last week with the subject \"Summer Sale\".",
+  "Search_campaigns: Get the number of subscribers who opened the campaign \"Holiday Gift Guide\" sent in January 2022.",
+  "Search_campaigns: List all campaigns sent to the \"Gold\" subscription tier with a click-through rate above 20%."
+ ],
+ "export_campaigns": [
+  "export all campaigns created after 01/01/2022 as csv",
+  "export all abandoned campaigns as json",
+  "export campaigns with a specific keyword (e.g. \"test\") in the name, sorted by creation date, as csv"
+ ],
+ "archive_campaign": [
+  "Archive the Facebook campaign \"Spring Sale\" so it no longer appears in lists.",
+  "Hide my LinkedIn campaign \"Marketing Workshop\" from view.",
+  "Remove the Twitter campaign \"Summer Promotion\" from the archive so it reappears in lists."
+ ],
+ "assign_campaign": [
+  "assign_campaign \"John Doe\" \"New Marketing Campaign",
+  "assign_campaign \"Jane Smith\" \"Summer Sale Promotion",
+  "assign_campaign \"Bob Johnson\" \"Quarterly Review and Goal Setting"
+ ],
+ "comment_on_campaign": [
+  "Get all comments for a specific campaign.",
+  "Find the user who made a comment on a certain campaign.",
+  "Delete comments from a specific campaign."
+ ],
+ "get_subscription": [
+  "get_subscription 12345",
+  "get_subscription 67890",
+  "get_subscription 11111 where is it?"
+ ],
+ "list_subscriptions": [
+  "list_subscriptions --get-all --newest-first --no-filter",
+  "list_subscriptions --get-all --newest-first --filter=active",
+  "list_subscriptions --get-all --newest-first --filter=cancelled"
+ ],
+ "create_subscription": [
+  "create_subscription name=\"Monthly Music Lover\" price=10.99 recurring=true",
+  "create_subscription name=\"Quarterly Bookworm\" price=9.99 recurring=false",
+  "create_subscription name=\"Annual Fitness Enthusiast\" price=49.99 recurring=true"
+ ],
+ "update_subscription": [
+  "update_subscription email address",
+  "update_subscription payment method",
+  "update_subscription plan"
+ ],
+ "cancel_subscription": [
+  "User: I'd like to cancel my subscription to Premium Access because I'm no longer needing the extra storage.",
+  "User: Can you cancel my subscription to the monthly delivery service and refund the next 3 months' worth of payments?",
+  "User: I'm switching to a different plan, can you cancel my subscription to the Basic Plan and update my account to the Pro Plan?"
+ ],
+ "search_subscriptions": [
+  "Search for subscriptions with \"Premium\" in the description.",
+  "List all subscriptions with a monthly charge.",
+  "Find all free trials in a specific subscription plan."
+ ],
+ "export_subscriptions": [
+  "export_subscriptions: Export subscriptions created on or after January 1, 2022 and before March 15, 2022 as CSV.",
+  "export_subscriptions: Export all subscriptions as JSON, including subscription details and metadata.",
+  "export_subscriptions: Export only active subscriptions as CSV."
+ ],
+ "archive_subscription": [
+  "archive_subscription my_email_address",
+  "hide_current_subscription from public",
+  "unarchive_subscription my_email_address"
+ ],
+ "assign_subscription": [
+  "assign_subscription email user123@example.com subscription_123",
+  "assign_subscription email user456@example.com subscription_456",
+  "assign_subscription email user789@example.com subscription_789"
+ ],
+ "comment_on_subscription": [
+  "Create a new subscription with the title \"New Project\" and add a comment \"This is a new project\".",
+  "Get the comments for a specific subscription with the ID \"123\".",
+  "Get the subscription with the title \"In Progress\"."
+ ],
+ "get_payment": [
+  "get_payment 123 to see details of payment with id 123",
+  "get_payment 567 to get information of payment with id 567",
+  "get_payment 789 to retrieve details of payment with id 789"
+ ],
+ "list_payments": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "latest payments",
+  "list all payments with status 'paid"
+ ],
+ "create_payment": [
+  "create_payment create a new payment for the customer who purchased 10 items from our online store.",
+  "create_payment add a one-time payment of $25 to the user's account.",
+  "create_payment update the existing payment for order #123 to reflect a refund of $50."
+ ],
+ "update_payment": [
+  "update_payment id=12345 name=\"New Payment Method\" description=\"Updated payment details",
+  "update_payment id=67890 amount=1000 payment_method=\"Credit Card",
+  "update_payment id=11111 expiration_date=\"2024-12-31"
+ ],
+ "cancel_payment": [
+  "To cancel a payment for \"Order #1234\" with the reason \"Customer changed their mind\", I'd like to proceed with the cancellation.",
+  "I'd like to cancel a payment of $100.00 that was received from a customer on January 1st, with the reason \"Incorrect payment amount\".",
+  "Can you cancel the payment for the subscription that started on March 15th, with a reason of \"Service was cancelled early\"?"
+ ],
+ "search_payments": [
+  "Search_payments: Find payments made by a specific customer.",
+  "Search_payments: What are the recent payments made by John Doe?",
+  "Search_payments: List all payments over $1000."
+ ],
+ "export_payments": [
+  "export_payments can export payments created since a date as CSV or JSON, one per line, no numbering.",
+  "User might ask for:",
+  "export_payments -export payments created on or after 2022-01-01 in CSV format"
+ ],
+ "archive_payment": [
+  "Archive a payment so it no longer appears in lists and email notifications.",
+  "Hide a specific transaction from search results in the payment history.",
+  "Remove a payment from the user's account summary page."
+ ],
+ "assign_payment": [
+  "Assign payment of $100 to John Smith via email.",
+  "Generate a payment request email for Alice Johnson to pay her outstanding balance of $500.",
+  "Assign a recurring payment of $50 per month to Sarah Lee for the next 12 months via email."
+ ],
+ "comment_on_payment": [
+  "Add a comment to a payment that is still pending.",
+  "Create a new payment with a description of \"Test payment\".",
+  "Get the payment history for the user \"John Doe\"."
+ ],
+ "get_coupon": [
+  "get_coupon 12345 to get a coupon by its id",
+  "get_coupon 67890 to get a coupon by its id",
+  "get_coupon --help to get a list of available options and usage instructions"
+ ],
+ "list_coupons": [
+  "Here are 3 short, varied things a user might ask for that this tool handles:",
+  "List all active coupons",
+  "Show me the latest expired coupons"
+ ],
+ "create_coupon": [
+  "create_coupon Create a new coupon for a 10% discount on all orders over $50",
+  "create_coupon Create a coupon for a free shipping on orders over $100",
+  "create_coupon Generate a coupon code for a buy-one-get-one-free deal on all electronics"
+ ],
+ "update_coupon": [
+  "update_coupon customer_id=123 name=Summer Sale discount=15",
+  "update_coupon customer_id=456 product_id=789 price=19.99",
+  "update_coupon discount=10 expiration_date=next_month"
+ ],
+ "cancel_coupon": [
+  "Here are three short, varied things a user might ask for that the tool handles:",
+  "Request a refund for an expired coupon",
+  "Cancel a coupon that's not working for me"
+ ],
+ "search_coupons": [
+  "Find all coupons for Nike with a discount of 20%",
+  "List all coupons ending with '25%",
+  "Find all coupons for Starbucks that can be used on a drink order"
+ ],
+ "export_coupons": [
+  "export_coupons: Export all coupons created since January 1st, 2022 in CSV format",
+  "export_coupons: Export all coupons with a discount value greater than 50% in JSON format",
+  "export_coupons: Export all coupons created after the user's last login date in CSV format"
+ ],
+ "archive_coupon": [
+  "archive_coupon -a 12345",
+  "archive_coupon -c 67890",
+  "archive_coupon -d \"1234567890"
+ ],
+ "assign_coupon": [
+  "assign_coupon \"John Doe\" \"15% off next purchase",
+  "assign_coupon \"Jane Smith\" \"10% off all online orders",
+  "assign_coupon \"John Doe\" \"free shipping on orders over $50"
+ ],
+ "comment_on_coupon": [
+  "Get comment with id 123",
+  "Add comment to coupon with id 456 and text \"Great deal!",
+  "Cancel comment with id 789"
+ ],
+ "get_review": [
+  "get_review 123",
+  "get_review by title \"iPhone 13 Pro",
+  "get_review id 456 and customer \"John Doe"
+ ],
+ "list_reviews": [
+  "list_reviews status=approved newest",
+  "list_reviews status=return request",
+  "list_reviews product=motorcycle"
+ ],
+ "create_review": [
+  "A user might ask: \"create_review I just got the new smartphone and I'm impressed with the camera, but the battery life is a bit short.",
+  "A user might ask: \"create_review I recently tried the new coffee maker and it's been a game-changer for my morning routine, but the cleaning process is a bit tedious.",
+  "A user might ask: \"create_review I purchased a pair of hiking boots and they've been really comfortable, but the waterproofing could be better in rainy conditions."
+ ],
+ "update_review": [
+  "update_review name=New Name description=This is a new review content=This is new content"
+ ],
+ "cancel_review": [
+  "A user might ask: \"Cancel my review for a broken product and say it was customer error.",
+  "A user might ask: \"Cancel my review for a product that was delivered late and say it was due to a shipping error.",
+  "A user might ask: \"Cancel my review and say that I was mistaken about the product's features, but I'm updating it to reflect the correct information."
+ ],
+ "search_reviews": [
+  "The user might ask for a review summary, e.g., \"What's the overall score of this product?\" or \"What's the most common complaint about this brand?",
+  "They might also ask for a specific review to be searched, e.g., \"Show me all reviews from '2020' for the 'iPhone 12' product\" or \"Get me all reviews with the keyword 'camera quality'\".",
+  "Lastly, they might ask for a comparison of multiple products, e.g., \"Compare the 'Sony TV' and 'Samsung TV' in terms of customer satisfaction\" or \"What's the"
+ ],
+ "export_reviews": [
+  "export_reviews --since \"2022-01-01\" --format csv",
+  "export_reviews --since \"2022-01-01\" --format json",
+  "export_reviews --since \"2022-01-01\" --output reviews.csv"
+ ],
+ "archive_review": [
+  "archive_review --review-id 1234567890 to hide the review from public view.",
+  "archive_review --unarchive-review 1234567890 to restore the review to public view.",
+  "archive_review --search --keyword \"product\" to find all reviews containing the keyword \"product\" in the archive."
+ ],
+ "assign_review": [
+  "Assign a review to a team lead on a project that is behind schedule.",
+  "Send a reminder review to a contractor who has missed a deadline.",
+  "Add a review to a freelancer who completed a task, but didn't quite meet expectations."
+ ],
+ "comment_on_review": [
+  "Get a list of reviews for a specific product.",
+  "Find reviews with a certain keyword or hashtag.",
+  "Get a link to a review on a specific platform."
+ ],
+ "get_warehouse": [
+  "get_warehouse 12345",
+  "get_warehouse 67890",
+  "get_warehouse with_id 1234"
+ ],
+ "list_warehouses": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Open warehouses",
+  "Newest warehouses"
+ ],
+ "create_warehouse": [
+  "Create a new warehouse in New York City with 1000 square feet of storage space.",
+  "Create a new warehouse in a rural area with 5000 square feet of storage space.",
+  "Create a warehouse with 2000 square feet of storage space in a city with a high demand for e-commerce fulfillment."
+ ],
+ "update_warehouse": [
+  "update_warehouse set price=12.99 where location=\"New York",
+  "update_warehouse set quantity=50 where product=\"Laptop",
+  "update_warehouse set description=\"High-end gaming laptop\" where brand=\"Dell"
+ ],
+ "cancel_warehouse": [
+  "Create a new warehouse in Los Angeles",
+  "Cancel a warehouse with the reason \"excessive space usage",
+  "Update warehouse status to \"under maintenance"
+ ],
+ "search_warehouses": [
+  "find all warehouses in a specific region",
+  "list the contents of a particular warehouse",
+  "get directions to a warehouse near a specific location"
+ ],
+ "export_warehouses": [
+  "export_warehouses export warehouses created after 2022-01-01 as CSV.",
+  "export_warehouses export warehouses created on 2022-01-01 as JSON.",
+  "export_warehouses export warehouses created before 2022-06-15 as CSV with column header \"export_date\"."
+ ],
+ "archive_warehouse": [
+  "Remove all warehouses with zero items",
+  "Mark warehouse \"Storage Unit\" as archived",
+  "List only warehouses with over 1000 items"
+ ],
+ "assign_warehouse": [
+  "Assign a warehouse to a person named John Doe at email address johndoe@example.com",
+  "Get the current warehouse assigned to the person with email address johndoe@example.com",
+  "List all warehouses that are currently assigned to people with email addresses containing the string \"team"
+ ],
+ "comment_on_warehouse": [
+  "Add a comment to warehouse #123.",
+  "Get all comments for warehouse #456.",
+  "Get total comments for all warehouses."
+ ],
+ "get_vehicle": [
+  "get_vehicle id=VAN1234",
+  "get_vehicle id=TRUCK5678",
+  "get_vehicle id=CAR9012"
+ ],
+ "list_vehicles": [
+  "list vehicles status=active",
+  "list vehicles newest first",
+  "list vehicles status=inactive"
+ ],
+ "create_vehicle": [
+  "create_vehicle: Create a new vehicle. A vehicle is a delivery van.",
+  "create_vehicle: Create a vehicle that can carry 10 passengers and has a top speed of 120km/h.",
+  "create_vehicle: Create a vehicle that is a hybrid electric delivery van with a range of 300km on a single charge."
+ ],
+ "update_vehicle": [
+  "Update vehicle to have 2015 model year and 35,000 miles.",
+  "Change owner of vehicle to 'John Doe' and update address to 123 Main St.",
+  "Update vehicle's make to 'Toyota' and change the year to 2020."
+ ],
+ "cancel_vehicle": [
+  "Why was my delivery van cancelled today and what was the reason?",
+  "How do I cancel my delivery van and can I get a refund?",
+  "Can I cancel my delivery van due to a mechanical issue with the vehicle?"
+ ],
+ "search_vehicles": [
+  "Search vehicles for a specific make and model, such as \"Toyota Tacoma 2015\" to find all delivery vans with that description.",
+  "Find the vehicle with the most recent year of registration in a specific city, like \"latest registered vehicle in New York City\".",
+  "List all vehicles from a specific manufacturer that have a certain feature, such as \"all Ford delivery vans with a liftgate\"."
+ ],
+ "export_vehicles": [
+  "export_vehicles export vehicles created since '2022-01-01' as CSV to output.csv",
+  "export_vehicles export vehicles created since '2022-01-01' as JSON to output.json",
+  "export_vehicles export vehicles created after '2022-12-31' to output.csv"
+ ],
+ "archive_vehicle": [
+  "archive_vehicle user123: Archive my car so it no longer appears in lists.",
+  "archive_vehicle vehicle123: Delete my motorcycle from the database.",
+  "archive_vehicle user456: Remove my boat from the system."
+ ],
+ "assign_vehicle": [
+  "Assign a car to John Doe at [johndoe@example.com](mailto:johndoe@example.com) for the month of March.",
+  "Assign a company vehicle to Sarah Smith at [sarahsmith@example.com](mailto:sarahsmith@example.com) for the next quarter.",
+  "Assign a motorcycle to David Lee at [davidlee@example.com](mailto:davidlee@example.com) for short trips only."
+ ],
+ "comment_on_vehicle": [
+  "Get current location of vehicle",
+  "Add a comment to a vehicle",
+  "Get a list of nearby vehicles"
+ ],
+ "get_route": [
+  "get_route 12345",
+  "get_route 67890",
+  "get_route 54321 with detailed delivery locations and times"
+ ],
+ "list_routes": [
+  "user: list_routes - get all active routes",
+  "user: list_routes - get all suspended routes",
+  "user: list_routes - get all routes that are overdue for pickup"
+ ],
+ "create_route": [
+  "create_route origin=123 Main St destination=456 Elm St delivery_date=2023-02-20 items=[1, 2, 3, 4, 5]",
+  "create_route origin=789 Oak St destination=321 Pine St delivery_date=2023-03-15 items=[6, 7, 8, 9]",
+  "create_route origin=901 Maple St delivery_date=2023-04-01 route_name=\"Spring Cleaning\" items=[10, 11, 12]"
+ ],
+ "update_route": [
+  "update_route change route name to \"new route",
+  "update_route add new stop at location (40.7128, -74.0060) with name \"Times Square",
+  "update_route change route duration from 3 hours to 2 hours and 30 minutes"
+ ],
+ "cancel_route": [
+  "User: Can I cancel the route for tomorrow's delivery and why?",
+  "User: How much will it cost to cancel the route and reassign the drivers?",
+  "User: Can I cancel the route and get a refund for the fuel and vehicle expenses?"
+ ],
+ "search_routes": [
+  "Find routes with \"delivered on 2022-07-25\"",
+  "Get distances between \"123 Main St\" and \"456 Elm St\"",
+  "List all routes with \"customer: John Doe"
+ ],
+ "export_routes": [
+  "export_routes --date 2022-01-01 --format csv",
+  "export_routes --since 6 months --format json",
+  "export_routes --all --format xml"
+ ],
+ "archive_route": [
+  "User: I want to stop seeing the \"New Year's Eve Party\" route in the route list, please archive it.",
+  "User: Can you archive all routes that start with \"Summer\" so I don't see them in the main list anymore?",
+  "User: I just created a new \"Private Event\" route, can you archive the default route so the new one appears in its place?"
+ ],
+ "assign_route": [
+  "assign_route person@example.com",
+  "assign_route person2@example.com, person3@example.com",
+  "assign_route person@example.com, assign_route person2@example.com, person3@example.com"
+ ],
+ "comment_on_route": [
+  "Create a new route with the title \"My New Route\" and add a comment to it.",
+  "Get all comments on a specific route with ID 123.",
+  "Get the total number of comments on a route with the title \"My Old Route\"."
+ ],
+ "get_incident": [
+  "get_incident 12345",
+  "get_incident ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "get_incident"
+ ],
+ "list_incidents": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Resolving all open incidents in the last 24 hours.",
+  "List all incidents with a status of \"resolved\" and include the affected service."
+ ],
+ "create_incident": [
+  "Create an incident for a power outage that lasted 30 minutes, with 10 users affected, and was resolved by 3:45 PM EST.",
+  "Create an incident for a web application downtime that lasted 1 hour, with 500 users impacted, and was resolved by 5:15 PM EST.",
+  "Create an incident for a database server failure that was resolved after 2 hours of troubleshooting by the IT team."
+ ],
+ "update_incident": [
+  "update_incident: update the status of incident #1234 to \"resolved",
+  "update_incident: change the category of incident #5678 to \"security breach",
+  "update_incident: update the assigned team of incident #9012 to \"IT support"
+ ],
+ "cancel_incident": [
+  "Cancel incident with reason \"network issue\": Cancel the current production outage record due to a network issue.",
+  "Cancel all incidents: Cancel all active production outage records.",
+  "Cancel incident with reason \"maintenance\": Cancel the current production outage record due to scheduled maintenance."
+ ],
+ "search_incidents": [
+  "Search for all incidents with the word \"database\" in the title or description.",
+  "Find all incidents that occurred in the last 30 days.",
+  "Get a list of all incident IDs with a status of \"resolved\" in the last 7 days."
+ ],
+ "export_incidents": [
+  "Export incidents created on or after January 1, 2022, as a CSV file.",
+  "Export incidents with a severity of 'High' and a status of 'Open' as a JSON object.",
+  "Export the names and dates of all incidents created in the last 30 days in a format suitable for importing into a spreadsheet."
+ ],
+ "archive_incident": [
+  "Archive a support ticket with ID 12345 so it no longer appears in lists.",
+  "Automatically archive all customer complaints from the past quarter.",
+  "Archive the entire incident report for the data breach that occurred last week."
+ ],
+ "assign_incident": [
+  "Assign a new incident to John Doe with a description of a system failure and attach a debug log file.",
+  "Generate an email template to assign an incident to a team lead, including a subject line and a brief summary of the incident.",
+  "Create a sample email to send to an employee notifying them that an incident has been assigned to them, including the incident number, description, and any relevant attachments."
+ ],
+ "comment_on_incident": [
+  "Open comment_on_incident with \"Add a comment to\" to start a new comment and specify the incident you want to comment on, e.g. \"Add a comment to incident #123\".",
+  "Use the format \"Comment on incident #123\" to add a comment to a specific incident. e.g. \"Comment on incident #123\".",
+  "Provide the ID of the incident you want to comment on, e.g. \"Add comment to incident 456\"."
+ ],
+ "get_deployment": [
+  "Get_deployment 123 - Retrieve information about the deployment with id 123.",
+  "Get_deployment --list - List all available deployments.",
+  "Get_deployment --history 456 - Get the deployment history for the deployment with id 456."
+ ],
+ "list_deployments": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Open deployments in the latest version, with a status of \"success",
+  "List all deployments in the past 7 days, with a status of \"failed"
+ ],
+ "create_deployment": [
+  "Create a new deployment and add it to the staging environment, with the current version of our software and all the latest features.",
+  "Create a new deployment and deploy it to the production environment, with a rollback plan in case of any issues.",
+  "Create a new deployment and schedule it to happen automatically in 2 days, with a notification sent to the development team before it happens."
+ ],
+ "update_deployment": [
+  "Update_deployment --create --name \"New Deployment\" --image \"latest-nginx",
+  "Update_deployment --update --name \"Existing Deployment\" --port 8080",
+  "Update_deployment --delete --name \"Old Deployment"
+ ],
+ "cancel_deployment": [
+  "Cancel my deployment due to critical bug fix needed\"",
+  "Cancel the deployment to roll back to version 1.9.2",
+  "Cancel the deployment and provide a 24-hour delay before re-attempting"
+ ],
+ "search_deployments": [
+  "Search for deployments containing the keyword \"bug fix\" in the last 30 days.",
+  "Retrieve a list of deployments that were deployed to production within the last 6 months.",
+  "Find all deployments that had a failure rate above 5% in the last year."
+ ],
+ "export_deployments": [
+  "export_deployments -export -from \"2022-01-01\" -to \"2022-01-31\" -format csv",
+  "export_deployments -export -from \"2020-01-01\" -to \"2020-12-31\" -format json -include-deployment-name",
+  "export_deployments -export -from now() -to now() -format json -include-namespace"
+ ],
+ "archive_deployment": [
+  "archive_deployment --id 123",
+  "archive_deployment --tag=beta",
+  "archive_deployment --name=my-old-deployment"
+ ],
+ "assign_deployment": [
+  "Assign a deployment to John Doe via email for the project XYZ.",
+  "Create a deployment assignment and send it to a list of users.",
+  "Get a list of all active deployments assigned to me."
+ ],
+ "comment_on_deployment": [
+  "Create a comment for the deployment of server 123 to explain why the update was rolled out.",
+  "Add a note to the deployment of the new marketing campaign to remind the team to test the social media ads.",
+  "Include a comment for the deployment of the updated database to highlight the changes made to improve performance."
+ ],
+ "get_repository": [
+  "get_repository: Get the URL of repository with id 12345",
+  "get_repository: What is the description of the repository with id 67890?",
+  "get_repository: Get the contributors of the repository with id 34567"
+ ],
+ "list_repositorys": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "list repositories with active status",
+  "list all repositories, newest first"
+ ],
+ "create_repository": [
+  "Create a new repository named \"my-personal-project\" with a README file and a \"main\" branch.",
+  "Create a new repository for a collaborative project with a README file, a \"main\" branch, and initial commit message \"Initial commit\".",
+  "Create a new repository for a fork of another project with a README file and a \"main\" branch."
+ ],
+ "update_repository": [
+  "update_repository set name='My New Repository' where id=1",
+  "update_repository set status='active' where category='open-source",
+  "update_repository set description='This is a test repository' where owner='johnDoe"
+ ],
+ "cancel_repository": [
+  "A user might ask to cancel a repository with a reason: \"Cancel my repository 'CodeProject' due to inactivity.",
+  "A user might ask to cancel a repository without a reason: \"Cancel my repository 'OldProject'.",
+  "A user might ask to cancel a repository and keep its related resources: \"Cancel my repository 'NewProject', but keep the associated GitHub pages and wiki."
+ ],
+ "search_repositorys": [
+  "A user might ask:",
+  "Search for all repositories containing the term \"machine learning\"",
+  "A user might ask:"
+ ],
+ "export_repositorys": [
+  "export repositories created since 2022-01-01 as csv",
+  "export repositories created in the last month as json",
+  "export all repositories created before 2020 as csv"
+ ],
+ "archive_repository": [
+  "User might ask: \"Archive the public repository on GitHub",
+  "User might ask: \"Can you archive my project repository so it no longer appears in the list of active repositories?",
+  "User might ask: \"What's the process to archive a private repository on Bitbucket?"
+ ],
+ "assign_repository": [
+  "assign_repository user1@example.com",
+  "assign_repository user2@outlook.com",
+  "assign_repository user3@github.com"
+ ],
+ "comment_on_repository": [
+  "Create a comment on repository \"github/user/repo\" about \"This is a test repository\".",
+  "Add a comment to a repository \"github/user/repo\" about \"I'm new to this repo\".",
+  "Comment on a repository \"github/user/repo\" with a file name \"new_file.txt\" and a comment \"This is a new file\"."
+ ],
+ "get_build": [
+  "get_build 1234",
+  "get_build 5678 --format json",
+  "get_build --sort-by-created DESC"
+ ],
+ "list_builds": [
+  "Here are three short, varied things a user might ask for that this tool handles:",
+  "Next build in repo - status: success",
+  "List all builds in repo, status: success"
+ ],
+ "create_build": [
+  "create_build my-new-repo",
+  "create_build --branch master --tag latest",
+  "create_build --repo https://github.com/user/repo-name -o output-directory"
+ ],
+ "update_build": [
+  "update_build -h --help to display the available options and usage instructions.",
+  "update_build -i <build_id> --name \"New Build Name\" to update the name of a specific build.",
+  "update_build -b <build_id> --branch \"Main Branch\" to update the branch of a specific build."
+ ],
+ "cancel_build": [
+  "cancel_build reason=\"Repository is no longer needed",
+  "cancel_build reason=\"Build failed due to compilation errors",
+  "cancel_build reason=\"CI/CD pipeline is being replaced with a new one"
+ ],
+ "search_builds": [
+  "A user might ask: \"What builds contain the keyword 'beta' in their title?",
+  "A user might ask: \"What builds were created on January 1st, 2022?",
+  "A user might ask: \"List all builds that have a failure status and contain the substring 'Test failed' in their log."
+ ],
+ "export_builds": [
+  "export builds since 2022-01-01 as csv",
+  "export builds created after '2022-06-15' as json",
+  "export builds created before '2021-12-31' as csv"
+ ],
+ "archive_build": [
+  "To archive a build, use the command `archive_build <build_id>`.",
+  "To unarchive a build, use the command `unarchive_build <build_id>`.",
+  "To get a list of archived builds, use the command `get_archived_builds`."
+ ],
+ "assign_build": [
+  "assign_build \"john.doe@example.com\" \"new_build_123\" \"new_features",
+  "assign_build \"jane.smith@example.com\" \"old_build_456\" \"bug_fixes",
+  "assign_build \"bob.johnson@example.com\" \"previous_build_789\" \"incremental_update"
+ ],
+ "comment_on_build": [
+  "Create a new build and add a comment to it.",
+  "Comment on a specific build and user.",
+  "Get the number of comments on a build."
+ ],
+ "get_alert": [
+  "get_alert 123 to get the alert with id 123",
+  "get_alert --all to get all alerts",
+  "get_alert --list to get a list of all available alert ids"
+ ],
+ "list_alerts": [
+  "Here are three short, varied things a user might ask for that the list_alerts tool handles:",
+  "Status alert list",
+  "Show all alerts"
+ ],
+ "create_alert": [
+  "create_alert --name \"Server High CPU\" --message \"Server CPU usage is high",
+  "create_alert --severity \"CRITICAL\" --name \"Database Connection Issues\" --message \"Database connection attempts are failing",
+  "create_alert --interval 5 --name \"Disk Space Low\" --message \"Disk space is running low"
+ ],
+ "update_alert": [
+  "update_alert -c 10  -f description \"New description for alert 10\"",
+  "update_alert -a 5 -p priority 2",
+  "update_alert -d 20 -m status inactive"
+ ],
+ "cancel_alert": [
+  "cancel_alert \"System low disk space",
+  "cancel_alert \"Error in database connection",
+  "cancel_alert \"Maintenance window scheduled"
+ ],
+ "search_alerts": [
+  "Find all alerts with the keyword \"system failure\" and sort by creation date.",
+  "Get all the details of an alert with ID 12345.",
+  "List all upcoming alerts that are triggered by a specific event type."
+ ],
+ "export_alerts": [
+  "export alerts for today",
+  "export alerts created before 2020-01-01",
+  "export all alerts"
+ ],
+ "archive_alert": [
+  "Hide current email alert from search results",
+  "Mark all historical email alerts from 2022 for archiving",
+  "Disable notifications for a specific GitHub repository"
+ ],
+ "assign_alert": [
+  "assign_alert person@example.com \"New project meeting on Friday",
+  "assign_alert John Doe \"Task deadline is tomorrow",
+  "assign_alert \"All employees\" \"Company-wide meeting on Wednesday"
+ ],
+ "comment_on_alert": [
+  "Add a comment to the alert with the ID 123.",
+  "Create a new alert with subject \"System Down\" and body \"Our server is experiencing technical difficulties.",
+  "Get the comment associated with the alert with the ID 456."
+ ]
+}

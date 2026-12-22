@@ -1,0 +1,3 @@
+<|tool_call_start|>
+{"name": "search", "arguments": {"pattern": "retry"}}
+<|tool_call_end|>

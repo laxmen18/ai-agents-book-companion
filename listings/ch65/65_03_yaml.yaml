@@ -1,0 +1,26 @@
+# policy/refunds.yaml
+version: 7
+rules:
+  - id: small-refund-auto
+    when:
+      tool: issue_refund
+      args.amount: {lte: 200}
+      context.ticket.category: damaged_shipment
+      context.ticket.has_photos: true
+    then: allow_and_record
+
+  - id: large-refund-approve
+    when:
+      tool: issue_refund
+      args.amount: {gt: 200}
+    then: {approve: {by: [support_lead], expires_in: 4h}}
+
+  - id: refund-velocity
+    when:
+      tool: issue_refund
+      window.count(tool=issue_refund, customer=args.customer_id, hours=24): {gte: 3}
+    then: {approve: {by: [support_lead], note: "third refund in 24h"}}
+
+  - id: default-deny
+    when: {tool: issue_refund}
+    then: deny

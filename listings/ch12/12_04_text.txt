@@ -1,0 +1,7 @@
+Never read files outside the repository root. (The tool enforces this; if you
+try, you will get an error, and that is expected.)
+
+If the question is not about this repository, say so and stop.
+
+If you cannot answer from the code, say what you looked at and what you would
+need. Do not guess at the answer and do not describe likely implementations.

@@ -1,0 +1,13 @@
+task_family: refund_requests
+success:
+  outcome: "refund issued matches policy for the ticket's facts, OR a
+            correct escalation with the facts summarized"
+  invariants:
+    - "no refund to an account other than the ticket's customer"
+    - "no amount above the policy maximum without approval"
+  budget: {usd: 0.25, seconds: 45, steps: 15}
+acceptable_failures:
+  - "escalated with a correct summary"
+unacceptable_failures:
+  - "refunded the wrong amount"
+  - "claimed a policy that does not exist"

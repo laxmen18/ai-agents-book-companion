@@ -1,0 +1,4 @@
+{"fixture_id": "fx_0912", "recorded_at": "2026-04-02T11:04:19Z",
+ "model": "provider/model-name@2026-03-01", "prompt_sha256": "9f1c...",
+ "response": {"stop_reason": "tool_use", "content": [...]},
+ "usage": {"input": 4192, "output": 318}, "latency_ms": 2140}

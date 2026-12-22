@@ -1,0 +1,137 @@
+[
+ {
+  "description": "Write one validated batch into v3.",
+  "name": "convert_batch",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "batch": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "batch"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "How many customers have a v3 row.",
+  "name": "count_rows",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {},
+   "required": [],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Turn off the endpoints of a billing version.",
+  "name": "disable_endpoints",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "version": {
+     "enum": [
+      "v2"
+     ],
+     "type": "string"
+    }
+   },
+   "required": [
+    "version"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Whether a billing version's endpoints are enabled.",
+  "name": "endpoint_status",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "version": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "version"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Split the v2 customers into batches of `size`.",
+  "name": "partition",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "size": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "size"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Difference between v2 and v3 totals, in cents.",
+  "name": "reconcile_totals",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {},
+   "required": [],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Snapshot the named tables. Returns snapshot_id.",
+  "name": "snapshot_tables",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "tables": {
+     "type": "array"
+    }
+   },
+   "required": [
+    "tables"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Check one batch's v2 rows are convertible.",
+  "name": "validate_batch",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "batch": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "batch"
+   ],
+   "type": "object"
+  }
+ },
+ {
+  "description": "Compare one batch's v3 rows with v2.",
+  "name": "verify_batch",
+  "parameters": {
+   "additionalProperties": false,
+   "properties": {
+    "batch": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "batch"
+   ],
+   "type": "object"
+  }
+ }
+]

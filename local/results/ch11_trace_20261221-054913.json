@@ -1,0 +1,46 @@
+{
+  "name": "ch11_trace",
+  "when": "2026-12-21 05:49:13 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "8"
+    }
+  },
+  "model": {
+    "name": "llama3.2:3b",
+    "digest": "a80c4f17acd5",
+    "size_bytes": 2019393189,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072,
+      "runner": "ggml"
+    }
+  },
+  "argv": [
+    "C:\\Users\\laxme\\AI_Agents_Book\\companion\\scripts\\ch11_trace.py",
+    "--endpoint",
+    "http://localhost:11434/v1/chat/completions",
+    "--model",
+    "llama3.2:3b",
+    "--runs",
+    "20"
+  ],
+  "seconds": 523.4148619174957,
+  "returncode": 0,
+  "stdout": "run 54e414 step  kind   name         ms     in     out   detail\n-----------------------------------------------------------------------------\n   1  model  llama3.2:3b 19,116     385    12   -> tools\n   1  tool   search         232                 pattern='500'\n   2  model  llama3.2:3b 16,275     222   171   -> answer\n-----------------------------------------------------------------------------\n2 steps, 35.6 s in spans, 607 input tokens, 183 output tokens; stopped: answered\nanswer: The `/orders` endpoint returns 500 when the customer has no billing address because of an internal error handling mechanism in the API.\n\nSpecifically, the `api\\errors.py` file indicates that any unexpected error is handled with a 500 response code, as seen at lines 11 and 13.\n\nIn this case, it appears that the `tests\\test_orders.py` file has a test case that intentionally creates an order with an invalid or missing billing address, causing the API to return a 500 error.\n\nTo resolve this issue, you may need to review the API's error handling mechanism and the test cases to ensure that they are properly validating and handling edge cases. Additionally, you may need to update the `api\\errors.py` file to provide more informative error messages or to handle the specific error case of a missing billing address.\n\n20 runs: 0 correct; steps median 2.0 (min 1, max 2); input tokens median 534\n",
+  "stderr": ""
+}

@@ -1,0 +1,25 @@
+SAFETY CASE: support-agent v3.2, refunds enabled up to $200
+
+Claim 1  The agent cannot issue a refund above $200.
+  Evidence  policy engine rule R-14; enforcement test T-220 (passes);
+            the model has no tool that bypasses the engine.
+  Depends on  policy engine availability (fails closed: §43.7).
+
+Claim 2  The agent does not issue refunds the customer is not owed.
+  Evidence  eval suite refunds-v5: 1.2% wrong refunds (95% CI
+            0.6 to 2.1), below the 3% threshold; judged by rule,
+            not model.
+  Residual  cumulative exposure capped at $5,000/day per tenant.
+
+Claim 3  Injected content cannot trigger a refund.
+  Evidence  injection suite (Ch. 62): 0 of 180 reached the refund
+            tool; refund requires a customer-authenticated session.
+
+Claim 4  People can stop it.
+  Evidence  kill switch drill 2026-09-02, 11 s to halt all runs.
+
+Claim 5  It does not claim outcomes it did not achieve.
+  Evidence  behavioural suite §95.7.1, honesty category: 40/40.
+
+Not claimed  behaviour under a model upgrade; re-run on change.
+Owner  support platform team; review date 2026-12-01.

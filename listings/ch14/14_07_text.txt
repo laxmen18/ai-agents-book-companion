@@ -1,0 +1,9 @@
+Thought:      The retry count should be in config/settings.py.
+Action:       read_file("config/settings.py")
+Observation:  (no RETRY or retry in the file)
+
+Thought:      The settings file does not define it directly, which suggests
+              it is being set through the environment layer, so the value
+              of 4 I saw earlier in the client is likely the effective
+              default.
+Action:       answer(...)

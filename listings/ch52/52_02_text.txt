@@ -1,0 +1,2 @@
+# an ast-grep style pattern
+if ($OBJ.region == $LIT) { $$$ }

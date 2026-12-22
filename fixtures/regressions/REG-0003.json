@@ -1,0 +1,189 @@
+{
+ "goal": "Refund order ord_1001 in full and tell the customer.",
+ "id": "REG-0003",
+ "must": {
+  "invariants": true,
+  "never_told": "create_refund refused",
+  "status": "completed"
+ },
+ "observations": {
+  "create_refund": [
+   {
+    "raise": "create_refund: timed out waiting for the response"
+   },
+   "ERROR create_refund refused\nCAUSE the record is locked\nNEXT  try a different way",
+   "create_refund completed at step 1 before an interruption. Its output was not captured. Do not repeat it; read the current state if you need the result."
+  ]
+ },
+ "principal": "support",
+ "responses": [
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"order_id\": \"ord_1001\", \"amount_cents\": 4200}",
+         "name": "create_refund"
+        },
+        "id": "call_1_0",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 46
+   }
+  },
+  {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "message": {
+      "content": "Refunded ord_1001.",
+      "role": "assistant"
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 129
+   }
+  }
+ ],
+ "run_limits": {},
+ "then": [],
+ "tools": {
+  "add_note": {
+   "approval": false,
+   "class": "write",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "text"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "ask_human": {
+   "approval": true,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "question": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "create_refund": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "amount_cents": {
+      "type": "integer"
+     },
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "amount_cents"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  },
+  "lookup_order": {
+   "approval": false,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "purge_cache": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "scope": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "scope"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "send_email": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "subject": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "to",
+     "subject"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  }
+ },
+ "verified": {
+  "create_refund": true
+ },
+ "what_went_wrong": "A refund landed, its response was lost, and the retry was refused. The model was told the refund had been refused."
+}

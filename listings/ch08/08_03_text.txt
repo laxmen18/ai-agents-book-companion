@@ -1,0 +1,5 @@
+visible output:      312 tokens
+reasoning tokens:  4,180 tokens   (not returned)
+input tokens:     18,640 tokens
+                  ------
+billed output:     4,492 tokens   <- 14x what you can see

@@ -1,0 +1,6 @@
+step  8  edit  config/loader.py   add a default for LOG_LEVEL
+step  9  run   tests              2 failures: test_env_override
+step 10  edit  config/loader.py   remove the default, read env first
+step 11  run   tests              1 failure: test_default_when_unset
+step 12  edit  config/loader.py   add a default for LOG_LEVEL
+step 13  run   tests              2 failures: test_env_override

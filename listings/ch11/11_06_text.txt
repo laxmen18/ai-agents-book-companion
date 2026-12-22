@@ -1,0 +1,20 @@
+run 7a3f9c step  kind   name         ms     in     out   detail
+─────────────────────────────────────────────────────────────────────────────
+  1  model  gpt-x       1,180    2,140    31   -> search
+  1  tool   search          42                     pattern="orders"
+                                                   31 matches in 9 files
+  2  model  gpt-x       1,240    3,050    38   -> search
+  2  tool   search          51                     pattern="billing_address"
+                                                   7 matches, api/orders.py:212
+  3  model  gpt-x       1,310    3,910    44   -> read_file
+  3  tool   read_file       18                     api/orders.py:190-240
+  4  model  gpt-x       1,520    5,220    52   -> read_file
+  4  tool   read_file       21                     models/customer.py:1-80
+  5  model  gpt-x       1,610    6,480    61   -> search
+  5  tool   search          47                     pattern="format_address"
+                                                   2 matches, util/addr.py:14
+  6  model  gpt-x       1,490    7,240    39   -> read_file
+  6  tool   read_file       16                     util/addr.py:1-40
+  7  model  gpt-x       2,100    8,010   210   -> answer
+─────────────────────────────────────────────────────────────────────────────
+7 steps, 9.4 s wall, 36,050 input tokens, 475 output tokens

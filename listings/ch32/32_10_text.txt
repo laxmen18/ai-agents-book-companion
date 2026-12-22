@@ -1,0 +1,12 @@
+Here is a goal and the subtasks intended to achieve it.
+
+If every subtask is completed successfully, is the goal achieved?
+Answer only: what would still be missing, as a list. Empty list if nothing.
+
+Do not evaluate whether the subtasks are good, only whether they are
+sufficient. Do not suggest improvements.
+
+GOAL: {goal}
+SUBTASKS: {subtasks}
+
+Return JSON: {{"missing": ["..."]}}

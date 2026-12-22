@@ -1,0 +1,11 @@
+task: migrate_all(customers)
+  method: batched            pre: |customers| > 50
+    subtasks: partition(customers, 50) ; for each batch: migrate_batch(batch)
+  method: direct             pre: |customers| <= 50
+    subtasks: for each c: migrate_one(c)
+
+task: migrate_batch(batch)
+  method: standard           pre: snapshot_exists
+    subtasks: validate(batch) ; convert(batch) ; verify(batch)
+  method: repair_first       pre: batch has invalid rows
+    subtasks: repair(batch) ; validate(batch) ; convert(batch) ; verify(batch)

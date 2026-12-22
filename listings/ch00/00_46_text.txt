@@ -1,0 +1,2 @@
+no lock  : balance is 130, should be 180
+with lock: balance is 180, should be 180

@@ -1,0 +1,9 @@
+run r_8f3a2c   config c_71d0   task recon-weekly   outcome success   steps 212
+started Sun 22:04   ended Mon 00:41   cost $14.82   approvals 2 (step 31, step 140)
+
+step  state        action                                          tokens  flags
+ 44   INVESTIGATE  get_ledger_entries(account=4466-US, 2026-08)     61,870
+ 45   INVESTIGATE  pin_fact("4466-US: credit memo CM-7713 pend...")  62,540  pin
+ 46   ACT          post_adjustment(4466-US, 2,310.00, USD, ...)      63,020  effect
+ 47   INVESTIGATE  search_invoices(account=4471-EU, 2026-08)         23,480  compaction
+ 48   ACT          post_adjustment(4471-EU, 12,480.00, USD, ...)     24,110  effect

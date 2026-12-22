@@ -1,0 +1,3 @@
+[ system prompt ] [ tool definitions ] [ pinned facts ]  <- never rewritten
+[ compacted history ] [ recent messages ]                <- rewritten on compaction
+[ scratchpad ]                                           <- rewritten every turn

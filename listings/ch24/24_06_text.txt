@@ -1,0 +1,10 @@
+14:02:11  step 7   send_email(to="...", subject="Your refund", body="...")
+14:02:41  step 7   TIMEOUT after 30s
+                   [the SMTP handoff had completed at 14:02:19; the API
+                    gateway timed out waiting for the delivery receipt]
+14:02:41  step 7   observation: "ERROR send_email failed: timed out"
+14:02:44  step 8   Thought: The email failed to send. I will try again.
+                   send_email(to="...", subject="Your refund", body="...")
+14:02:46  step 8   ok, message_id=<...>
+14:02:47  step 9   Thought: Done. I have refunded the order and notified
+                   the customer.

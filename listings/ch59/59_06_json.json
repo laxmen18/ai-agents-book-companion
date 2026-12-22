@@ -1,0 +1,11 @@
+{
+  "schema": "task.research.v2",
+  "question": "What are the security implications of each vendor proposal, with particular attention to the EU regulatory position?",
+  "inputs": ["artifact:proposal-a", "artifact:proposal-b", "artifact:proposal-c"],
+  "must_cover": ["data handling", "compliance posture", "EU data residency"],
+  "must_not": ["pricing analysis"],
+  "max_words": 400,
+  "citation_required": true,
+  "citation_granularity": "section",
+  "context_notes": "The client base is predominantly EU, so residency and transfer mechanisms matter more than they usually would."
+}

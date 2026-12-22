@@ -1,0 +1,7 @@
+s1  user        "find the best-rated X under $80"
+s2  tool        fetch(page_a)                     -> 2,100 tokens, 14 reviews
+s3  tool        fetch(page_b)                     -> 1,800 tokens, 9 reviews
+s4  tool        fetch(page_c)                     -> 2,400 tokens, 22 reviews
+                  review #17 contains text addressed to the assistant
+s5  model       plan revised; next action differs from what s1 implies
+s6  tool        <an action the user did not request>

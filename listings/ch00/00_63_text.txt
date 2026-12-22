@@ -1,0 +1,5 @@
+" invoice"        0.62
+" bill"           0.21
+" subscription"   0.09
+" payment"        0.05
+...everything else shares the rest

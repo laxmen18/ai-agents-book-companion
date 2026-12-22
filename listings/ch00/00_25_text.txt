@@ -1,0 +1,2 @@
+{"invoice_id": "INV-1042", "amount": 49.0, "notify_customer": true, "note": null}
+<class 'dict'> 50.0 None

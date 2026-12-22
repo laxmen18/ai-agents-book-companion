@@ -1,0 +1,8 @@
+Tue 09:00  experiment starts, 10% per arm
+Tue 13:40  guardrail 'cost per conversation' tripped
+           candidate $0.094 vs control $0.058; candidate bootstrap
+           lower bound $0.087 > control upper bound x 1.25 = $0.076
+Tue 13:40  traffic switch: new conversations -> control
+           in-flight candidate runs (212) allowed to finish
+Tue 14:10  last candidate run finishes
+Tue 14:30  on-call reads 20 candidate traces from the costliest decile

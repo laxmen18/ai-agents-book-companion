@@ -1,0 +1,212 @@
+{
+  "name": "ch10_call_shapes",
+  "when": "2026-12-21 11:49:08 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "models": [
+    {
+      "name": "llama3.2:3b",
+      "digest": "a80c4f17acd5",
+      "size_bytes": 2019393189,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    },
+    {
+      "name": "qwen3:1.7b",
+      "digest": "8f68893c685c",
+      "size_bytes": 1359293444,
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "shape": "Tool-call step",
+      "model": "llama3.2:3b",
+      "target_input": 18000,
+      "target_output": 40,
+      "input_tokens": 17969,
+      "output_tokens": 40,
+      "ttft_s_p50": 9.116176300000006,
+      "decode_s_p50": 1.406121,
+      "runs": [
+        {
+          "ttft_s": 9.064350499999819,
+          "total_s": 10.487276800000018,
+          "prompt_eval_count": 17969,
+          "eval_count": 40,
+          "prompt_eval_duration": 8506181000,
+          "eval_duration": 1399033000
+        },
+        {
+          "ttft_s": 9.070328700000118,
+          "total_s": 10.499297300000308,
+          "prompt_eval_count": 17969,
+          "eval_count": 40,
+          "prompt_eval_duration": 8408225000,
+          "eval_duration": 1407586000
+        },
+        {
+          "ttft_s": 9.336556499999915,
+          "total_s": 10.779539399999976,
+          "prompt_eval_count": 17970,
+          "eval_count": 40,
+          "prompt_eval_duration": 8437959999,
+          "eval_duration": 1423853000
+        },
+        {
+          "ttft_s": 9.376154399999905,
+          "total_s": 10.802317700000003,
+          "prompt_eval_count": 17969,
+          "eval_count": 40,
+          "prompt_eval_duration": 8438856000,
+          "eval_duration": 1406121000
+        },
+        {
+          "ttft_s": 9.116176300000006,
+          "total_s": 10.531917799999974,
+          "prompt_eval_count": 17968,
+          "eval_count": 40,
+          "prompt_eval_duration": 8483906000,
+          "eval_duration": 1396172000
+        }
+      ]
+    },
+    {
+      "shape": "Reasoning step",
+      "model": "qwen3:1.7b",
+      "target_input": 18000,
+      "target_output": 4200,
+      "input_tokens": 18046,
+      "output_tokens": 2547,
+      "ttft_s_p50": 5.060990400000264,
+      "decode_s_p50": 36.661806,
+      "runs": [
+        {
+          "ttft_s": 5.026917799999865,
+          "total_s": 38.535789099999874,
+          "prompt_eval_count": 18046,
+          "eval_count": 2335,
+          "prompt_eval_duration": 4292388000,
+          "eval_duration": 33613091999
+        },
+        {
+          "ttft_s": 4.954992899999979,
+          "total_s": 41.62162129999979,
+          "prompt_eval_count": 18047,
+          "eval_count": 2547,
+          "prompt_eval_duration": 4277243000,
+          "eval_duration": 36661806000
+        },
+        {
+          "ttft_s": 5.060990400000264,
+          "total_s": 41.30034730000034,
+          "prompt_eval_count": 18045,
+          "eval_count": 2521,
+          "prompt_eval_duration": 4283737000,
+          "eval_duration": 36235028000
+        },
+        {
+          "ttft_s": 5.082633200000146,
+          "total_s": 49.49398990000009,
+          "prompt_eval_count": 18047,
+          "eval_count": 3065,
+          "prompt_eval_duration": 4306570000,
+          "eval_duration": 44404607000
+        },
+        {
+          "ttft_s": 5.089714299999741,
+          "total_s": 43.88558079999984,
+          "prompt_eval_count": 18046,
+          "eval_count": 2691,
+          "prompt_eval_duration": 4284268000,
+          "eval_duration": 38789471000
+        }
+      ]
+    },
+    {
+      "shape": "Final answer",
+      "model": "llama3.2:3b",
+      "target_input": 20000,
+      "target_output": 600,
+      "input_tokens": 20034,
+      "output_tokens": 8,
+      "ttft_s_p50": 11.072367900000245,
+      "decode_s_p50": 0.529335,
+      "runs": [
+        {
+          "ttft_s": 11.077358999999888,
+          "total_s": 65.82435039999973,
+          "prompt_eval_count": 20035,
+          "eval_count": 600,
+          "prompt_eval_duration": 10478051000,
+          "eval_duration": 54726523000
+        },
+        {
+          "ttft_s": 10.834570100000292,
+          "total_s": 11.377419500000087,
+          "prompt_eval_count": 20033,
+          "eval_count": 8,
+          "prompt_eval_duration": 10213632000,
+          "eval_duration": 520152000
+        },
+        {
+          "ttft_s": 10.966178600000603,
+          "total_s": 11.515954899999997,
+          "prompt_eval_count": 20036,
+          "eval_count": 8,
+          "prompt_eval_duration": 10334068000,
+          "eval_duration": 529335000
+        },
+        {
+          "ttft_s": 11.072367900000245,
+          "total_s": 11.63538779999999,
+          "prompt_eval_count": 20032,
+          "eval_count": 8,
+          "prompt_eval_duration": 10364985000,
+          "eval_duration": 542016000
+        },
+        {
+          "ttft_s": 11.162688999999773,
+          "total_s": 11.691046699999788,
+          "prompt_eval_count": 20034,
+          "eval_count": 8,
+          "prompt_eval_duration": 10435258000,
+          "eval_duration": 508785000
+        }
+      ]
+    }
+  ]
+}

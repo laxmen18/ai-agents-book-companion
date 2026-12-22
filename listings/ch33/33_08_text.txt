@@ -1,0 +1,7 @@
+
+Nothing in that function calls a model. Its output is exact, reproducible, uncorrelated with whatever proposed the patch, and costs a test run rather than a token. **This is the single reason MCTS is more promising for coding agents than for anything else in this book**, and it is the same property as §33.3.3's punchline arriving from a different direction.
+
+The asymmetric penalty in the last line is a design choice worth copying. A search rewarded purely on tests gained will happily find patches that fix three tests and break two, because the scalar does not care. Weighting regressions twice makes the search prefer a smaller, safer patch, which is what a reviewer wants.
+
+### 33.5.4 Implementation
+

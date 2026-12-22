@@ -1,0 +1,16 @@
+ticket t_88213  lang de  email  customer C-5521 (3 prior tickets)
+router: structured 0.31  judgement 0.66  human 0.03  -> AGENT
+
+ 1 pre-fetch (runtime, 73.7)       no open issues; last 3 resolutions
+ 2 get_order_with_shipment(O-77120) 2 items; S1 delivered, S2 exception
+ 3 search_kb("beschädigte Ware")    4 articles (2 de, 2 en); policy v14
+ 4 get_shipment_events(S2)          carrier: lost in transit, day 9
+ 5 plan: (a) grinder damaged -> refund or replace
+         (b) filters lost -> reship or refund
+ 6 policy: refund grinder 89.00     allow (damage, photo, < $200)
+ 7 issue_refund(grinder, 89.00)     ok, R-44102
+ 8 policy: reship filters           allow (lost shipment, first claim)
+ 9 create_replacement_order         ok, O-77341, dispatch Monday
+10 compose reply (de)               tone: pass; grounding: pass
+11 send_reply                       ok
+outcome: resolved  11 steps  $0.12  23 s  reopened in 7 days: no

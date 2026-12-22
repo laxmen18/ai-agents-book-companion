@@ -1,0 +1,7 @@
+step 4   Assistant: {"status": "investigating", "findings": [...]}
+step 22  Assistant: status: investigating
+                    findings:
+                      - the null check is missing in orders.py
+step 31  Assistant: # investigating
+                    # the null check is missing in orders.py
+                    # next: check invoices.py

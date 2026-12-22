@@ -1,0 +1,24 @@
+# .agent/shell-policy.yaml
+workspace: /workspace/repo          # every path argument resolves inside this
+compound_commands: deny             # section 53.5.2
+network: deny
+env_denylist: [AWS_*, GITHUB_TOKEN, NPM_TOKEN, DATABASE_URL, "*_SECRET"]
+
+programs:
+  rg:      {allow: true}
+  cat:     {allow: true, paths_only: true}
+  pytest:  {allow: true, timeout_s: 300}
+  make:    {allow: true, targets: [build, test, lint], timeout_s: 600}
+  python:  {allow: true, deny_flags: ["-c"], timeout_s: 300}
+  pip:     {approve: true, subcommands: [install], note: "network required"}
+  git:
+    log: allow
+    diff: allow
+    status: allow
+    add: allow
+    commit: allow
+    checkout: {allow: true, deny_flags: ["-f", "--force"]}
+    push: {approve: true, deny_flags: ["-f", "--force", "--force-with-lease"],
+           deny_refs: [main, master, "release/*"]}
+    reset: {approve: true, deny_flags: ["--hard"]}
+  default: deny

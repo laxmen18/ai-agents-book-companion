@@ -1,0 +1,26 @@
+class TaskGraph:
+    nodes: dict[str, Node]
+    root: str
+    unresolved: list[Problem]        # what verification could not fix, section 32.6
+    loops: dict[str, "Loop"]         # declared on compound nodes, section 40.2
+
+    def children(self, nid: str) -> list[Node]: ...
+    def ancestors(self, nid: str) -> list[Node]: ...       # root-first
+    def descendants(self, nid: str) -> set[str]: ...       # ids, at any depth
+    def depth(self, nid: str) -> int: ...                  # 0 for the root
+    def primitives(self) -> list[Node]: ...
+    def compounds(self) -> list[Node]: ...
+    def ready(self, done: set[str]) -> list[Node]:
+        """Primitives whose dependencies are satisfied and whose consumed
+        artifacts exist. This is the only method Chapter 40 needs."""
+    def artifacts_in_scope(self, nid: str) -> list[Artifact]:
+        """Produced by anything this node could depend on. Passed into
+        decomposition so siblings do not re-derive each other's work."""
+
+    # For the planner (sections 32.6 and 32.8). None is over ten lines.
+    def add(self, node: Node) -> Node: ...
+    def new_id(self) -> str: ...
+    def resolve(self, ref) -> str: ...           # a planner's "after" -> a node id
+    def remove_subtree(self, nid: str) -> list[str]: ...
+    def copy(self) -> "TaskGraph": ...
+    def to_json(self) -> str: ...

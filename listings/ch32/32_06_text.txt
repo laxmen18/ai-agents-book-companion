@@ -1,0 +1,6 @@
+1. Snapshot the v2 billing tables
+2. Partition customers into batches of 50
+3. For each batch: validate, convert, verify
+4. Reconcile totals between v2 and v3
+5. Disable v2 endpoints
+6. Monitor for 24 hours

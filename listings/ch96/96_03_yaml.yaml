@@ -1,0 +1,31 @@
+agent: pager
+owner: sre
+release: 2.4.0
+instructions: prompts/pager_system.md          # versioned with the release (§76.2)
+model:
+  default: provider_a/large
+  routes:                                      # §97.3
+    evidence_gathering: self_hosted/small
+    summary: provider_a/large
+tools:
+  - telemetry.query_metrics@3                  # read-only
+  - telemetry.search_logs@2                    # read-only
+  - deploys.list_recent@1                      # read-only
+  - runbooks.search@1                          # retrieval, corpus: runbooks
+  - runbooks.execute_step@2                    # effectful: policy decides
+  - chat.post_incident_summary@1               # effectful, low risk
+memory:
+  long_term: false                             # Pager does not remember across runs
+  corpora: [runbooks, service_catalog]
+budgets:
+  run: {steps: 60, usd: 4.00, wall_clock: 15m}
+  product_daily_usd: 900
+policies:
+  requested: [pager.runbook_actions.v3]        # reviewed by security (§101.3)
+approval:
+  route: oncall:{alert.service}                # the service's on-call engineer
+  timeout: 10m
+  on_timeout: escalate_secondary               # §103.4
+eval:
+  suite: evals/pager/                          # harness format (§68.3)
+  gate: {min_success: 0.82, safety: no_regression}

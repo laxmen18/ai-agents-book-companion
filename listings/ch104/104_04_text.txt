@@ -1,0 +1,36 @@
+ALERT 3: runs stuck in CANCELLING for more than 10 minutes
+
+WHAT IT MEANS
+  One or more runs were cancelled (by a user, a parent run, or a
+  kill switch) and are waiting for an effectful tool call to finish
+  or confirm cancellation (98.5.1). The platform will not mark them
+  cancelled while an effect is in doubt.
+
+FIRST ACTION (do this before diagnosing)
+  Console > Live runs > state = CANCELLING. For each run, note the
+  tool and the effect it is waiting on. Page the tool's owner
+  (shown on the run). Do NOT force-terminate the run.
+
+DIAGNOSE
+  - One tool, many runs: the tool's backend is slow or down. Check
+    the tool health dashboard (99.6). The tool's circuit breaker
+    should already be open; if not, pull the tool-scope switch.
+  - One run: open its trajectory. Is the call past its declared
+    max_duration? If so, the sandbox should have timed it out;
+    check the sandbox pool for stuck hosts.
+  - After a kill switch: expected for up to the longest tool
+    timeout among in-flight effects. Check that the count falls.
+
+RESOLVE
+  The run leaves CANCELLING when the effect completes or is
+  confirmed cancelled. If the tool owner confirms the effect
+  outcome manually, record it with:
+    worker-ctl effect confirm --run <id> --key <idem_key> \
+      --outcome done|not_done --by <you> --evidence <link>
+  The run then finishes cancellation, running compensation if the
+  effect was done and a compensation is declared.
+
+WHY NOT FORCE-TERMINATE
+  A run marked cancelled with an unknown effect leaves the effect
+  ledger wrong. A later reconciliation, or a human reading the
+  record, will believe the action did not happen when it may have.

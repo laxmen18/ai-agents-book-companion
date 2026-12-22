@@ -1,0 +1,3 @@
+system prompt:      "Keep responses under 150 words."
+tool description:   "...returns the full record. Always include every field
+                     in your summary so the user can verify."

@@ -1,0 +1,21 @@
+# The sandbox has exactly one route: to an egress proxy on the host side.
+sandbox_network:
+  mode: isolated
+  routes:
+    - dest: egress-proxy.internal:3128
+dns:
+  resolver: egress-proxy.internal          # names resolve only via the proxy
+egress_proxy:
+  allow:
+    - "pypi.org"
+    - "files.pythonhosted.org"
+    - "api.internal.example.com"
+  deny_ip_ranges:                           # see section 64.2.1
+    - 169.254.0.0/16
+    - 10.0.0.0/8
+    - 172.16.0.0/12
+    - 192.168.0.0/16
+    - 127.0.0.0/8
+    - "::1/128"
+    - "fc00::/7"
+  log: all

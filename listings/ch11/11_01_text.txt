@@ -1,0 +1,10 @@
+state ← [instructions, task]
+for step in 1..N:
+    decision ← model(state, tools)
+    append decision to state
+    if decision has no tool calls:
+        return decision.text
+    for each call in decision.tool_calls:
+        observation ← execute(call)
+        append observation to state
+raise BudgetExceeded

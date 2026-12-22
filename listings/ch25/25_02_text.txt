@@ -1,0 +1,4 @@
+client -> server   any request     params._meta: {protocolVersion,
+                                                  clientCapabilities, clientInfo}
+server -> client   result          {resultType, ..., _meta: {serverInfo}}
+               or  error -32022    {supported: [...], requested}    ask again

@@ -1,0 +1,4 @@
+# Over-permissioned                       # Scoped
+Tool("run_sql", schema={"query": str})    Tool("orders_for_customer",
+                                               schema={"customer_id": str,
+                                                       "since": date})

@@ -1,0 +1,13 @@
+step 2   search_orders(customer_id="cus_7781", status="refunded")
+         -> (no results)
+
+step 3   Thought: This customer has never been refunded, so the double
+         charge they are reporting has not been addressed.        <-- HERE
+         create_refund(order_id="ord_8812", amount_cents=4999, ...)
+
+step 6   Thought: I have issued the refund. Since they have no refund
+         history, this is a first-time issue and does not need escalation.
+
+step 9   Assistant: I have refunded the duplicate charge. As this is the
+         first time this has happened on your account, no further action
+         is needed.

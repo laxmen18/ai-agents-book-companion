@@ -1,0 +1,29 @@
+{
+  "model": "some-model-v3",
+  "messages": [
+    {"role": "system",    "content": "You answer questions about the repo."},
+    {"role": "user",      "content": "What is the default retry count?"}
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "search",
+        "description": "Search the repository for a literal string.
+                        Returns matching lines with file and line number.
+                        Use this before read_file when you do not know
+                        which file to open.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "pattern": {"type": "string",
+                        "description": "Literal string, not a regex."}
+          },
+          "required": ["pattern"],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "tool_choice": "auto"
+}

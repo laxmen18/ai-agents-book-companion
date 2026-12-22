@@ -1,0 +1,13 @@
+step   node      writes                        checkpoint
+-----  --------  ----------------------------  ------------------
+input  (input)   messages += user; ticket_id   c0 next: model
+1      model     messages += ai(issue_refund)  c1 next: approval
+2      approval  interrupt({action, args})     c2 next: approval
+                                               (interrupted; value
+                                               sent to caller)
+--- caller resumes with Command(resume="approve") ---------------
+2'     approval  re-run from its start;        c3 next: tools
+                 interrupt() returns "approve";
+                 Command(goto="tools")
+3      tools     messages += tool(refund ok)   c4 next: model
+4      model     messages += ai(final reply)   c5 next: END

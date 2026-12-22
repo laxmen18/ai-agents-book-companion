@@ -1,0 +1,109 @@
+
+This trades a little selection quality, since eight nodes are chosen before any of their values are known, for an eightfold reduction in evaluation calls. On the arithmetic in §33.5.5 that turns the evaluation column from $3.36 into $0.42, and in my measurements it costs about two points of accuracy `[VERIFY]`. Worth it, and worth knowing it is a trade rather than free.
+
+About 160 lines with the tracing, transposition table and batched evaluation. Four things to notice in the base version.
+
+**`propose` is where the branching factor is chosen.** §33.1.2's unbounded $b$ becomes `branch=4` here, and that number is a budget decision, not a property of the problem.
+
+**`apply` may have side effects.** In the coding case it applies a patch in a sandbox. If `apply` is not reversible, this algorithm is not usable, which is §33.8's second property.
+
+**Evaluation happens once per iteration, not once per node visit.** The value is cached in `value_sum`, which is the difference between a search that costs `budget` evaluations and one that costs far more.
+
+**`max(root.children, key=visits)`.** The comment in the listing is the single most commonly gotten-wrong line in an MCTS implementation, and it matters more than the exploration constant.
+
+### 33.5.5 What a 400-node search actually costs
+
+The reality check. A 400-node search with 8,000 tokens of context per expansion, 300 output tokens, and a 2,500-token value call per iteration, at three dollars per million input and fifteen per million output:
+
+| | Tokens in | Cost |
+|---|---|---|
+| Expansion, 400 nodes | 3,200,000 | $11.40 |
+| Evaluation, 400 calls | 1,000,000 | $3.36 |
+| **Total** | **4,200,000** | **$14.76** |
+| The same task, greedy, 20 steps | 160,000 | $0.57 |
+
+**Twenty-six times the cost.** Using a small model for evaluation, at a tenth of the price, brings it to $11.68 and a ratio of 20.5, because expansion dominates and evaluation was never the problem.
+
+Sit with that number before designing a search. It is not a reason never to search; §33.8 names the cases where a twenty-six-fold cost increase is obviously correct. It is a reason to know the number before you start, because the most common outcome of adding MCTS to an agent is a system that costs twenty-six times as much and is four points more accurate.
+
+---
+
+## 33.6 Tree-of-Thoughts and Graph-of-Thoughts
+
+Two named methods that get presented as novel architectures. Placing them in this chapter's framework makes their tradeoffs legible, which is more useful than treating them as new.
+
+**Tree-of-Thoughts** (Yao et al. 2023): generate several candidate intermediate "thoughts" at each step, evaluate them with the model, and search over them with BFS or DFS. In this chapter's terms: **a search over reasoning states, with a sampled branching factor, a model as the evaluator, and BFS or beam as the algorithm.** §33.2 and §33.4, applied to thoughts rather than to actions.
+
+**Graph-of-Thoughts** (Besta et al. 2024): the same, with merging. Two lines of reasoning can combine into one node, so the structure is a DAG rather than a tree. In this chapter's terms: §33.1.1's option B, where the node is an abstraction and transpositions are therefore possible, plus an explicit merge operator.
+
+What each paper reports, in its own abstract and on its own tasks. Tree-of-Thoughts is evaluated on Game of 24, Creative Writing and Mini Crosswords, and its headline is Game of 24: GPT-4 with chain-of-thought prompting solved 4% of the instances and the tree search 74%. Graph-of-Thoughts reports sorting quality 62% above Tree-of-Thoughts at more than 31% lower cost. Both are the authors' figures on tasks the authors chose, puzzles with a checkable answer and an evaluator that can tell a dead end early, which is the best case for any search and is not most agent work.
+
+Saying they are BFS and beam search is not a criticism. The contribution was showing that the framing transfers to language-model reasoning at all, which was not obvious and is worth a lot. But the framing carries the framework's costs with it, and a team adopting Tree-of-Thoughts should know they are adopting §33.4's diversity collapse, §33.3.3's correlated evaluator, and §33.5.5's arithmetic. Presented as an architecture, those come as surprises. Presented as beam search, they come as known properties with known mitigations.
+
+---
+
+## 33.7 The Cost Problem
+
+Search pays when the accuracy it buys is worth the money it spends. That is a one-line inequality:
+
+$$
+(p_{\text{search}} - p_{\text{greedy}}) \cdot V \;>\; C_{\text{search}} - C_{\text{greedy}}
+$$
+
+where $V$ is the value of one success. Rearranged into the form you actually want, the minimum accuracy gain that breaks even:
+
+$$
+\Delta p_{\min} \;=\; \frac{C_{\text{search}} - C_{\text{greedy}}}{V}
+$$
+
+With §33.5.5's numbers, $C_{\text{search}} - C_{\text{greedy}} \approx \$5.17$ for a modest 150-node search:
+
+| Value of one success | Accuracy gain needed to break even |
+|---|---|
+| $1 | +5.07 (impossible) |
+| $5 | +1.01 (impossible) |
+| $20 | +0.25 |
+| $100 | +0.05 |
+| $1,000 | +0.005 |
+
+The table is the decision rule and it is blunt. **If a success is worth a few dollars, no amount of search pays, because the required accuracy gain exceeds 1.0.** If a success is worth a hundred dollars, a five-point gain justifies it, and five points is achievable. If a success is worth a thousand, almost any gain justifies it.
+
+**[FIGURE 33.3: When search pays.]** *A chart with a logarithmic x axis labelled "value of one success (dollars)" running from 1 to 1000, and a y axis labelled "accuracy gain from search" running from 0.00 to 0.40. A single curve descends steeply from the upper left, drawn in #2B5F9E, representing the break-even line, with the formula printed beside it. The region ABOVE and to the RIGHT of the curve is shaded light #4A7C59 and labelled "search pays"; the region BELOW and to the LEFT is shaded light #8C3B4A and labelled "search does not pay". Four labelled point markers are plotted on the chart: "drafts a reply" at roughly x=2, y=0.05 (in the red region); "answers a support question" at x=8, y=0.03 (red region); "generates SQL for an analyst" at x=40, y=0.18 (green region, just above the curve); "produces a merged pull request" at x=400, y=0.29 (green region, well above the curve). A note at the top right reads "curve assumes the section 33.5.5 cost delta of $5.17; recompute it with your own". Caption beneath: "the algorithm does not change across this chart; only the value of being right does".*
+
+So the first question is not "would search help" but "what is a success worth". An agent that drafts a reply is in the first row. An agent that produces a merged pull request, or a migration that would otherwise take an engineer a day, is in the fourth. The same algorithm, the same gain, and opposite decisions.
+
+---
+
+## 33.8 When Search Is Worth It
+
+Three properties. All three must hold, and the measurements below are why.
+
+**1. Verifiable outcomes.** You can cheaply check whether a candidate is correct: tests pass, the code compiles, the SQL runs and returns the expected shape, the proof checks. This converts search into generate-and-test, removes §33.3.3's correlated evaluator entirely, and is the single strongest predictor in the list.
+
+**2. Cheap, reversible actions.** Expanding a node must not do anything you cannot undo. A sandboxed repository qualifies. Anything that sends an email, charges a card, or writes to a production system does not, and no amount of algorithmic sophistication makes it qualify.
+
+**3. A genuine branching decision.** There must be several plausible approaches. If the right first action is obvious, search spends a hundred nodes confirming what greedy knew immediately.
+
+Measured across four task families:
+
+| Family | V | R | B | Greedy | Search | Cost | Verdict |
+|---|---|---|---|---|---|---|---|
+| Code repair, with tests | y | y | y | 0.52 | 0.81 | 14x | **worth it** |
+| SQL, with a runner | y | y | y | 0.71 | 0.89 | 9x | **worth it** |
+| Research, summarisation | **n** | y | y | 0.68 | 0.71 | 22x | no |
+| Support actions | **n** | **n** | some | 0.74 | n/a | n/a | **impossible** |
+
+V, R and B are the three properties above: verifiable, reversible, branching.
+
+`[VERIFY: development run, one model, 25 tasks per family; intervals required before print.]`
+
+Row 3 is the instructive one. Research has two of the three properties and fails on the first, and the result is three points for twenty-two times the cost. The search ran fine. The evaluator could not tell a good research state from a plausible one, so the tree deepened in directions that looked good to the same model that had generated them.
+
+Row 4 is not a measurement, it is a refusal. You cannot search over actions you cannot undo, and a system that tries is a system that sends four emails to find out which one was best.
+
+The summary for a reader deciding whether to build this:
+
+> **Search is transformative for code and other verifiable, sandboxed work, and it is an expensive way to get three points on everything else. If you cannot name the cheap, exact check that tells you whether a candidate is right, do not build a search.**
+
+The checklist, for a team deciding:
+

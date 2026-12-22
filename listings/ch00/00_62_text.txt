@@ -1,0 +1,3 @@
+w = 3.02 minutes per km, b = 10.72 minutes
+loss = 0.161
+a 5 km delivery: about 26 minutes

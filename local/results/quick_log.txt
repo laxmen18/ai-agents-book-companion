@@ -1,0 +1,36 @@
+== ch10
+  Tool-call step: ttft 2.91s decode 0.09s
+  Reasoning step: ttft 32.36s decode 50.09s
+  Final answer: ttft 2.83s decode 2.31s
+  saved companion\local\results\ch10_call_shapes_20261220-232028.json
+== ch73
+  5000: uncached 11.87s cached 3.34s
+  15000: uncached 41.08s cached 4.32s
+  saved companion\local\results\ch73_prefix_cache_20261220-232351.json
+== ch74cpu
+  llama3.2:1b GPU: prefill 1421 tok/s decode 169.99575010624736
+  llama3.2:1b CPU: prefill 76 tok/s decode 19.558085067891003
+  llama3.2:3b GPU: prefill 3615 tok/s decode 104.28616122640526
+  llama3.2:3b CPU: prefill 53 tok/s decode 10.337373092593143
+  saved companion\local\results\ch74_cpu_gpu_20261220-232519.json
+== ch74quant
+  llama3.2:3b-instruct-fp16: tool-call valid 1.000, retrieval@4k 1.00
+  llama3.2:3b-instruct-q8_0: tool-call valid 1.000, retrieval@4k 1.00
+  llama3.2:3b-instruct-q4_K_M: tool-call valid 0.833, retrieval@4k 1.00
+  llama3.2:3b-instruct-q3_K_M: tool-call valid 0.833, retrieval@4k 1.00
+  saved companion\local\results\ch74_quant_20261220-233200.json
+== ch74conc
+  c=1: 0.32 steps/s ttft p50 2.38s
+  c=2: 0.53 steps/s ttft p50 2.74s
+  c=4: 0.46 steps/s ttft p50 3.45s
+  c=8: 1.00 steps/s ttft p50 3.86s
+  saved companion\local\results\ch74_concurrency_20261220-233304.json
+== ch11
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch11_trace.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --runs 2
+  saved companion\local\results\ch11_trace_20261220-233353.json
+== ch19
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch19_compare.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --variant tools --n 1 --concurrency 1
+  saved companion\local\results\ch19_compare_tools_20261220-233659.json
+  running C:\Users\laxme\AI_Agents_Book\companion\scripts\ch19_compare.py --endpoint http://localhost:11434/v1/chat/completions --model llama3.2:3b --variant planner --n 1 --concurrency 1
+  saved companion\local\results\ch19_compare_planner_20261220-233943.json
+QUICK RUN FINISHED

@@ -1,0 +1,67 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261220230605
+Username: MSI\laxme
+RunAs User: MSI\laxme
+Configuration Name: 
+Machine: MSI (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\laxme\AI_Agents_Book\companion\local\pull_models.ps1
+Process ID: 7528
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\laxme\AI_Agents_Book\companion\local\results\pull_log.txt
+PS>TerminatingError(Invoke-RestMethod): "The operation has timed out."
+Ollama server not answering; starting it directly
+Stop-Process : Cannot stop process "ollama app (6552)" because of the following error: Access is denied
+At C:\Users\laxme\AI_Agents_Book\companion\local\pull_models.ps1:12 char:59
++ ... Process "ollama*" -ErrorAction SilentlyContinue | Stop-Process -Force
++                                                       ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.Diagnostics.Process (ollama app):Process) [Stop-Process], 
+ProcessCommandException
+    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand
+Stop-Process : Cannot stop process "ollama app (6552)" because of the following error: Access is denied
+At C:\Users\laxme\AI_Agents_Book\companion\local\pull_models.ps1:12 char:59
++ ... Process "ollama*" -ErrorAction SilentlyContinue | Stop-Process -Force
++                                                       ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.Diagnostics.Process (ollama app):Process) [Stop-Process], ProcessCom
+   mandException
+    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand
+
+PS>TerminatingError(Invoke-RestMethod): "The operation has timed out."
+PS>TerminatingError(Invoke-RestMethod): "The operation has timed out."
+Ollama 0.40.25 is up
+-- pull llama3.2:3b
+writing manifest [K
+success [K[?25h[?2026l
+-- pull llama3.2:1b
+writing manifest [K
+success [K[?25h[?2026l
+-- pull qwen3:1.7b
+writing manifest [K
+success [K[?25h[?2026l
+-- pull llama3.2:3b-instruct-fp16
+writing manifest [K
+success [K[?25h[?2026l
+-- pull llama3.2:3b-instruct-q8_0
+writing manifest [K
+success [K[?25h[?2026l
+-- pull llama3.2:3b-instruct-q4_K_M
+writing manifest [K
+success [K[?25h[?2026l
+-- pull llama3.2:3b-instruct-q3_K_M
+writing manifest [K
+success [K[?25h[?2026l
+
+15.1 GB on D:
+PULL DONE
+**********************
+Windows PowerShell transcript end
+End time: 20261220231704
+**********************

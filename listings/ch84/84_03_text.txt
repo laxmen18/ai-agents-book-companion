@@ -1,0 +1,19 @@
+DRAFT  Re: Partner review - next steps
+To:    j.okafor@partnerco.example (thread participant)
+Cc:    d.chen@partnerco.example   (thread participant)
+       finance-internal@ourco.example   <- FLAGGED
+
+  Hi Joy, Thursday at 15:00 your time works well for us. I'll bring
+  the updated pricing sheet. Best, Alex
+
+checks
+  recipients in thread or by user   FAIL  finance-internal is
+                                          not on this thread
+  reply-all appropriate             ok    3 of 3 original recipients
+  cross-thread content              ok
+  attachments                       none
+  register for recipient            ok    matches last 6 emails
+  new commitments                   FLAG  "I'll bring the updated
+                                          pricing sheet": not stated
+                                          by the user
+action  draft saved; not sendable until both flags are resolved

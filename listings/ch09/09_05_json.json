@@ -1,0 +1,9 @@
+[
+  {"role": "system",    "content": "..."},
+  {"role": "user",      "content": "What is the default retry count?"},
+  {"role": "assistant", "content": null,
+   "tool_calls": [{"id": "call_9f2a", "function":
+                   {"name": "search", "arguments": "{\"pattern\":\"retry\"}"}}]},
+  {"role": "tool", "tool_call_id": "call_9f2a",
+   "content": "http/client.py:88: RETRY_POLICY = Retry(total=4, ...)"}
+]

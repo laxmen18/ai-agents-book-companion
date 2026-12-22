@@ -1,0 +1,48 @@
+// 1. Optional, and worth doing once per server: ask what it speaks. Nothing
+//    was opened first. This request is complete in itself, and so is every
+//    other one: the version and the client's capabilities ride in _meta.
+->  {"jsonrpc":"2.0","id":1,"method":"server/discover",
+     "params":{"_meta":{
+       "io.modelcontextprotocol/protocolVersion":"2026-07-28",
+       "io.modelcontextprotocol/clientInfo":
+           {"name":"acme-agent","version":"2.4.0"},
+       "io.modelcontextprotocol/clientCapabilities":{}}}}
+
+// 2. Versions, capabilities, identity. The server declares tools with
+//    listChanged: its list can change, and it will say so to a client that
+//    subscribes, which is section 22.7's cache problem arriving over a
+//    socket. serverInfo is self-reported: for logs, never for decisions.
+<-  {"jsonrpc":"2.0","id":1,"result":
+     {"resultType":"complete",
+      "supportedVersions":["2026-07-28"],
+      "capabilities":{"tools":{"listChanged":true},"resources":{}},
+      "ttlMs":3600000,"cacheScope":"public",
+      "_meta":{"io.modelcontextprotocol/serverInfo":
+                   {"name":"tickets","version":"0.9.1"}}}}
+
+// 3. Discovery. From here on "_meta":{...} stands for the three keys of
+//    step 1. The result is a list of tool definitions whose shape is
+//    exactly chapter 21's: name, description, JSON Schema.
+->  {"jsonrpc":"2.0","id":2,"method":"tools/list","params":{"_meta":{...}}}
+<-  {"jsonrpc":"2.0","id":2,"result":{"resultType":"complete","tools":[
+      {"name":"search_tickets",
+       "description":"Search support tickets by text. Returns up to 20.",
+       "inputSchema":{"type":"object",
+                      "properties":{"query":{"type":"string"},
+                                    "limit":{"type":"integer","maximum":20}},
+                      "required":["query"]}}],
+      "ttlMs":300000,"cacheScope":"public"}}
+
+// 4. The call. The model chose this; the host decided to allow it.
+->  {"jsonrpc":"2.0","id":3,"method":"tools/call",
+     "params":{"name":"search_tickets",
+               "arguments":{"query":"double charge","limit":5},
+               "_meta":{...}}}
+
+// 5. The result. Content is a list of typed blocks, not a bare string.
+//    isError distinguishes a TOOL failure from a PROTOCOL failure: a
+//    protocol failure would have come back as a JSON-RPC "error" member.
+<-  {"jsonrpc":"2.0","id":3,"result":
+     {"resultType":"complete",
+      "content":[{"type":"text","text":"tkt_4410  2026-03-14  Double ..."}],
+      "isError":false}}

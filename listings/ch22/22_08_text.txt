@@ -1,0 +1,5 @@
+chain([
+  {"id": "c", "tool": "lookup_customer", "args": {"email": "a@b.com"}},
+  {"id": "o", "tool": "list_orders",     "args": {"customer_id": "${c.id}"}},
+  {"id": "i", "tool": "get_invoice",     "args": {"order_id": "${o.first.id}"}}
+])

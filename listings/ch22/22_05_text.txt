@@ -1,0 +1,3 @@
+list_tools(category: str) -> str
+    Categories: billing, support, reporting, admin.
+    Returns the tools in that category, with their descriptions.

@@ -1,0 +1,15 @@
+12 errors. Showing 1 in full, 4 distinct shapes, 7 omitted as duplicates.
+
+error[E0308]: mismatched types
+  --> src/billing/regions.rs:214:23
+      |
+  212 |     let tier = REGION_TIERS
+  213 |         .get(&customer.region)
+  214 |         .ok_or(BillingError::UnknownRegion)?;
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^ expected `String`, found `&str`
+      |
+  note: BillingError::UnknownRegion takes String (src/billing/error.rs:40)
+
+Also: E0308 x7 (same shape, src/billing/*.rs)
+      E0425 cannot find value `EU_WEST` in this scope (src/billing/tiers.rs:88)
+      ...

@@ -1,0 +1,12 @@
+metric: net_revenue
+description: Recognised revenue net of refunds and credits, in USD,
+  excluding internal and test accounts.
+measure: sum(fct_revenue.amount_usd) - sum(fct_refunds.amount_usd)
+filters:
+  - accounts.is_internal = false
+  - accounts.is_test = false
+time_dimension: fct_revenue.recognised_at
+grain: [day, week, month, quarter]
+dimensions: [region, segment, product_line, sales_channel]
+owner: finance-analytics
+certified: true

@@ -1,0 +1,14 @@
+->  tools/call   {"name":"link_account","arguments":{}}
+<-  result       {"resultType":"input_required",
+                  "inputRequests":{"login":{"method":"elicitation/create",
+                     "params":{"mode":"form","message":"Your account email",
+                        "requestedSchema":{"type":"object",
+                           "properties":{"email":{"type":"string"}},
+                           "required":["email"]}}}},
+                  "requestState":"<opaque to the client>"}
+
+->  tools/call   {"name":"link_account","arguments":{},
+                  "inputResponses":{"login":{"action":"accept",
+                                             "content":{"email":"..."}}},
+                  "requestState":"<the same bytes>"}
+<-  result       {"resultType":"complete","content":[...]}

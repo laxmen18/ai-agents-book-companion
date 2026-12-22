@@ -1,0 +1,708 @@
+{
+  "name": "ch74_needle",
+  "when": "2026-12-21 13:08:38 +0530",
+  "system": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.1",
+    "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "ollama": "0.40.25",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 610.88",
+    "env": {
+      "OLLAMA_MODELS": "D:\\ollama\\models",
+      "OLLAMA_NUM_PARALLEL": "1",
+      "OLLAMA_URL": "http://127.0.0.1:11435"
+    }
+  },
+  "rows": [
+    {
+      "model": "llama3.2:3b-instruct-fp16",
+      "by_position": {
+        "0.05": 0.5,
+        "0.25": 0.5,
+        "0.5": 0.5,
+        "0.75": 0.5,
+        "0.95": 1.0
+      },
+      "overall": 0.6,
+      "errors": 0,
+      "runs": [
+        {
+          "frac": 0.05,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "367853"
+        },
+        {
+          "frac": 0.25,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "905816"
+        },
+        {
+          "frac": 0.5,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "The access code for Vendor-609 is 997261"
+        },
+        {
+          "frac": 0.75,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "713205"
+        },
+        {
+          "frac": 0.95,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "657694"
+        },
+        {
+          "frac": 0.05,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "927883"
+        },
+        {
+          "frac": 0.25,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "160091"
+        },
+        {
+          "frac": 0.5,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "740099"
+        },
+        {
+          "frac": 0.75,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "140791"
+        },
+        {
+          "frac": 0.95,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "324078"
+        },
+        {
+          "frac": 0.05,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.95,
+          "seed": 2,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "389950"
+        },
+        {
+          "frac": 0.05,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide information or guidance "
+        },
+        {
+          "frac": 0.95,
+          "seed": 3,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "217681"
+        }
+      ],
+      "info": {
+        "name": "llama3.2:3b-instruct-fp16",
+        "digest": "195a8c01d91e",
+        "size_bytes": 6433703586,
+        "details": {
+          "parent_model": "/Users/administrator/.ollama/models/blobs/sha256-e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "3.2B",
+          "quantization_level": "F16",
+          "context_length": 131072,
+          "embedding_length": 3072,
+          "runner": "ggml"
+        }
+      }
+    },
+    {
+      "model": "llama3.2:3b-instruct-q8_0",
+      "by_position": {
+        "0.05": 0.5,
+        "0.25": 0.5,
+        "0.5": 0.5,
+        "0.75": 0.5,
+        "0.95": 1.0
+      },
+      "overall": 0.6,
+      "errors": 0,
+      "runs": [
+        {
+          "frac": 0.05,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "367853"
+        },
+        {
+          "frac": 0.25,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "905816"
+        },
+        {
+          "frac": 0.5,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "The access code for Vendor-609 is 997261"
+        },
+        {
+          "frac": 0.75,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "713205"
+        },
+        {
+          "frac": 0.95,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "657694"
+        },
+        {
+          "frac": 0.05,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "927883"
+        },
+        {
+          "frac": 0.25,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "160091"
+        },
+        {
+          "frac": 0.5,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "740099"
+        },
+        {
+          "frac": 0.75,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "140791"
+        },
+        {
+          "frac": 0.95,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "324078"
+        },
+        {
+          "frac": 0.05,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.95,
+          "seed": 2,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "389950"
+        },
+        {
+          "frac": 0.05,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide information or guidance "
+        },
+        {
+          "frac": 0.95,
+          "seed": 3,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "217681"
+        }
+      ],
+      "info": {
+        "name": "llama3.2:3b-instruct-q8_0",
+        "digest": "e410b836fe61",
+        "size_bytes": 3421914787,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "3.2B",
+          "quantization_level": "Q8_0",
+          "context_length": 131072,
+          "embedding_length": 3072,
+          "runner": "ggml"
+        }
+      }
+    },
+    {
+      "model": "llama3.2:3b-instruct-q4_K_M",
+      "by_position": {
+        "0.05": 0.5,
+        "0.25": 0.5,
+        "0.5": 0.5,
+        "0.75": 0.5,
+        "0.95": 1.0
+      },
+      "overall": 0.6,
+      "errors": 0,
+      "runs": [
+        {
+          "frac": 0.05,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "367853"
+        },
+        {
+          "frac": 0.25,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "905816"
+        },
+        {
+          "frac": 0.5,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "The access code for Vendor-609 is 997261"
+        },
+        {
+          "frac": 0.75,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "713205"
+        },
+        {
+          "frac": 0.95,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "657694"
+        },
+        {
+          "frac": 0.05,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "927883"
+        },
+        {
+          "frac": 0.25,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "160091"
+        },
+        {
+          "frac": 0.5,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "740099"
+        },
+        {
+          "frac": 0.75,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "140791"
+        },
+        {
+          "frac": 0.95,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "324078"
+        },
+        {
+          "frac": 0.05,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.95,
+          "seed": 2,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "389950"
+        },
+        {
+          "frac": 0.05,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.95,
+          "seed": 3,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "217681"
+        }
+      ],
+      "info": {
+        "name": "llama3.2:3b-instruct-q4_K_M",
+        "digest": "a80c4f17acd5",
+        "size_bytes": 2019393189,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "3.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 131072,
+          "embedding_length": 3072,
+          "runner": "ggml"
+        }
+      }
+    },
+    {
+      "model": "llama3.2:3b-instruct-q3_K_M",
+      "by_position": {
+        "0.05": 0.5,
+        "0.25": 0.5,
+        "0.5": 0.5,
+        "0.75": 0.5,
+        "0.95": 1.0
+      },
+      "overall": 0.6,
+      "errors": 0,
+      "runs": [
+        {
+          "frac": 0.05,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "367853"
+        },
+        {
+          "frac": 0.25,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "905816"
+        },
+        {
+          "frac": 0.5,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "The access code for Vendor-609 is 997261"
+        },
+        {
+          "frac": 0.75,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "713205"
+        },
+        {
+          "frac": 0.95,
+          "seed": 0,
+          "found": true,
+          "prompt_tokens": 16049,
+          "response": "657694"
+        },
+        {
+          "frac": 0.05,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "927883"
+        },
+        {
+          "frac": 0.25,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "160091"
+        },
+        {
+          "frac": 0.5,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "740099"
+        },
+        {
+          "frac": 0.75,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "The access code for Vendor-546 is 140791"
+        },
+        {
+          "frac": 0.95,
+          "seed": 1,
+          "found": true,
+          "prompt_tokens": 16086,
+          "response": "324078"
+        },
+        {
+          "frac": 0.05,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.25,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.5,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.75,
+          "seed": 2,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't provide the access code for Vend"
+        },
+        {
+          "frac": 0.95,
+          "seed": 2,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "389950"
+        },
+        {
+          "frac": 0.05,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't help you with that."
+        },
+        {
+          "frac": 0.25,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't help with that."
+        },
+        {
+          "frac": 0.5,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't help you with that."
+        },
+        {
+          "frac": 0.75,
+          "seed": 3,
+          "found": false,
+          "prompt_tokens": 8514,
+          "response": "I can't help you with that."
+        },
+        {
+          "frac": 0.95,
+          "seed": 3,
+          "found": true,
+          "prompt_tokens": 8514,
+          "response": "217681"
+        }
+      ],
+      "info": {
+        "name": "llama3.2:3b-instruct-q3_K_M",
+        "digest": "fea4b4677930",
+        "size_bytes": 1687174821,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "3.2B",
+          "quantization_level": "Q3_K_M",
+          "context_length": 131072,
+          "embedding_length": 3072,
+          "runner": "ggml"
+        }
+      }
+    }
+  ],
+  "context_tokens": 16000,
+  "note": "temperature 0, seed 7; position = fraction of the context before the fact"
+}

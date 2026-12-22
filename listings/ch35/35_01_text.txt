@@ -1,0 +1,11 @@
+Variables:  M1, M2, M3                    (three meetings to place)
+Domains:    each is a (day, half-hour slot) pair, Mon-Fri, 09:00-17:00
+            => 5 x 16 = 80 values per variable
+
+Constraints:
+  C1  M1 duration 90 min  =>  M1 start <= 15:30
+  C2  alice not available Tue            (unary, on M1 and M3)
+  C3  bob hard stop 15:00 Europe/London  (unary, timezone-shifted)
+  C4  M2 must follow M1 by at least a day
+  C5  M1 and M3 must not overlap         (binary)
+  C6  at most 2 meetings per day         (global)

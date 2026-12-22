@@ -1,0 +1,13 @@
+TASK      (same)
+
+DRAFT     - Deploy at 14:02 introduced a null check regression
+          - 3,400 requests returned 500 between 14:02 and 14:19
+          - Error rate peaked at 11% of total traffic
+          - Rolled back at 14:19
+
+CRITIQUE  NO ISSUES
+
+          Missed. 3,400 requests over 17 minutes is not 11% of this
+          service's traffic; it is closer to 0.4%. Checking that requires
+          knowing the traffic volume, which is not in the context, and
+          the model that wrote the 11% is the model being asked.

@@ -1,0 +1,5 @@
+ERROR send_email outcome unknown
+CAUSE the request was sent but no confirmation arrived within 30s.
+      The email may or may not have been delivered.
+NEXT  call list_recent_emails(to=..., within_seconds=120) to find out.
+      Do NOT call send_email again before checking.

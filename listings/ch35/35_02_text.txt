@@ -1,0 +1,17 @@
+def ac3(variables, domains, constraints) -> bool:
+    queue = [(x, y) for (x, y) in binary_arcs(constraints)]
+    while queue:
+        x, y = queue.pop()
+        if revise(domains, x, y, constraints):      # removed something from D_x
+            if not domains[x]:
+                return False                        # provably unsatisfiable
+            queue += [(z, x) for z in neighbours(x) if z != y]
+    return True
+
+def revise(domains, x, y, constraints) -> bool:
+    removed = False
+    for vx in list(domains[x]):
+        if not any(consistent(x, vx, y, vy, constraints) for vy in domains[y]):
+            domains[x].remove(vx)                   # no partner: vx is dead
+            removed = True
+    return removed

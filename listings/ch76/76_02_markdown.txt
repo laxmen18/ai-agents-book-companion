@@ -1,0 +1,9 @@
+---
+id: prompts/support/system
+version: 4.2.0
+owner: support-agent-team
+variables: [company_name, today, policy_summary]
+cache_boundary_after: policy_summary      # section 30.7.1
+eval_suites: [support-core, support-safety]
+---
+You are the support assistant for {company_name}...

@@ -1,0 +1,1 @@
+Example: search_knowledge_base("what is the refund window for annual plans")

@@ -1,0 +1,2 @@
+invoice arrived | ticket history arrived | 2.0 s
+['invoice arrived', 'ticket history arrived'] | 1.0 s

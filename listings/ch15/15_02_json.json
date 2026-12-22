@@ -1,0 +1,8 @@
+[
+  {"id": "find",  "tool": "search",    "args": {"pattern": "format_address"}},
+  {"id": "read",  "tool": "read_file", "args": {"path": "${find.first_path}"},
+                  "depends_on": ["find"]},
+  {"id": "users", "tool": "search",    "args": {"pattern": "format_address("}},
+  {"id": "check", "tool": "run_tests", "args": {"paths": "${users.paths}"},
+                  "depends_on": ["users"]}
+]

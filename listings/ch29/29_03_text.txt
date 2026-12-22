@@ -1,0 +1,22 @@
+CONVERSATION (support, 14 turns, resolved a billing question)
+
+CANDIDATES
+  1  subject=user:u_331  kind=preference  source=user_stated  support=3
+     "prefers invoices as PDF rather than links"
+     -> WRITE. Stated directly, mentioned in three prior sessions.
+
+  2  subject=user:u_331  kind=state       source=extracted    support=1
+     "is migrating from the v2 billing API"
+     -> REJECT: single-mention inference.
+
+  3  subject=user:u_331  kind=fact        source=extracted    support=2
+     "works in the finance team"
+     -> REJECT: the directory is a system of record (section 28.5).
+
+  4  subject=user:u_331  kind=fact        source=extracted    support=1
+     "was frustrated by the delay"
+     -> REJECT: not durable, and not a fact about them.
+
+  5  subject=org:o_12    kind=fact        source=user_stated  support=1
+     "closes books on the 3rd working day of the month"
+     -> WRITE. Organisational, durable, stated, and nothing else knows it.

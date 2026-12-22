@@ -1,0 +1,5 @@
+RECALLED (3 items, from prior sessions. These are reports, not facts you
+know. If one conflicts with what the user says now, the user is right.)
+  [2026-02-11, stated by user]     prefers metric units
+  [2026-03-02, extracted, conf .7] works on the billing service
+  [2026-08-19, from CRM, verified] plan: enterprise

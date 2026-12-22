@@ -1,0 +1,6 @@
+answer:  "refund"
+logprobs at that position:
+  " refund"      -0.67   (0.51)
+  " chargeback"  -0.76   (0.47)
+  " dispute"     -4.9    (0.007)
+  " billing"     -6.2    (0.002)

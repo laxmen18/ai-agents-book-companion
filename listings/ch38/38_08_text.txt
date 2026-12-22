@@ -1,0 +1,11 @@
+[ ] Can a run outlive one HTTP request?              -> state store
+[ ] Can a run outlive one deploy?                    -> state store, leases
+[ ] Does anything wait on a human or an external
+    system for longer than a request timeout?        -> scheduler, suspension
+[ ] Are there destructive actions?                   -> tool plane, policy engine
+[ ] Will more than a handful of runs be in flight
+    at once?                                         -> scheduler
+[ ] Would you need to explain a specific run's
+    behaviour three weeks later?                     -> telemetry, replay
+[ ] Do you need to attribute cost to a customer,
+    a feature or a task?                             -> model gateway, telemetry

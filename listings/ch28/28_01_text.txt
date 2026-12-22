@@ -1,0 +1,8 @@
+episode  ep_8812
+  task_summary   "migrate billing config from v2 to v3 for cus_7781"
+  outcome        failed
+  failure_reason "v3 schema rejects null tax_region; customer has 3 such rows"
+  actions        ["read_config", "validate_v3", "abort"]
+  cost_usd       0.41
+  duration_s     94
+  at             2026-03-14T09:22Z

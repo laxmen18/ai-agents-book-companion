@@ -1,0 +1,5 @@
+button "Add to cart"
+textbox "Search products" value=""
+link "Order #4471" 
+checkbox "Ship to billing address" checked=false
+alert "Item is out of stock"

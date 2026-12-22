@@ -1,0 +1,18 @@
+{
+  "choices": [{
+    "message": {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [{
+        "id": "call_9f2a",
+        "type": "function",
+        "function": {
+          "name": "search",
+          "arguments": "{\"pattern\": \"retry\"}"
+        }
+      }]
+    },
+    "finish_reason": "tool_calls"
+  }],
+  "usage": {"prompt_tokens": 412, "completion_tokens": 19}
+}

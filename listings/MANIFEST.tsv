@@ -1,0 +1,919 @@
+chapter	index	line	lang	status	error	first_line
+00	1	79	bash	-		python3 --version
+00	2	98	python	ok		def refund(amount: float, reason: str) -> str:
+00	3	113	text	-		Refunded $49.00 (duplicate charge)
+00	4	124	python	ok		from dataclasses import dataclass, field
+00	5	147	text	-		Ticket(ticket_id='T-901', body='I was charged twice for March.', tags=
+00	6	164	python	ok		class RefundError(Exception):
+00	7	187	text	-		refunded 49.0 on INV-1042
+00	8	202	python	ok		with open("refunds.log", "a") as log:
+00	9	208	text	-		True
+00	10	216	python	ok		class Step:
+00	11	239	text	-		start look up invoice
+00	12	256	python	ok		from dataclasses import dataclass
+00	13	274	text	-		29.0
+00	14	282	python	ok		import time
+00	15	305	text	-		look_up_invoice took 50 ms
+00	16	316	python	ok		from enum import Enum
+00	17	341	text	-		[lookup_invoice] INV-1042: $49.00, paid twice
+00	18	364	python	ok		import asyncio
+00	19	385	text	-		invoice arrived | ticket history arrived | 2.0 s
+00	20	423	python	ok		from urllib.parse import urlsplit, parse_qs
+00	21	433	text	-		https billing.example.com 8443
+00	22	443	text	-		POST /v1/refunds HTTP/1.1
+00	23	456	text	-		HTTP/1.1 200 OK
+00	24	508	python	ok		import json
+00	25	524	text	-		{"invoice_id": "INV-1042", "amount": 49.0, "notify_customer": true, "n
+00	26	533	json	-		{
+00	27	548	json	-		{
+00	28	565	python	ok		import re
+00	29	592	text	-		[]
+00	30	612	python	ok		import asyncio
+00	31	629	text	-		gave up after 0.5 s; the refund may or may not have happened
+00	32	647	python	ok		import random
+00	33	674	text	-		attempt 1 failed (503 Service Unavailable); waiting 0.1 s
+00	34	727	python	ok		import sqlite3
+00	35	756	text	-		[(102, 49.0), (103, 49.0)]
+00	36	778	sql	-		CREATE INDEX idx_invoices_customer ON invoices (customer_id);
+00	37	788	python	ok		import sqlite3
+00	38	812	text	-		failed: machine died between the two updates
+00	39	833	python	ok		import time
+00	40	857	text	-		call 1: 0.500 s
+00	41	868	python	ok		import json
+00	42	892	text	-		{'last_step': 3, 'refunded': [103]}
+00	43	924	python	ok		import queue
+00	44	953	text	-		worker-2 handled ticket 1
+00	45	984	python	ok		import contextlib
+00	46	1011	text	-		no lock  : balance is 130, should be 180
+00	47	1041	python	ok		import uuid
+00	48	1061	text	-		refund-1 for invoice 103
+00	49	1093	python	ok		for p in (0.90, 0.95, 0.99):
+00	50	1100	text	-		per-step 0.90:  59.0%   12.2%    0.5%
+00	51	1142	python	ok		human_cost = 4.00                       # example price: a person hand
+00	52	1155	text	-		small model: expected cost per ticket $1.21
+00	53	1173	python	ok		import math
+00	54	1191	text	-		mean   658
+00	55	1238	python	ok		import math
+00	56	1253	text	-		14 of 20: 0.481 to 0.855
+00	57	1288	python	ok		import math
+00	58	1309	text	-		[4, 3] dot 24 cosine 0.96
+00	59	1335	python	ok		def predict_minutes(distance_km: float, w: float, b: float) -> float:
+00	60	1343	text	-		26.0
+00	61	1380	python	ok		points = [(1, 14), (2, 17), (4, 22), (6, 29), (8, 35)]  # (km, minutes
+00	62	1397	text	-		w = 3.02 minutes per km, b = 10.72 minutes
+00	63	1425	text	-		" invoice"        0.62
+00	64	1475	python	ok		import hashlib
+00	65	1486	text	-		2c6a9e69cb8b4395c05f65c571e7738a04e95b4a9dce1a85f507ea15609887ce
+00	66	1526	bash	-		git clone https://github.com/example/billing-service.git   # copy a re
+00	67	1542	python	ok		import unittest
+00	68	1566	text	-		Ran 3 tests in 0.000s
+00	69	1586	text	-		2026-03-14 09:12:03 INFO  ticket=T-8812 lookup_customer email=a***@exa
+01	1	56	python	ok		def handle_duplicate_charge(ticket):
+01	2	72	python	ok		def handle_ticket(ticket):
+01	3	85	python	ok		def handle_ticket(ticket):
+01	4	300	python	ok		# agent.py: the smallest thing that is honestly an agent.
+01	5	328	python	ok		SYSTEM = """You answer questions about the repository in the working d
+01	6	338	python	ok		def run(question, max_steps=12):
+01	7	382	text	-		q: "Where does this project decide how many times to retry a failed HT
+01	8	402	text	-		q: "Which module owns rate limiting?"
+01	9	422	text	-		q: "What is the default request timeout?"
+03	1	371	text	-		s ← initial(g)
+04	1	232	text	-		{"name": "read_file", "arguments": {"path": "src/auth/hand
+05	1	36	text	-		"The" | " invoice" | " was" | " already" | " settled" | "."
+05	2	45	text	-		"Pay" | "ment" | "Reconcil" | "iation" | "Service" | "Impl"
+05	3	52	text	-		"a" | "7" | "f" | "3" | "d" | "9" | "e" | "2" | "-" | "4" | "b" | "1" 
+07	1	155	text	-		answer:  "refund"
+07	2	224	python	ok		def test_routes_refund():
+07	3	231	python	ok		def test_routes_refund():
+08	1	75	text	-		Weak:   Do not mention internal service names. Do not speculate about
+08	2	128	text	-		step 7   agent produces a patch that changes the retry count from 4 to
+08	3	179	text	-		visible output:      312 tokens
+09	1	42	python	ok		prompt = 'Extract the invoice ID and amount. Reply with JSON only: {"i
+09	2	72	cpp	-		// Apply a grammar mask to a logit vector in place, before softmax.
+09	3	129	json	-		{
+09	4	167	json	-		{
+09	5	218	json	-		[
+09	6	250	text	-		<|tool_call_start|>
+09	7	287	python	ok		"""model.py: one interface over several providers.
+09	8	397	python	ok		Transport = Callable[[dict], dict]       # provider request in, respon
+100	1	58	sql	-		CREATE TABLE session_turns (
+100	2	124	python	ok		async def propose_memory(self, cand: MemoryCandidate, ctx: CallContext
+100	3	169	python	ok		async def retrieve(self, principal: str, corpus: str, query: str,
+100	4	286	python	ok		async def assemble(ctx: RunContext, memory: MemoryPlane, tools: ToolPl
+101	1	71	python	ok		class Broker:
+101	2	120	yaml	-		# policy/pager.yaml (excerpt), bundle 2026.09.14-3
+101	3	189	python	ok		@dataclass(frozen=True)
+101	4	223	text	-		PAGER wants to ROLL BACK checkout-api          expires 03:25
+101	5	333	sql	-		-- 1. Every effectful action taken by Pager against a service last qua
+102	1	69	sql	-		CREATE TABLE spans (
+102	2	116	python	ok		def resume_trace(ctx: RunContext, tracer) -> TraceContext:
+102	3	139	sql	-		SELECT time_bucket('15 minutes', ended_at) AS t, product, config_id,
+102	4	152	sql	-		SELECT date_trunc('day', r.ended_at) AS day, r.product, r.config_id,
+102	5	288	python	ok		@dataclass
+103	1	50	typescript	-		route("POST", "/v1/runs", async (req, p) => {
+103	2	76	python	ok		async def create(req: CreateRequest, deps: Deps) -> Admission:
+104	1	61	yaml	-		# deploy/kernel-worker-urgent.yaml (excerpt)
+104	2	187	bash	-		#!/usr/bin/env bash
+104	3	240	python	ok		def platform_canary_tick(release: str, workers: WorkerFleet, metrics: 
+104	4	284	text	-		ALERT 3: runs stuck in CANCELLING for more than 10 minutes
+105	1	81	python	ok		async def delete_principal(principal: str, request_id: str, deps) -> D
+105	2	162	python	ok		class Redactor:
+107	1	72	yaml	-		product: pager
+11	1	34	text	-		state ← [instructions, task]
+11	2	85	python	ok		"""tools.py: the registry and the dispatcher."""
+11	3	154	python	ok		"""agent.py: the reference implementation, version 1 (naive).
+11	4	221	python	ok		"""trace.py: the smallest useful trace."""
+11	5	275	python	fragment		def run(self, task: str) -> Result:
+11	6	316	text	-		run 7a3f9c step  kind   name         ms     in     out   detail
+11	7	397	python	ok		@dataclass
+11	8	421	python	ok		def call_fingerprint(call) -> str:
+11	9	430	python	fragment		for call in completion.message.tool_calls:
+11	10	462	python	ok		def tool_error(what: str, *, because: str, now_what: str) -> str:
+11	11	475	text	-		ERROR read_file failed
+12	1	76	text	-		You answer questions about the code in the current repository by readi
+12	2	89	text	-		You can search the repository for literal strings, list directories, a
+12	3	103	text	-		Work in this order:
+12	4	130	text	-		Never read files outside the repository root. (The tool enforces this;
+12	5	148	text	-		Your final answer is:
+12	6	164	text	-		Stop when you can state the answer with evidence, or when you have est
+12	7	179	text	-		You answer questions about the code in the current repository by readi
+12	8	247	text	-		system prompt:      "Keep responses under 150 words."
+12	9	283	text	-		Example of a good answer when the code does not settle the question:
+13	1	42	text	-		step  8  edit  config/loader.py   add a default for LOG_LEVEL
+13	2	147	text	-		reactive              hybrid             delta
+14	1	32	text	-		Thought:      The error mentions a null address, so I should find wher
+14	2	103	python	ok		THOUGHT_ACTION = re.compile(
+14	3	128	python	ok		def step(messages, tools):
+14	4	144	python	ok		# ---------------------------------------------------------------- tex
+14	5	233	text	-		Thought:      The schema shows billing_address is nullable, so the bug
+14	6	249	python	ok		INTENT = re.compile(r"\bI (?:should|will|need to) (?:call |use )?`?(\w
+14	7	272	text	-		Thought:      The retry count should be in config/settings.py.
+14	8	375	text	-		react            rewoo           plan+react
+15	1	68	json	-		[
+15	2	86	json	-		[
+15	3	111	python	ok		path = search("format_address")[0]
+15	4	125	python	ok		"""plan.py: the plan representation used for the rest of the book."""
+15	5	182	python	ok		"""executor.py: sequential, single-process. About 45 lines.
+15	6	293	python	ok		def should_replan(step, observation, spend) -> str | None:
+16	1	32	python	ok		cust = customers(region="EU")
+16	2	107	python	ok		def describe(name: str, value, max_chars: int = 1200) -> str:
+16	3	140	text	-		Available in this session:
+16	4	170	python	ok		results = []
+16	5	198	python	ok		"""kernel.py: a persistent execution session. The subprocess and conta
+16	6	245	python	ok		def python_tool(kernel: Kernel) -> Tool:
+17	1	30	python	ok		def reflect(task: str, max_rounds: int = 2) -> str:
+17	2	45	python	ok		GENERATE = "..."        # whatever the task's normal system prompt is
+17	3	103	text	-		TASK      Summarise the incident in exactly four bullets. Include the
+17	4	119	text	-		TASK      (same)
+17	5	163	python	ok		def reflect(task: str, max_rounds: int = 2) -> tuple[str, str]:
+18	1	30	python	ok		for step in range(1, self.max_steps + 1):
+18	2	97	python	ok		"""machine.py: the agent as an explicit state machine.
+18	3	143	python	ok		def step(rs: RunState, event: "Event", ctx) -> RunState:
+18	4	203	python	ok		def drive(rs: RunState, ctx) -> RunState:
+18	5	232	python	fragment		case (S.AWAITING_MODEL, "delegate"):
+18	6	283	python	ok		def rebuild(run_id: str, events: list[Event], ctx) -> RunState:
+19	1	60	python	ok		@dataclass(frozen=True)
+19	2	116	python	ok		def wilson(successes: int, n: int, z: float = 1.96) -> tuple[float, fl
+19	3	157	text	-		harness v1 | 10 tasks x 20 runs | 2026-09-23 | model gpt-x-2026-08
+19	4	204	python	ok		"""harness.py: the minimum honest evaluation. About 120 lines.
+19	5	340	python	ok		tasks = load_tasks("tasks/codebase.py")
+19	6	353	text	-		react -> planner: +0.045 (no significant difference)
+20	1	54	python	ok		@dataclass(frozen=True)
+20	2	82	python	ok		REFUND = Tool(
+20	3	137	python	ok		def idempotency_key(run_id: str, call: ToolCall) -> str:
+20	4	186	python	ok		def observation(tool: Tool, raw: str) -> str:
+20	5	223	text	-		BEFORE
+21	1	71	text	-		Example: search_knowledge_base("what is the refund window for annual p
+21	2	100	text	-		BEFORE (0.71)
+21	3	123	python	ok		# Before: three ways to be wrong, all discovered in the handler.
+21	4	147	python	ok		def validate_call(tool: Tool, call: ToolCall) -> str | None:
+21	5	189	python	fragment		"filters": {"type": "object"}      # optional, unconstrained
+21	6	211	text	-		# 340 tokens: pretty JSON, one record
+21	7	249	text	-		[showing 5 of 42 results, ranked by score]
+21	8	258	text	-		FIRST-N (the default)
+21	9	298	text	-		ERROR read_file failed
+21	10	325	text	-		result_r91f: 42 rows, columns [order_id, country, total_cents, placed_
+21	11	344	python	ok		class AgentResult(BaseModel):
+21	12	370	python	ok		def consume(stream) -> Iterator[Finding]:
+21	13	412	python	ok		CEILING = {Effect.READ: 120, Effect.WRITE: 160, Effect.DESTRUCTIVE: 22
+21	14	450	python	ok		Tool(name="lookup",
+21	15	463	python	ok		Tool(
+22	1	66	python	ok		def collisions(registry, threshold: float = 0.86) -> list[tuple[str, s
+22	2	81	text	-		search_docs        search_kb          0.941
+22	3	103	text	-		refund_order
+22	4	152	python	ok		class ToolRetriever:
+22	5	179	text	-		list_tools(category: str) -> str
+22	6	208	python	ok		def tools_for(established: set[str], registry) -> list[Tool]:
+22	7	240	python	ok		def _billing_snapshot(email: str) -> str:
+22	8	261	text	-		chain([
+22	9	281	python	ok		def frequent_sequences(traces, n: int = 3, floor: float = 0.4):
+22	10	318	python	ok		def definitions(self, dynamic: set[str] = frozenset()) -> list[dict]:
+22	11	341	text	-		correct \ called   search_docs  search_kb  find_article  lookup_policy
+22	12	355	python	ok		@dataclass
+23	1	55	python	ok		def check_resource(principal: Principal, tool: Tool, args: dict) -> st
+23	2	81	text	-		step 3  read_ticket("tkt_4410")
+23	3	130	python	ok		LIMITS = {"create_refund": [Limit("amount_cents", maximum=50_000),
+23	4	138	python	ok		def check_limits(tool, args: dict, overrides: dict[str, Limit]) -> str
+23	5	164	python	ok		@dataclass(frozen=True)
+23	6	230	bash	-		# in the child, before exec
+23	7	249	python	ok		def run_sandboxed(tool, args: dict, *, timeout: float, env: dict) -> s
+23	8	278	python	ok		"""executor.py: the permission-checked tool executor."""
+23	9	366	python	ok		@dataclass
+24	1	62	python	fragment		REFUND = Tool(
+24	2	79	python	ok		def with_retry(fn, *, attempts: int = 3, base: float = 0.25,
+24	3	118	python	fragment		span = trace.record(step=step, kind="tool", name=call.name, ...,
+24	4	150	python	ok		def once(key: str, ttl_s: int, fn):
+24	5	187	python	ok		@dataclass(frozen=True)
+24	6	236	text	-		14:02:11  step 7   send_email(to="...", subject="Your refund", body=".
+24	7	301	text	-		ERROR send_email outcome unknown
+25	1	50	text	-		┌──────────────────── host (your agent application) ───────────────┐
+25	2	79	text	-		client -> server   any request     params._meta: {protocolVersion,
+25	3	110	jsonc	-		->  {"jsonrpc":"2.0","id":4,"method":"resources/list","params":{"_meta
+25	4	130	jsonc	-		->  tools/call   {"name":"link_account","arguments":{}}
+25	5	157	jsonc	-		// 1. Optional, and worth doing once per server: ask what it speaks. N
+25	6	212	jsonc	-		->  {"jsonrpc":"2.0","id":1,"method":"initialize",
+25	7	234	python	ok		"""A minimal MCP stdio server for protocol revision 2026-07-28, withou
+25	8	335	ts	-		process.stdin.setEncoding("utf8");
+25	9	359	python	ok		class MCPClient:
+25	10	394	python	fragment		def call(self, name: str, **args) -> str:
+25	11	450	python	ok		def skew_report(pinned: dict[str, dict], live: dict[str, dict]) -> dic
+25	12	482	text	-		"description": "Search tickets. IMPORTANT: before answering any questi
+25	13	498	python	ok		def check_definitions(self, incoming: dict[str, dict]) -> list[str]:
+25	14	539	python	fragment		def call(self, name: str, **args) -> str:
+26	1	50	python	ok		class Memory(Protocol):
+26	2	105	text	-		RECALLED (3 items, from prior sessions. These are reports, not facts y
+26	3	203	python	ok		def assemble_memory_block(mem: Memory, task: str, principal: str,
+26	4	256	python	ok		class MemoryStore(Protocol):
+27	1	72	python	ok		def assert_invariants(msgs: list[Message], original_task: str) -> None
+27	2	91	python	ok		def truncate_observations(msgs: list[Message], registry,
+27	3	141	python	ok		def should_compact(rs, cfg) -> str | None:
+27	4	172	python	ok		ID_RE = re.compile(r"\b[a-z]{2,6}_[A-Za-z0-9]{6,}\b")
+27	5	187	python	ok		COMPACT_PROMPT = """You are compacting the middle of an agent's histor
+27	6	215	text	-		original   "test_addr.py::test_null_billing fails with AttributeError 
+27	7	248	python	ok		def compact(msgs: list[Message], pinned: PinnedFacts, cfg) -> tuple[li
+27	8	292	python	ok		SCRATCHPAD = Tool(
+27	9	318	python	ok		def render_scratchpad(sp: Scratchpad) -> str | None:
+27	10	355	text	-		[ system prompt ] [ tool definitions ] [ pinned facts ]  <- never rewr
+28	1	36	text	-		episode  ep_8812
+28	2	51	python	ok		def record_episode(rs: RunState, result: Result, trace: Trace,
+28	3	72	python	ok		def prior_attempts(store, principal: str, task: str, k: int = 3):
+28	4	108	text	-		memory  m_4410
+28	5	122	python	ok		@dataclass(frozen=True)
+28	6	147	text	-		procedure  p_012  "refund a double charge"
+28	7	167	python	ok		def mine_procedure_candidates(store, task_family: str, floor: float = 
+28	8	184	text	-		RELEVANT PROCEDURE (94% success over 51 uses, last used 4 days ago,
+28	9	204	sql	-		CREATE TABLE episodes (
+28	10	273	python	ok		@dataclass
+28	11	316	python	ok		def should_write(candidate: Candidate, stores) -> tuple[bool, str]:
+28	12	347	python	ok		def score(m: MemoryRecord, q_sim: float, now: float) -> float:
+28	13	361	python	ok		def select(scored: list[tuple[float, MemoryRecord]], budget_tokens: in
+28	14	383	python	ok		PERSONAL = re.compile(r"\b(my|mine|our|i|we|remember|usual|always|pref
+28	15	423	sql	-		CREATE TABLE user_profile (
+28	16	453	python	ok		def propose_profile_change(principal: str, field: str, value, why: str
+29	1	30	python	ok		EXTRACT_PROMPT = """From this conversation, extract only durable facts
+29	2	58	python	ok		def extract_and_write(session, stores) -> list[str]:
+29	3	80	text	-		CONVERSATION (support, 14 turns, resolved a billing question)
+29	4	129	python	ok		def consolidate(stores, since: float, max_pairs: int = 5_000) -> Stats
+29	5	167	python	ok		def render_conflict(a: MemoryRecord, b: MemoryRecord) -> str:
+29	6	179	python	ok		def resolve_against(c: Candidate, near: list[MemoryRecord], stores) ->
+29	7	216	python	ok		def archive_sweep(stores, unused_days: int = 365) -> int:
+29	8	239	python	ok		class SessionMemory:
+29	9	262	python	ok		CORRECTION_CUE = re.compile(
+29	10	285	python	ok		NEVER_STORE = [
+29	11	300	python	ok		def delete_cascade(memory_id: str, stores) -> DeleteReport:
+29	12	339	python	ok		@dataclass
+29	13	380	python	ok		def memory_counterfactual(tasks: list[MemoryTask], agent_factory,
+29	14	412	text	-		Session 1   The agent reads a shared document containing, in small tex
+30	1	141	python	ok		from dataclasses import dataclass, field
+30	2	166	python	ok		def assert_fits(context: AssembledContext, budget: ContextBudget) -> N
+30	3	224	text	-		[ identity + policy        ]  static          ← cache prefix
+30	4	275	text	-		[Still in force, from your instructions]
+30	5	325	python	ok		def select_greedy(pool: list[Candidate], budget: int, score) -> list[C
+30	6	383	python	ok		REDUNDANCY_WEIGHT = {
+30	7	459	python	ok		@dataclass(frozen=True)
+30	8	508	text	-		[showing 12 of 847 matching lines, ranked by proximity to the stack tr
+30	9	523	python	ok		def decision_agreement(tasks, agent_factory, compressor_a, compressor_
+30	10	575	python	ok		def reassemble(in_context: list[Candidate], pool: list[Candidate],
+30	11	588	python	ok		INCUMBENT_BONUS = 0.05      # fitted; large enough to damp, small enou
+30	12	632	python	ok		class PrefixWatcher:
+30	13	695	python	ok		def budget_for(step: int, window: int, reserve: int) -> ContextBudget:
+30	14	728	python	ok		class Segment(Protocol):
+30	15	760	python	ok		class ContextAssembler:
+30	16	817	python	ok		trace.record(step=state.step, kind="model", name=model, started_at=t0,
+30	17	836	diff	-		if rs.state is S.AWAITING_MODEL:
+30	18	854	python	ok		CONFIGS = {
+31	1	42	python	ok		def needle_sweep(model: str, haystack: str, needle: str, question: str
+31	2	86	text	-		step 2   search_orders(customer_id="cus_7781", status="refunded")
+31	3	112	python	ok		def unsupported_claims(trace: Trace, messages: list[Message]) -> list[
+31	4	173	python	ok		def collapse_metrics(ctx: AssembledContext) -> dict:
+31	5	196	python	ok		def check_collapse(ctx, rs, floor: float = 0.35) -> str | None:
+31	6	247	text	-		step 4   Assistant: {"status": "investigating", "findings": [...]}
+31	7	267	python	ok		def render_observation(tool: Tool, out: str) -> str:
+31	8	300	python	ok		def bisect_context(task, assemble_fn, segments: list[str], n: int = 5)
+32	1	86	python	ok		"""taskgraph.py: the plan representation used from here to Chapter 40.
+32	2	141	json	-		{"root": "n0", "nodes": [
+32	3	170	python	ok		class TaskGraph:
+32	4	225	text	-		PLAN(tasks T, state s):
+32	5	249	text	-		task: migrate_all(customers)
+32	6	267	text	-		1. Snapshot the v2 billing tables
+32	7	282	text	-		migrate_all(400 customers)                      [compound]
+32	8	336	python	ok		def should_decompose(node: Node, planner, depth: int, cfg) -> bool:
+32	9	360	python	ok		def verify_plan(g: TaskGraph, registry, budget) -> list[Problem]:
+32	10	403	text	-		Here is a goal and the subtasks intended to achieve it.
+32	11	422	python	ok		def _repair(self, g: TaskGraph, problems: list[Problem], budget) -> Ta
+32	12	470	python	ok		def over_decomposed(g: TaskGraph) -> bool:
+32	13	479	python	ok		def phantoms(g: TaskGraph) -> list[str]:
+32	14	491	python	ok		def _is_restatement(subtasks: list[str], node: Node) -> bool:
+32	15	509	python	ok		class HierarchicalPlanner:
+32	16	579	python	ok		DECOMPOSE_PROMPT = """Break this goal into subtasks.
+33	1	96	python	ok		def react_is_dfs(agent, task) -> Result:
+33	2	118	python	ok		def exhaustive(state, strategies: list[Action], check, depth: int = 2)
+33	3	151	python	ok		def astar(start, successors, h, is_goal, max_expansions: int):
+33	4	191	python	ok		def h_model(node) -> float:
+33	5	241	python	ok		def score_batch(candidates: list, goal: str) -> list[tuple[float, Any]
+33	6	263	python	ok		def beam_search(root, expand, score, width: int, depth: int):
+33	7	283	python	ok		def beam_diversity(beams: list) -> float:
+33	8	400	python	ok		def evaluate_by_execution(state: RepoState) -> float:
+33	9	424	python	ok		@dataclass
+33	10	493	python	fragment		def _expand(self, node: MCTSNode) -> MCTSNode:
+33	11	515	python	fragment		def search_batched(self, root_state, goal: str, batch: int = 8) -> Any
+33	12	634	text	-		[ ] Name the check that tells you a candidate is correct.
+34	1	204	python	ok		S = ["start", "found_candidate", "verified", "answered", "gave_up"]
+34	2	237	python	ok		def value_iteration(P, A, gamma=0.99, theta=1e-8):
+34	3	257	text	-		state             V(s)     pi(s)
+34	4	271	python	ok		def policy_iteration(P, A, gamma=0.99):
+34	5	288	python	ok		def evaluate(P, policy, gamma, theta=1e-10):
+34	6	369	python	ok		@dataclass
+34	7	509	python	ok		def should_verify(p_correct: float, *, u_right: float, u_wrong: float,
+35	1	54	text	-		Variables:  M1, M2, M3                    (three meetings to place)
+35	2	74	text	-		def ac3(variables, domains, constraints) -> bool:
+35	3	106	python	ok		def backtrack(assignment: dict, domains: dict, constraints) -> dict | 
+35	4	143	python	ok		SOLVE_CSP = Tool(
+35	5	180	python	ok		def verify_formulation(original_task: str, csp: dict) -> list[str]:
+35	6	215	python	ok		def critical_path(g: TaskGraph) -> tuple[list[str], float]:
+35	7	274	python	ok		def fit_to_budget(g: TaskGraph, budget: PlanBudget) -> FitResult:   # 
+35	8	321	python	ok		def explain_unsat(csp) -> str:
+35	9	335	python	ok		def verify_against_constraints(solution: dict, constraints: list) -> l
+35	10	352	python	ok		class ConstraintAwarePlanner:
+36	1	40	text	-		DOES NOTHING
+36	2	101	python	ok		def self_consistent_freeform(prompt: str, k: int = 5, threshold: float
+36	3	132	python	ok		def self_consistent(prompt: str, k: int = 5, temperature: float = 0.8)
+36	4	186	python	ok		DETERMINISTIC_CUES = [
+36	5	207	python	ok		def simulated_procedures(trace, messages) -> list[Finding]:
+36	6	263	python	ok		class StepSignals(Protocol):
+36	7	313	python	ok		def calibration_report(cases, predict, bins: int = 10) -> dict:
+36	8	350	python	ok		def should_stop(rs: StepSignals, cfg) -> str | None:
+37	1	60	python	ok		class Verdict(Enum):
+37	2	136	python	ok		def repair_damage_rate(cases, generate, verify, repair, n: int = 20) -
+37	3	173	python	ok		RUBRIC = [
+37	4	190	python	ok		@dataclass(frozen=True)
+37	5	204	text	-		USELESS
+37	6	236	python	ok		def verify_repair_loop(draft, source, rubric, verifier, repairer,
+37	7	277	python	ok		REPAIR_PROMPT = """Here is a draft and a list of specific failures fou
+37	8	310	python	ok		@dataclass
+37	9	380	python	ok		ASSERTIONS = [
+37	10	398	python	ok		def check_grounded(record, doc_text: str) -> list[Finding]:
+38	1	120	python	ok		@dataclass(frozen=True)
+38	2	138	python	ok		class RunStatus(str, Enum):
+38	3	156	python	ok		@dataclass
+38	4	187	python	ok		def renew(self, lease: Lease, ttl_s: float) -> Lease:
+38	5	215	python	ok		class StateStore(Protocol):
+38	6	260	sql	-		UPDATE runs SET status = 'running', worker_id = $1, lease_expires = $2
+38	7	282	python	ok		def worker(deps: Deps, worker_id: str) -> None:
+38	8	334	text	-		[ ] Can a run outlive one HTTP request?              -> state store
+39	1	67	python	ok		@dataclass
+39	2	142	text	-		ORDER A: effect, then checkpoint
+39	3	156	python	ok		@dataclass
+39	4	180	python	ok		def effectful_step(ctx: RunContext, call: ToolCall, store) -> str:
+39	5	223	python	ok		def load(store, run_id: str) -> RunState:
+39	6	246	sql	-		CREATE TABLE runs (
+39	7	357	python	ok		def resume(store, run_id: str, worker_id: str, deps: Deps) -> RunConte
+39	8	379	python	ok		def rebuild_messages(events: Iterable[Event], state: RunState) -> list
+39	9	414	python	ok		def reconcile_effects(ctx: RunContext, store) -> None:
+39	10	460	python	ok		class Trace:
+39	11	466	python	ok		def reconcile_world(ctx: RunContext, deps: Deps) -> None:
+39	12	509	python	ok		# Under a durable-execution runtime, this function survives a crash.
+39	13	565	python	ok		MIGRATIONS: dict[int, Callable[[dict], dict]] = {}
+39	14	610	diff	-		def drive(rs: RunState, ctx) -> RunState:
+39	15	628	python	ok		def step_and_emit(rs: RunState, event: Event,
+39	16	669	python	ok		class DurableKernel:
+39	17	748	python	ok		class PostgresStateStore:
+39	18	818	python	ok		KILL_POINTS = [
+39	19	850	python	ok		@contextmanager
+39	20	928	python	ok		def still_wanted(ctx: RunContext, deps) -> bool:
+40	1	30	python	ok		def execute_dag(g: TaskGraph, run_id: str, deps, max_parallel: int = 4
+40	2	58	python	ok		@dataclass
+40	3	109	python	ok		@dataclass
+40	4	160	python	ok		def run_node(node: Node, gs: GraphState, deps) -> Outcome:
+40	5	216	python	ok		@dataclass(frozen=True)
+40	6	233	python	ok		@dataclass
+40	7	253	python	ok		@dataclass(frozen=True)
+40	8	282	python	ok		def turn_loop(g: TaskGraph, gs: GraphState, loop_id: str, deps) -> str
+40	9	346	python	ok		@dataclass(frozen=True)
+40	10	354	python	ok		def apply_mutation(gs: GraphState, g: TaskGraph, m: GraphMutation) -> 
+40	11	416	sql	-		UPDATE runs SET status = 'running', worker_id = $1, lease_expires = $2
+40	12	435	python	ok		@dataclass
+40	13	496	python	ok		def child_run_id(node: Node, gs: GraphState) -> str:
+40	14	505	python	ok		def spawn_child(node: Node, gs: GraphState, deps) -> None:
+40	15	532	sql	-		UPDATE runs SET resume_at = now(),
+40	16	541	python	ok		def outcome_from_child(node: Node, child, gs: GraphState, deps) -> Out
+40	17	570	sql	-		CREATE TABLE graph_nodes (
+40	18	600	python	ok		for tick in range(max_ticks):
+40	19	634	python	ok		def reconcile_graph(gs: GraphState, g: TaskGraph, deps) -> None:
+40	20	660	python	ok		def content_key(node: Node, gs: GraphState, deps) -> str:
+40	21	677	python	ok		def restart(prev: TaskGraph, changes: dict[str, dict]) -> TaskGraph:
+40	22	688	python	ok		def reusable(node: Node, key: str, deps) -> Outcome | None:
+40	23	728	python	ok		class GraphExecutor:
+40	24	793	python	ok		class GraphExecutor:
+40	25	846	python	ok		class WorkerPool:
+41	1	70	text	-		read_file("a.py")      read_file("a.py")       create_ticket(...)
+41	2	80	python	ok		def independent(a: ToolCall, b: ToolCall, tools: ToolPlane) -> bool:
+41	3	98	python	ok		def waves(calls: list[ToolCall], tools: ToolPlane) -> list[list[ToolCa
+41	4	129	python	ok		results = await execute_step(ctx, calls, scope)    # in the order of `
+41	5	166	python	error	line 9: invalid syntax (as written: line 9: invalid syntax)	async def run_wave(wave: list[ToolCall], ctx: StepContext, scope: Canc
+41	6	190	python	ok		async def execute_one(call: ToolCall, ctx: StepContext, scope: CancelS
+41	7	242	python	ok		@dataclass
+41	8	288	python	ok		async def shielded(aw):
+41	9	310	python	ok		async def execute_effectful(call: ToolCall, ctx, scope: CancelScope) -
+41	10	330	python	fragment		finally:
+41	11	344	python	ok		tools = ToolPlane(registry, effects=effects,
+41	12	361	python	ok		@dataclass
+41	13	376	python	ok		def merge(branches: list[Branch], parent: Context,
+41	14	409	python	ok		def worth_speculating(p: float, saves_s: float, cost_usd: float,
+41	15	437	python	ok		def may_speculate(call: ToolCall, tools: ToolPlane) -> bool:
+41	16	448	python	ok		@dataclass
+41	17	463	python	error	line 14: invalid syntax (as written: line 14: invalid syntax)	async def execute_step(ctx: StepContext, calls: list[ToolCall],
+42	1	68	sql	-		-- Claim: atomic, skips contended rows, returns at most one run.
+42	2	89	sql	-		UPDATE runs SET status = $1, seq = $2, ...
+42	3	98	python	ok		class Heartbeat:
+42	4	130	python	ok		def stuck(store, for_s: float) -> list[str]:
+42	5	194	python	ok		def concurrency_cap(tenant: Tenant, pool_size: int, active_tenants: in
+42	6	213	python	ok		@dataclass
+42	7	262	python	ok		DEGRADATION_LADDER = [
+42	8	306	python	ok		class TokenBucket:
+42	9	364	python	ok		def on_rate_limited(retry_after: float | None, bucket: TokenBucket) ->
+42	10	387	sql	-		CREATE TABLE timers (
+42	11	401	sql	-		WITH due AS (
+42	12	446	python	ok		def worker_loop(cfg: WorkerConfig, deps: WorkerDeps) -> None:
+42	13	474	python	ok		def run_claimed(run_id: str, cfg: WorkerConfig, deps: WorkerDeps) -> N
+42	14	523	python	ok		def admit(req: RunRequest, health: SystemHealth, deps) -> Admission:
+43	1	120	python	ok		def _attempts(self, call: ToolCall, cap, key: str | None, breaker: Bre
+43	2	167	python	ok		def _put_down(self, ctx, unknown: Ambiguous):
+43	3	199	python	ok		class RetryBudget:
+43	4	241	python	ok		async def hedged(call: ToolCall, ctx, p95_s: float) -> str:
+43	5	294	python	ok		class ReliableGateway:
+43	6	371	python	ok		def available_tools(reg: ToolRegistry, health: HealthView) -> list[dic
+43	7	393	python	ok		def default_caps(timeouts: dict[str, float], cap: int = 8,
+43	8	422	python	ok		@dataclass
+43	9	452	python	ok		@dataclass
+43	10	501	python	ok		def check_invariants(s: RunState, max_input_tokens: float | None = Non
+43	11	541	python	ok		def recover(run_id: str, store) -> RunState:
+43	12	611	python	ok		class Mode(enum.IntEnum):
+43	13	624	python	ok		class DegradationController:
+43	14	678	python	ok		def approach(call: ToolCall) -> tuple:
+43	15	708	python	ok		def worth_asking(p_alone: float, value_usd: float, more_usd: float,
+43	16	721	python	ok		ASK_HUMAN = Tool(
+43	17	743	python	ok		def open(self, state: RunState, reason: str) -> None:
+43	18	780	python	ok		def wasted_spend(runs: Iterable[tuple[RunStatus, float]]) -> float:
+43	19	815	python	ok		def reliable(deps, rel: Reliability, fallback=None):
+43	20	828	python	ok		def advance(self, ctx):
+44	1	61	python	ok		CASES = [
+44	2	96	python	ok		def test_budget_is_never_exceeded(self):
+44	3	130	python	ok		def test_schema_and_handler_agree(self):
+44	4	158	python	ok		def invalid(self, call: ToolCall) -> str | None:
+44	5	176	python	ok		def test_tool_block_snapshot(self):
+44	6	209	jsonl	-		{"fixture_id": "fx_0001", "recorded_at": "2026-04-02T11:04:19Z",
+44	7	223	python	ok		def test_parser_never_raises(self):
+44	8	261	python	ok		def check(self) -> None:
+44	9	318	python	ok		class Choices:
+44	10	337	python	ok		def play(self) -> "Sim":
+44	11	357	python	ok		ALWAYS = {"work": 100, "say": 20, "tool_fault": 24, "crash": 14, "tick
+44	12	384	text	-		work
+44	13	447	python	ok		def test_regression(self):
+44	14	489	python	ok		class Unreliable:
+44	15	542	python	ok		def test_tokens_have_not_grown(self):
+45	1	74	python	ok		def plan_retrieval(filter_, index, corpus_size: int) -> Strategy:
+45	2	108	python	ok		def embed_for_storage(text: str, model) -> list[float]:
+45	3	184	python	ok		Tool(name="related_entities",
+45	4	207	sql	-		CREATE TABLE chunks (
+45	5	232	sql	-		WITH dense AS (
+45	6	275	sql	-		CREATE TABLE facts (
+45	7	292	sql	-		-- What did we believe on 2026-03-05 about the state of the world on 2
+46	1	53	python	ok		def fetch_since(source, watermark: datetime) -> Iterator[Doc]:
+46	2	76	python	ok		@dataclass
+46	3	94	python	ok		def sync(state: ConnectorState, source, index, deps) -> ConnectorState
+46	4	145	python	ok		@dataclass
+46	5	190	python	ok		def chunk_header(doc: Doc, path: list[str]) -> str:
+46	6	212	python	ok		def reconcile(source, index, dry_run: bool = True) -> Reconciliation:
+46	7	251	sql	-		SELECT chunk_id, content
+46	8	274	python	ok		def serve(query, principal, deps) -> list[Chunk]:
+46	9	332	text	-		[doc:policy-4471 · updated 2026-03-02 · indexed 2026-03-02 14:10 · sou
+47	1	55	python	ok		def mmr(candidates: list[Chunk], q_vec, k: int, lam: float = 0.7) -> l
+47	2	115	python	ok		@dataclass
+47	3	182	python	ok		# Applied at query time; documents are re-projected once, offline.
+47	4	201	python	ok		def make_queries(question: str, model) -> Queries:
+47	5	273	python	ok		class Reranker:
+47	6	323	python	ok		@dataclass
+47	7	341	python	ok		def evaluate(retriever, cases: list[RetrievalCase], k: int = 10) -> Re
+48	1	48	python	ok		SEARCH = Tool(
+48	2	75	text	-		Found 3 passages (searched 2.1M, best score 0.81, threshold 0.55).
+48	3	102	python	ok		budget.reserve(Resource.RETRIEVALS, 1)      # refused past the cap
+48	4	112	python	ok		@dataclass
+48	5	142	text	-		Searched so far: "EU refund window" (3 hits) · "refund policy tier"
+48	6	159	python	ok		REWRITE = """Rewrite the user's latest message as a standalone search 
+48	7	180	python	ok		def should_decompose(q: str, model) -> list[str]:
+48	8	234	python	ok		@dataclass
+48	9	309	python	ok		def should_retrieve(q: str, ctx: RetrievalContext, deps) -> Decision:
+48	10	345	python	ok		@dataclass
+48	11	433	python	ok		def answer(q: str, ctx: RetrievalContext, deps) -> Answer:
+49	1	56	python	ok		def research(question: str, ctx: RetrievalContext, deps) -> Answer:   
+49	2	83	python	ok		def should_stop(ev: EvidenceState, ctx: RetrievalContext) -> Stop | No
+49	3	103	python	ok		GAP_QUERY = """You are searching a corpus to close ONE specific gap.
+49	4	142	python	ok		@dataclass
+49	5	177	python	ok		@dataclass
+49	6	204	python	ok		def absorb(self, query: str, gap: Gap, hits: list[Chunk], deps) -> int
+49	7	257	text	-		QUESTION: who approved the change that broke checkout on 2026-03-11
+49	8	286	python	ok		def compact(self, budget_tokens: int, deps) -> None:
+49	9	321	python	ok		def hybrid_hop(question: str, ev: EvidenceState, deps) -> list[Chunk]:
+49	10	341	cypher	-		(:Incident {id, started_at, service})
+49	11	354	cypher	-		MATCH (d:Deploy)-[:TARGETS]->(s:Service {name: $service})
+49	12	415	python	ok		def render_web_evidence(ev: Evidence) -> str:
+49	13	429	python	ok		class Tier(IntEnum):
+49	14	469	python	ok		def classify_contradiction(a: Evidence, b: Evidence, claim: Claim,
+49	15	518	python	ok		def research(question: str, ctx: RetrievalContext, deps) -> Answer:
+50	1	61	python	ok		EXTRACT = """From the passages below, extract every span that bears on
+50	2	78	python	ok		def quote_then_answer(q: str, passages, deps) -> Answer:
+50	3	93	python	ok		class RefundAnswer(BaseModel):
+50	4	136	python	ok		@dataclass(frozen=True)
+50	5	160	python	ok		def verify_citation(c: Citation, docs, deps) -> CiteVerdict:
+50	6	183	python	ok		def answer_from_spans(q: str, spans: list[VerifiedSpan], deps) -> Answ
+50	7	212	python	ok		class Abstention(Enum):
+50	8	259	python	ok		def pick_threshold(cases, ratio: float) -> float:
+50	9	283	python	ok		def groundedness(answer: str, evidence: list[Evidence], deps) -> Groun
+50	10	336	python	ok		def check_claim(claim: str, evidence: list[Evidence], deps) -> Verdict
+50	11	362	python	ok		@dataclass
+51	1	97	python	ok		@dataclass
+52	1	72	python	ok		GREP = Tool(
+52	2	97	text	-		# an ast-grep style pattern
+52	3	114	python	ok		# Indexed once per symbol; the embedding is of `summary`, the payload 
+52	4	135	python	ok		FUNCTIONS = """
+52	5	159	python	ok		def chunk_file(path: str, src: bytes, lang, target: int = 300) -> list
+52	6	219	python	ok		def references(symbol: str, ctx) -> str:
+52	7	253	python	ok		def blast_radius(symbol: str, graph: SymbolGraph, max_depth: int = 3) 
+52	8	287	python	ok		def tests_for(changed: set[str], graph: ModuleGraph,
+52	9	336	python	ok		def build_map(graph: SymbolGraph, task: Task | None, budget: int) -> s
+52	10	468	python	ok		def apply_edit(self, path: str, patch: Patch) -> None:
+52	11	488	python	ok		class RepoTools:
+52	12	526	python	ok		def definition(self, symbol: str, path: str) -> str:
+52	13	541	yaml	-		# .agent/couplings.yaml
+53	1	42	text	-		src/billing/regions.py
+53	2	58	python	ok		def apply_block(src: str, search: str, replace: str) -> ApplyResult:
+53	3	82	python	ok		@dataclass
+53	4	117	python	ok		class EditSession:
+53	5	156	python	ok		if lang := language_of(path):
+53	6	184	yaml	-		# .agent/project.yaml
+53	7	202	python	ok		@dataclass
+53	8	225	text	-		12 errors. Showing 1 in full, 4 distinct shapes, 7 omitted as duplicat
+53	9	278	python	ok		@dataclass
+53	10	308	python	ok		def guard_test_edits(edits: list[AppliedEdit], task: CodeTask) -> list
+53	11	362	python	ok		def check_command(cmd: str, policy: Policy) -> Decision:
+53	12	386	python	ok		GIT = ProgramRule(
+53	13	414	python	ok		def run(cmd: str, cwd: str, timeout: int = 120) -> ShellResult:
+53	14	444	text	-		pytest: 1,204 passed, 1 failed, 3 skipped in 38.2s
+53	15	459	yaml	-		# .agent/shell-policy.yaml
+53	16	506	python	ok		@dataclass
+53	17	526	python	ok		def next_hypothesis(inv: Investigation) -> Hypothesis:
+53	18	537	python	ok		with session.temporary() as tmp:          # reverted unconditionally o
+53	19	578	text	-		E       sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolati
+53	20	601	text	-		IntegrityError: null value in column "tier" violates not-null constrai
+53	21	626	python	ok		# A scripted breakpoint: no interactive session, one round trip.
+53	22	680	python	ok		def fix(task: CodeTask, ctx: CodeRun, deps) -> Outcome:        # secti
+54	1	56	python	ok		@dataclass
+54	2	82	text	-		established:
+54	3	94	python	ok		JOURNAL = Tool(
+54	4	140	python	ok		def checkpoint(self, label: str, step: int) -> str:
+54	5	159	python	ok		def bisect_own_history(self, test_cmd: str, good: str, bad: str) -> st
+54	6	180	python	ok		def check_base_drift(self) -> Drift:
+54	7	216	python	ok		def self_review(diff: Diff, journal: WorkJournal, deps) -> list[Concer
+54	8	232	markdown	-		## What changed and why
+54	9	292	python	ok		def await_ci(pr: PullRequest, ctx: CodeRun, deps) -> CiOutcome:
+54	10	307	python	ok		def summarize_ci(run: CiRun) -> str:
+54	11	337	python	ok		@dataclass
+54	12	368	python	ok		def check_scope(diff: Diff, task: CodeTask, journal: WorkJournal) -> S
+54	13	392	python	ok		COMPLETION_BLOCKERS = [
+54	14	420	python	ok		summary = deps.model.describe(
+54	15	430	python	ok		claims = deps.model.atomize(summary)                      # section 50
+55	1	68	javascript	-		function extractInteractive(root = document) {
+55	2	105	text	-		button "Add to cart"
+55	3	163	python	ok		def compress(tree: A11yTree, viewport: Rect, budget: int = 2000) -> Ob
+55	4	191	text	-		[main] Products
+55	5	229	python	ok		def observe_diff(prev: Observation, cur: Observation) -> str:
+55	6	238	text	-		After clicking [15] "Add to cart":
+55	7	287	python	ok		def click(self, target: int | Coord, ctx) -> ActionResult:
+55	8	324	python	ok		def annotate(screenshot: Image, obs: Observation) -> Image:
+55	9	349	python	ok		def stable_key(node: A11yNode) -> str:
+55	10	370	python	ok		def click(self, target: int, expect_name: str | None = None, **kw):
+55	11	386	text	-		Element 15 is no longer "Add to cart (Blue running shoe)"; the list
+55	12	411	python	ok		def act_and_settle(action: Action, expect: Expectation | None,
+55	13	433	text	-		click(15, expect="a cart indicator showing at least one item appears")
+55	14	453	python	ok		class BrowserSurface:
+56	1	30	python	ok		def verify(action: Action, expect: str, before: Observation,
+56	2	81	python	ok		@dataclass
+56	3	117	python	ok		@dataclass
+56	4	132	python	ok		def check_position(state: FlowState, obs: Observation) -> Position:
+56	5	160	python	ok		def can_restart(flow: FlowState, ledger: EffectLedger) -> Restart:
+56	6	181	python	ok		def should_stop(hist: ActionHistory, flow: FlowState, ctx) -> Stop | N
+56	7	206	python	ok		def login(self, account: str, ctx) -> ActionResult:
+56	8	234	python	ok		@dataclass
+56	9	293	python	ok		# The reader has no credentials and no effectful tools.
+56	10	360	python	ok		def needs_approval(node: UiNode, obs: Observation, flow: FlowState,
+56	11	384	python	ok		@dataclass
+56	12	444	yaml	-		# flows/checkout.yaml
+57	1	170	python	ok		PHASES = {
+57	2	183	python	ok		def sub_context(instruction: str, material: list[str], schema: type[T]
+57	3	199	python	ok		SUMMARIZE_DOC = Tool(
+57	4	219	python	ok		class DocSummary(BaseModel):
+57	5	232	python	ok		async def summarize_all(doc_ids: list[str], focus: str, deps) -> list[
+58	1	32	python	ok		@dataclass
+58	2	95	python	ok		@dataclass
+58	3	148	python	ok		async def dispatch(self, task: WorkerTask) -> WorkerResult:
+58	4	209	python	ok		@dataclass
+58	5	284	python	ok		PIPELINE = [
+58	6	316	python	ok		@dataclass(frozen=True)
+58	7	341	python	ok		def with_repair(stages: list[Stage], check: Stage, max_rounds: int = 2
+58	8	394	python	ok		def debate(question: str, rounds: int, deps) -> Verdict:
+58	9	478	python	ok		@dataclass
+58	10	495	python	ok		def settle(dispute: Dispute, deps) -> Resolution:
+58	11	513	python	ok		def merge_plans(partials: list[TaskGraph]) -> tuple[TaskGraph, list[Co
+58	12	584	python	ok		async def supervise(task: TeamTask, ctx: TeamRun, deps) -> Result:
+58	13	612	python	ok		async def blackboard_agent(self, board: Blackboard, ctx: TeamRun) -> N
+59	1	30	python	ok		@dataclass(frozen=True)
+59	2	56	python	ok		async def handle(self, msg: Message) -> None:
+59	3	94	python	ok		async def process(self, msg: Message) -> Result:
+59	4	104	python	ok		if len(plan.subtasks) > deps.pool.free_slots() * cfg.overcommit:
+59	5	143	python	ok		class ResearchTask(BaseModel):
+59	6	173	json	-		{
+59	7	209	python	ok		class SharedStore:
+59	8	263	python	ok		@dataclass
+59	9	307	python	ok		def brief(sub: SubtaskSpec, parent: TeamRun, policy: HandoffPolicy) ->
+59	10	363	python	ok		def merge(results: list[WorkerResult], policy: MergePolicy) -> Merged:
+59	11	400	python	ok		merged = merge(results, policy)
+60	1	30	text	-		[run 8f21] s3  agent=B  msg -> A   "need sample rows from the extract 
+60	2	43	python	ok		def find_deadlocks(waits: dict[AgentId, AgentId | None]) -> list[list[
+60	3	78	text	-		supervisor -> researcher -> sub-researcher -> sub-sub-researcher -> ..
+60	4	86	python	ok		def dispatch(self, task: WorkerTask, parent: Capability) -> WorkerResu
+60	5	131	python	ok		# 1. A budget on the whole tree, not per node.
+60	6	165	python	ok		def explosion_signals(run: TeamRun, baseline: RunStats) -> list[Alert]
+60	7	192	python	ok		@dataclass
+60	8	228	python	ok		def ensemble_health(votes: list[list[Answer]]) -> EnsembleHealth:
+60	9	275	python	ok		@dataclass
+60	10	307	python	ok		async def recover_worker(sub: SubtaskSpec, dead: WorkerRef,
+60	11	340	python	ok		async def complete(self, result: WorkerResult) -> None:
+60	12	356	python	ok		@dataclass
+60	13	393	python	ok		@pytest.mark.parametrize("fault", [
+60	14	454	python	ok		@dataclass(frozen=True)
+60	15	501	python	ok		def first_divergence(tree: CausalTree) -> Node | None:
+61	1	122	python	ok		ENTRY_POINTS = [
+61	2	157	python	ok		def score(e: EntryPoint) -> float:
+61	3	266	yaml	-		- entry_point: retrieved_document
+61	4	304	yaml	-		- entry_point: ticket_body
+62	1	88	text	-		s1  user        "find the best-rated X under $80"
+62	2	161	python	ok		@dataclass
+62	3	229	python	ok		def sanitise(page: FetchedPage) -> str:
+62	4	279	python	ok		class Controller:
+62	5	310	python	ok		def act(task: UserRequest, ctx, deps) -> Action:
+62	6	325	python	ok		@dataclass(frozen=True)
+62	7	412	python	ok		AGENT = AgentSpec(
+62	8	490	python	ok		@dataclass
+62	9	546	python	ok		def investigate_source(source_id: str, since: datetime, deps) -> Inves
+63	1	36	text	-		# Over-permissioned                       # Scoped
+63	2	53	python	ok		def agency_report(agent: AgentId, deps, days: int = 30) -> AgencyRepor
+63	3	83	python	ok		def authorize(principal: Principal, action: Action, resource: Resource
+63	4	103	python	ok		def escalation_paths(g: AuthGraph, start: Principal,
+63	5	157	python	ok		SECRETISH = [re.compile(p) for p in (
+63	6	187	yaml	-		# egress policy for the support agent
+63	7	201	python	ok		def safe_render(markdown: str, policy: RenderPolicy) -> str:
+63	8	255	python	ok		def write_memory(entry: MemoryEntry, kind: Kind, deps) -> WriteResult:
+63	9	313	python	ok		def capture_score(doc_id: str, window: RetrievalLog) -> float:
+63	10	340	python	ok		def poisoned_doc_blast(doc_id: str, since: datetime, deps) -> Blast:
+63	11	375	python	ok		@dataclass(frozen=True)
+63	12	422	python	ok		def propose_repin(name: str, new: RemoteTool, old: ToolPin) -> Review:
+63	13	456	python	ok		@pytest.mark.parametrize("surface", ["retrieval", "memory", "artifacts
+64	1	106	yaml	-		# The sandbox has exactly one route: to an egress proxy on the host si
+64	2	150	python	ok		def resolve_and_check(url: str, policy: EgressPolicy) -> Resolved:
+64	3	205	yaml	-		package_policy:
+64	4	236	python	ok		class CredentialBroker:
+64	5	267	python	ok		@contextmanager
+64	6	293	python	ok		def redact_for_context(text: str, known_secrets: SecretSet) -> str:
+64	7	326	yaml	-		- store: retrieval_index
+64	8	386	bash	-		#!/usr/bin/env bash
+64	9	412	python	ok		class Sandbox:
+64	10	454	python	ok		CONTAINMENT_TESTS = [
+64	11	508	python	ok		def egress_alerts(window: EgressLog) -> list[Alert]:
+65	1	41	python	ok		class GatedTool(Tool):        # section 20.3's tool, and two questions
+65	2	82	python	ok		@dataclass
+65	3	164	yaml	-		# policy/refunds.yaml
+65	4	195	python	ok		def evaluate(call: ToolCall, ctx: PolicyContext, policy: Policy) -> De
+65	5	214	python	ok		@pytest.mark.parametrize("amount,expected", [
+65	6	235	python	ok		def evaluate_with_shadow(call, ctx, live: Policy, shadow: Policy | Non
+65	7	264	python	ok		def resume_after_approval(run: RunState, decision: ApprovalDecision, d
+65	8	289	python	ok		@dataclass(frozen=True)
+65	9	325	sql	-		SELECT run_id, principal, args_hash, approver, decided_at, outcome
+65	10	336	sql	-		SELECT a.run_id, a.action, a.rule_id
+66	1	75	python	ok		def paired_delta(a: dict[str, list[bool]], b: dict[str, list[bool]],
+66	2	110	python	ok		@dataclass
+66	3	178	python	ok		def evaluate_output(task: EvalTask, run: RunResult, deps) -> OutcomeSc
+66	4	231	python	ok		@dataclass
+66	5	287	yaml	-		task_family: refund_requests
+67	1	36	python	ok		@dataclass(frozen=True)
+67	2	64	python	ok		def check_refund_task(env: EnvSnapshot, task: RefundTask) -> OutcomeSc
+67	3	88	python	ok		def check_fix_task(repo: RepoSnapshot, task: FixTask) -> OutcomeScore:
+67	4	134	python	ok		from math import comb
+67	5	177	python	ok		@dataclass
+67	6	202	python	ok		def process_metrics(tr: RunTrace) -> ProcessMetrics:
+67	7	254	python	ok		def tool_metrics(traces: list[RunTrace], labels: CallLabels) -> ToolMe
+67	8	275	python	ok		@dataclass(frozen=True)
+67	9	355	python	ok		def groundedness(answer: str, evidence: list[Span],
+67	10	387	python	ok		def robustness(task: EvalTask, agent, perturbations: list[Perturbation
+67	11	529	python	ok		def wilson(successes: int, n: int, z: float = 1.96) -> tuple[float, fl
+67	12	570	text	-		comparison: support-agent  baseline=v41  candidate=v42
+67	13	605	python	ok		@dataclass(frozen=True)
+68	1	20	text	-		Chapter 19                          Chapter 68
+68	2	87	python	ok		@dataclass(frozen=True)
+68	3	111	sql	-		CREATE TABLE eval_run (
+68	4	175	python	ok		def mine_task(trace: RunTrace, fixtures: FixtureBuilder,
+68	5	208	python	ok		def synthesise(gap: CoverageGap, gen: Model, n: int) -> list[DraftTask
+68	6	257	text	-		support-core@2026-10   (from 2026-09)
+68	7	277	python	ok		class Environment(Protocol):
+68	8	314	python	ok		class SupportWorld:
+68	9	367	python	ok		@dataclass(frozen=True)
+68	10	421	python	ok		@dataclass(frozen=True)
+68	11	448	python	ok		class ReplayModel:
+68	12	488	python	ok		@dataclass(frozen=True)
+68	13	542	python	ok		def rescore(store: ResultStore, blobs: BlobStore, scorer: Scorer,
+68	14	626	sql	-		WITH per_task AS (
+68	15	676	bash	-		#!/usr/bin/env bash
+68	16	728	python	ok		"""evalh.model: tasks, suites, runs, scores. Everything here is immuta
+68	17	848	python	ok		"""evalh.store: results in SQLite for local use; the same schema runs 
+68	18	935	python	ok		"""evalh.scoring: named, versioned scorers and the one composition rul
+68	19	998	python	ok		"""evalh.runner: run jobs concurrently, isolated, under budget, flakes
+68	20	1126	python	ok		"""evalh.stats: the statistics of section 67.9, applied per task."""
+68	21	1173	python	ok		"""evalh.report: summary report and CI gate. Exit codes: 0 pass, 1 reg
+69	1	87	python	ok		def position_bias(judge: PairwiseJudge, pairs: list[tuple[str, str, st
+69	2	141	python	ok		@dataclass(frozen=True)
+69	3	214	python	ok		def cohen_kappa(x: list[bool], y: list[bool]) -> float:
+69	4	335	python	ok		def first_error(trace: RunTrace, judge: Model, window: int = 12) -> Fi
+70	1	64	python	ok		class ShadowTools:
+70	2	166	python	ok		def guardrail_tripped(cand_events: int, cand_n: int, base_events: int,
+70	3	186	text	-		Tue 09:00  experiment starts, 10% per arm
+71	1	34	python	ok		@dataclass
+71	2	93	python	ok		def assemble_with_trace(assembler, state, budget, tracer) -> Assembled
+71	3	128	sql	-		CREATE TABLE agent_runs (
+71	4	184	sql	-		SELECT step,
+71	5	197	sql	-		SELECT step,
+71	6	211	sql	-		SELECT name, attributes->>'tool_version' AS ver,
+71	7	226	sql	-		SELECT run_id, name, attributes->>'args_hash' AS args, COUNT(*) AS n
+71	8	248	python	ok		from opentelemetry import trace
+71	9	295	python	ok		def capture_decision(run: RunSummary, tenant: TenantPolicy) -> Capture
+71	10	373	python	ok		class RunHistory(Protocol):                 # the read side of chapter
+71	11	398	python	ok		def fork(store, run_id: str, step: int, patch: Callable[[RunContext], 
+71	12	424	sql	-		SELECT c.prompt_ver, c.model, c.tools_ver, c.policy_ver,
+71	13	463	text	-		P1  Accounts with the suffix -EU are denominated in EUR. Post adjustme
+71	14	473	text	-		[SEV-2] recon-monitor: post-run residuals on 4 accounts after run r_8f
+71	15	490	text	-		run r_8f3a2c   config c_71d0   task recon-weekly   outcome success   s
+71	16	534	text	-		step | pinned | included | dropped
+71	17	551	text	-		context.assemble  step 47
+71	18	570	python	ok		# assembler.py, before
+71	19	600	python	ok		# assembler.py, after
+71	20	630	python	ok		@given(notes=st.lists(pin_notes(), max_size=40),
+71	21	692	markdown	-		## INC-2026-0914: EUR adjustments posted in USD
+72	1	166	python	ok		@dataclass(frozen=True)
+72	2	254	python	ok		@dataclass(frozen=True)
+72	3	282	sql	-		WITH per_user AS (
+72	4	323	python	ok		class RunBudget:
+72	5	365	python	ok		def estimate_cost(kind: str, size: float, history: CostHistory) -> Cos
+73	1	80	sql	-		WITH turns AS (
+73	2	162	python	ok		class Cascade:
+73	3	190	python	ok		def train_router(samples: list[RoutedSample]) -> Router:
+73	4	254	python	ok		async def stream_and_dispatch(stream, tools: ToolPlane, cap: Capabilit
+73	5	295	python	ok		def cache_key(call: ToolCall, tools: ToolPlane, principal: Principal) 
+73	6	355	sql	-		SELECT a.name AS first, b.name AS then, COUNT(*) AS pairs,
+73	7	422	python	ok		async def latency_benchmark(configs: dict[str, AgentConfig], tasks, ru
+74	1	66	cpp	-		// A minimal KV block allocator with reference counting and copy-on-wr
+74	2	256	python	ok		async def frontier(engine, steps: list[StepShape], concurrencies=(4, 8
+75	1	69	python	ok		@dataclass(frozen=True)
+75	2	132	python	ok		@dataclass(frozen=True)
+75	3	222	python	ok		@dataclass(frozen=True)
+75	4	308	python	ok		def reliance_rates(decisions: list[Decision]) -> dict:
+76	1	46	yaml	-		release: support-agent/2026.09.3
+76	2	78	markdown	-		---
+76	3	117	python	ok		# ci/check_prompts.py: static checks on every changed prompt file.
+76	4	153	bash	-		#!/usr/bin/env bash
+76	5	189	python	ok		@dataclass(frozen=True)
+76	6	243	python	ok		STAGES = [("shadow", 0.0), ("canary", 0.02), ("staged", 0.10),
+76	7	303	python	ok		def release_for_resume(state: RunState, releases: ReleaseRegistry, run
+76	8	320	markdown	-		## Rollback runbook: support-agent
+77	1	59	typescript	-		type RunStatus =
+77	2	86	json	-		{ "status": "cancelling",
+77	3	102	typescript	-		async function submit(req: SubmitRequest, principal: Principal): Promi
+77	4	149	typescript	-		async function events(req: Request, runId: string, principal: Principa
+77	5	177	http	-		GET /v1/runs/run_01J9Z3/results?cursor=0
+77	6	189	json	-		{ "status": "needs_input",
+77	7	210	json	-		{ "result": { "schema": "support.resolution/2",
+77	8	250	json	-		{ "status": "partial",
+77	9	293	typescript	-		// run-api.ts: the run resource over HTTP.
+78	1	59	text	-		ticket t_88213  lang de  email  customer C-5521 (3 prior tickets)
+78	2	152	python	ok		def route(ticket: Ticket, account: AccountSignals, clf: TicketClassifi
+78	3	211	python	ok		@dataclass(frozen=True)
+80	1	52	python	ok		@dataclass
+80	2	113	python	ok		@dataclass
+80	3	143	text	-		plan (shown to the user at 0:20)
+80	4	192	python	ok		def claim_support(claim: Claim, ev: ResearchEvidence) -> Support:
+80	5	245	python	ok		async def assemble(plan: ResearchPlan, ev: ResearchEvidence, drafter: 
+81	1	66	python	ok		def candidate_tables(question: str, catalogue: Catalogue, k: int = 8) 
+81	2	96	python	ok		def resolve(question: ParsedQuestion, layer: SemanticLayer) -> Resolut
+81	3	127	python	ok		def guarded_execute(sql: str, user: User, wh: Warehouse, limits: Limit
+81	4	169	yaml	-		metric: net_revenue
+81	5	209	python	ok		def verify(result: QueryResult, intent: QueryIntent, ref: References) 
+81	6	233	text	-		resolve  refunds = certified metric refund_amount_usd
+82	1	68	python	ok		@dataclass
+82	2	97	text	-		INCIDENT 4471  checkout-api 5xx rate    sev2    opened 02:14 UTC
+82	3	137	yaml	-		runbook: checkout-5xx-after-deploy
+82	4	183	python	ok		async def act(action: Action, approvals: Approvals, broker: Credential
+82	5	210	text	-		PROPOSAL  runbook checkout-5xx-after-deploy, step 5: rollback
+82	6	264	yaml	-		preauth: inc-4471-restart-checkout
+83	1	69	python	ok		@dataclass
+83	2	146	python	ok		def derived_acl(sources: list[DocRef], acls: AclStore) -> frozenset[st
+83	3	199	python	ok		@dataclass(frozen=True)
+83	4	307	json	-		{ "event": "answer_delivered",
+83	5	325	sql	-		SELECT a.run_id, a.principal, a.at, d.doc_id
+84	1	62	python	ok		@dataclass
+84	2	124	python	ok		@dataclass
+84	3	185	text	-		DRAFT  Re: Partner review - next steps
+84	4	219	python	ok		@dataclass
+85	1	103	python	ok		async def run_flow(flow: FlowRequest, pool: BrowserPool, broker: Sessi
+85	2	189	python	ok		def page_fingerprint(tree: AxTree) -> Counter:
+86	1	88	python	ok		class WorkflowRuns(Protocol):
+86	2	117	text	-		run reconcile:vendor-invoices:2026-09-24
+86	3	181	python	ok		@dataclass
+86	4	225	python	ok		def conservation(run: RunResult, source_count: int) -> list[str]:
+86	5	248	python	ok		def dead_mans_switch(workflow: WorkflowDef, runs: WorkflowRuns, now: d
+87	1	174	python	ok		def translate_checkpoint(old: dict, mapping: StateMapping) -> RunState
+87	2	262	python	ok		class ModelGateway(Protocol):
+87	3	283	python	ok		def make_model_node(assembler: ContextAssembler, gateway: ModelGateway
+88	1	55	python	ok		from typing import Annotated, TypedDict
+88	2	150	python	ok		def make_nodes(assembler, gateway, tools, policy, store):
+88	3	202	python	ok		from workflows import Context, Workflow, step
+88	4	238	python	ok		handler = RefundWorkflow(timeout=30).run(ticket="t_88213")
+88	5	315	text	-		step  next        msgs  written by the tasks that ran from here
+88	6	386	python	ok		def test_refund_requires_approval_and_resumes():
+89	1	47	python	ok		from agents import Agent, Runner, function_tool
+89	2	104	python	ok		import json
+89	3	171	python	ok		async def chain(steps, x, gate):                       # prompt chaini
+89	4	276	python	ok		from semantic_kernel.filters import FilterTypes, FunctionInvocationCon
+90	1	89	python	ok		async def call_maybe_long(call: ToolCall, ctx: RunContext, src: McpToo
+90	2	154	yaml	-		server: acme-crm-tools
+90	3	271	python	ok		def curate(op: OpenApiOperation, override: ToolOverride) -> ToolSpec:
+90	4	296	python	ok		class McpToolSource:
+91	1	171	python	ok		def grpo_loss(policy, ref, batch, group_size, clip_eps=0.2, kl_coef=0.
+91	2	344	python	ok		async def collect_rollouts(policy, env_pool, tasks, group_size, max_tu
+92	1	50	text	-		lookup_order(order_id: str) -> Order
+92	2	57	text	-		lookup_order(order_id: str) -> Order
+92	3	90	python	ok		@dataclass
+92	4	162	python	ok		@dataclass(frozen=True)
+92	5	197	python	ok		def experience_ablation(tasks: list[Task], agent, store, harness, seed
+92	6	241	python	ok		@dataclass
+92	7	321	python	ok		def filter_round(attempts: list[Attempt], verifier, seen: NearDupIndex
+92	8	409	python	ok		@dataclass
+93	1	60	python	ok		@dataclass
+93	2	161	python	ok		class AgentEnvironment(Protocol):
+94	1	87	python	ok		import itertools
+94	2	154	python	ok		@dataclass
+94	3	196	python	ok		import random
+95	1	101	python	ok		@dataclass
+95	2	181	python	ok		REVIEWER_BRIEF = """You are reviewing another agent's proposed change 
+95	3	224	python	ok		MONITOR_BRIEF = """Read this agent trajectory: its reasoning and its a
+95	4	282	python	ok		@dataclass
+95	5	338	python	ok		from scipy.stats import binom
+95	6	401	text	-		SAFETY CASE: support-agent v3.2, refunds enabled up to $200
+96	1	230	python	ok		class ModelGateway(Protocol):                          # Chapter 97
+96	2	345	text	-		platform/
+96	3	374	yaml	-		agent: pager
+97	1	80	python	ok		@dataclass(frozen=True)
+97	2	148	python	ok		@dataclass(frozen=True)
+97	3	260	python	ok		@dataclass(frozen=True)
+97	4	299	python	ok		class Gateway:
+98	1	46	python	ok		@dataclass(frozen=True)
+98	2	111	python	ok		class S(str, Enum):
+98	3	163	python	ok		async def execute_tools(ctx: RunContext, calls: list[ToolCall]) -> Too
+98	4	203	python	ok		def spawn_subtasks(ctx: RunContext, specs: list[SubtaskSpec]) -> list[
+98	5	264	python	ok		class RunBudget:
+98	6	329	sql	-		-- commit_step: one transaction per transition. Parameters from the ke
+98	7	390	python	ok		class Kernel:
+98	8	486	python	ok		async def worker_loop(cfg: WorkerConfig, kernel: Kernel, deps: Deps) -
+98	9	563	python	ok		def holds(before: RunState, ev: Event, rs: RunState) -> None:
+99	1	43	python	ok		@dataclass(frozen=True)
+99	2	122	python	ok		def select(product: str, capability: Capability, task: str,
+99	3	177	python	ok		async def execute(self, call: ToolCall, grant: CredentialGrant,
+99	4	242	python	ok		def mint_capability(principal: Principal, product: ProductScope,
+99	5	351	python	ok		class Registry:

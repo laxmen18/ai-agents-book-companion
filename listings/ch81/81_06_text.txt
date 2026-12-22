@@ -1,0 +1,18 @@
+resolve  refunds = certified metric refund_amount_usd
+         last month = August (calendar, operational default); vs July
+step 1   semantic layer: refund_amount_usd by region, Jul vs Aug
+         EMEA $412k -> $561k (+36%); other regions +2% to +5%
+         verify: EMEA July matches certified figure (0.1%)      ok
+step 2   EMEA by country: DE +$118k; others within +/-6%
+step 3   DE by refund_reason: damaged_in_transit +$104k
+step 4   DE damaged_in_transit by carrier (raw SQL, no metric)
+         guard: dry run 0.3 TB, $1.80                           ok
+         carrier C: 38 refunds (Jul) -> 410 (Aug); others flat
+         verify: carriers sum to step 3 total                   ok
+         verify: second computation via fct_refunds             ok
+answer   EMEA refunds rose $149k (+36%). Most of it ($104k) is
+         damaged-in-transit refunds in Germany on one carrier,
+         whose damage refunds rose from 38 to 410. Other reasons
+         and countries are close to July. I can't tell why that
+         carrier's damages rose; the shipping team would know.
+         [chart: DE refunds by carrier, weekly] [SQL] [definitions]

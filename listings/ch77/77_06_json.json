@@ -1,0 +1,6 @@
+{ "status": "needs_input",
+  "needs": { "kind": "approval", "request_id": "apr_7731",
+             "headline": "Refund $1,240.00 to C-5521",
+             "options": ["approve", "deny", "approve_with_edit"],
+             "expires_at": "2026-09-25T17:00:00Z" },
+  "links": { "input": "/v1/runs/run_01J9Z3/input" } }

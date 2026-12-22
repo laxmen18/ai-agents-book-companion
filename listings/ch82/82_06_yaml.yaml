@@ -1,0 +1,13 @@
+preauth: inc-4471-restart-checkout
+granted_by: ic:priya.s
+incident: 4471
+expires: 2026-09-25T03:30:00Z          # 60 minutes
+allow:
+  action: restart_pods
+  target: {service: checkout-api, env: prod, region: eu-west}
+  max_executions: 3
+  max_pods_per_execution: 4             # never the whole deployment at once
+  require:
+    - post_state_verified_previous       # the last restart must have succeeded
+    - error_rate_trend: not_increasing   # stop if restarts are making it worse
+deny_outside_bounds: ask                 # anything else goes to the IC

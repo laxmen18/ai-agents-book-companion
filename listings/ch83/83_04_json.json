@@ -1,0 +1,13 @@
+{ "event": "answer_delivered",
+  "tenant": "t_4182", "run_id": "run_01JA2", "at": "2026-09-25T09:14:03Z",
+  "principal": "u_88311", "effective_groups_hash": "g_5c0e",
+  "query_hash": "q_b71d",
+  "retrievals": [
+    { "step": 2, "index": "idx_docs", "candidates": 40, "returned": 12,
+      "live_check": "on_behalf_of", "live_removed": 0 },
+    { "step": 4, "index": "idx_tickets", "candidates": 20, "returned": 7,
+      "live_check": "acl_snapshot@09:12", "live_removed": 1 } ],
+  "provenance": ["d_1102", "d_8813", "t_55910"],
+  "cited": ["d_1102", "t_55910"],
+  "derived_acl_check": "pass",
+  "delivery_recheck": { "at": "2026-09-25T09:14:03Z", "revoked": [] } }

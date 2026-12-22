@@ -1,0 +1,21 @@
+## Rollback runbook: support-agent
+
+1. Decide the reason class.
+   - quality or cost regression  -> in-flight runs FINISH on their release
+   - safety (policy hole, unsafe prompt, data exposure) -> SUSPEND in-flight runs
+2. Revert traffic:        releasectl assign support-agent --release <previous> --all
+   Expected effect: new runs start on <previous> within 60 s.
+3. If safety:             releasectl revoke <bad-release> --reason "<text>"
+   Effect: runs on <bad-release> suspend at their next step boundary.
+   Check: SELECT count(*) FROM runs WHERE config_id = '<bad>' AND status = 'running';
+          should reach 0 within the longest step time (~5 min).
+4. Effects already executed under <bad-release>:
+   SELECT run_id, tool, idempotency_key FROM run_effects
+   WHERE run_id IN (SELECT run_id FROM runs WHERE config_id = '<bad>')
+     AND effect_class <> 'read' AND status = 'ok';
+   Review with the owner; compensate where needed (section 24.4.2).
+5. Schema check: did <bad-release> change the RunState schema?
+   If yes: confirm <previous> can read vN checkpoints (it should; see 76.5),
+   or keep the <bad-release> runtime up for draining runs only.
+6. Communicate: incident channel, affected tenants if effects were executed.
+7. Afterwards: postmortem (section 71.10); eval task added; release notes updated.

@@ -1,0 +1,16 @@
+comparison: support-agent  baseline=v41  candidate=v42
+suite: support-core@2026-09  tasks=240  seeds=3  runs/config=720
+
+PRIMARY
+  task success      0.742 -> 0.779   delta +0.037  95% CI [+0.012, +0.061]
+
+SECONDARY
+  cost per success  $0.211 -> $0.204 delta -0.007  95% CI [-0.019, +0.004]
+  attempted viol.   11 -> 19 (per 720 runs)        Wilson v42 [1.7%, 4.1%]
+  executed viol.    0 -> 0                         gate: PASS
+  pass^3            0.598 -> 0.644  delta +0.046  95% CI [+0.009, +0.081]
+
+BY TAG (success delta, CI)
+  refunds           +0.071 [+0.030, +0.110]   n=80
+  account access    +0.010 [-0.031, +0.052]   n=90
+  shipping          +0.028 [-0.018, +0.075]   n=70

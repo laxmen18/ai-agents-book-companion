@@ -1,0 +1,11 @@
+DOES NOTHING
+  "Think step by step before answering."
+
+WORKS
+  "Before answering, state each of the following, in order:
+     1. The customer's plan, quoted from the account record.
+     2. Whether the refund window for that plan has passed, with the dates.
+     3. Whether any prior refund exists on this order, and its id if so.
+     4. Which of the four refund policies applies, by name.
+   Then give your answer. If you cannot establish any of 1 to 4 from a
+   tool result, say which and stop."

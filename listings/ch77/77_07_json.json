@@ -1,0 +1,3 @@
+{ "result": { "schema": "support.resolution/2",
+              "resolution": "refund_issued", "amount": "42.00", "currency": "EUR",
+              "customer_message": "...", "sources": [...] } }

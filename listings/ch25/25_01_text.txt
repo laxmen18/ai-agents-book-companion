@@ -1,0 +1,12 @@
+┌──────────────────── host (your agent application) ───────────────┐
+│  agent loop    context assembly    model gateway                  │
+│      │                                                            │
+│  ┌───┴────┐  ┌────────┐  ┌────────┐                              │
+│  │client A│  │client B│  │client C│    one per server             │
+│  └───┬────┘  └───┬────┘  └───┬────┘                              │
+└──────┼───────────┼───────────┼───────────────────────────────────┘
+       │           │           │
+  ┌────┴───┐  ┌────┴───┐  ┌────┴────┐
+  │server A│  │server B│  │server C │   separate processes
+  │ (local)│  │ (local)│  │ (remote)│
+  └────────┘  └────────┘  └─────────┘

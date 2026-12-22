@@ -1,0 +1,5 @@
+MATCH (d:Deploy)-[:TARGETS]->(s:Service {name: $service})
+WHERE d.at <= $incident_start AND d.at > $incident_start - duration('PT6H')
+MATCH (d)-[:INCLUDES]->(c:Commit)-[:FROM_PR]->(pr:PullRequest)
+MATCH (pr)-[:APPROVED_BY]->(p:Person)
+RETURN pr.number, pr.title, p.handle, d.at ORDER BY d.at DESC

@@ -1,0 +1,11 @@
+Example of a good answer when the code does not settle the question:
+
+  The retry count is not statically determined. http/client.py:88 sets
+  total=4, but http/session.py:23 allows an override from RETRY_OVERRIDE,
+  and I could not find where that is set.
+
+  Evidence:
+    http/client.py:88   RETRY_POLICY = Retry(total=4, ...)
+    http/session.py:23  retries = int(os.environ.get("RETRY_OVERRIDE", 4))
+
+  Not established: the deployed value of RETRY_OVERRIDE.

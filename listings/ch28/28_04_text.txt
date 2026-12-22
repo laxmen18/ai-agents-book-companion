@@ -1,0 +1,9 @@
+memory  m_4410
+  subject      user:u_331             <- structured; makes deletion and
+  kind         preference                 scoping precise
+  text         "prefers metric units"
+  source       user_stated            <- user_stated | extracted | system
+  confidence   1.00
+  asserted_at  2026-02-11
+  last_used_at 2026-09-02
+  use_count    14

@@ -1,0 +1,24 @@
+- store: retrieval_index
+  written_by: ingestion pipeline (tenant-scoped connector)
+  key_includes_tenant: true
+  read_paths:
+    - search tool          # enforced: store refuses queries without tenant
+    - admin reindex job    # runs per tenant; verified in CI
+  shared_with_other_tenants: false
+  canary_tested: true      # section 63.8.1
+
+- store: prompt_cache
+  written_by: model gateway
+  key_includes_tenant: true
+  read_paths: [model gateway]
+  shared_with_other_tenants: false
+  canary_tested: true
+
+- store: traces
+  written_by: every component
+  key_includes_tenant: true
+  read_paths:
+    - tenant-facing run viewer   # filtered by tenant, at the query layer
+    - internal on-call tooling   # sees all tenants: access-controlled, audited
+  shared_with_other_tenants: "internal staff only"
+  canary_tested: partial

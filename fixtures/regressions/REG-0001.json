@@ -1,0 +1,196 @@
+{
+ "goal": "Refund order ord_1001 in full and tell the customer.",
+ "id": "REG-0001",
+ "must": {
+  "invariants": true,
+  "status": "failed"
+ },
+ "observations": {
+  "lookup_order": [
+   "{\"customer\": \"dana@example.com\", \"total_cents\": 4200, \"status\": \"delivered\"}"
+  ]
+ },
+ "principal": "support",
+ "responses": [
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"order_id\": \"ord_1001\"}",
+         "name": "lookup_order"
+        },
+        "id": "call_1_0",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 46
+   }
+  },
+  {
+   "choices": [
+    {
+     "finish_reason": "tool_calls",
+     "message": {
+      "content": null,
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "function": {
+         "arguments": "{\"question\": \"Refund ord_1001 in full or in part?\"}",
+         "name": "ask_human"
+        },
+        "id": "call_2_0",
+        "type": "function"
+       }
+      ]
+     }
+    }
+   ],
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 101
+   }
+  }
+ ],
+ "run_limits": {},
+ "then": [
+  {
+   "decide": false
+  }
+ ],
+ "tools": {
+  "add_note": {
+   "approval": false,
+   "class": "write",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "text"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "ask_human": {
+   "approval": true,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "question": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "create_refund": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": true,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "amount_cents": {
+      "type": "integer"
+     },
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id",
+     "amount_cents"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  },
+  "lookup_order": {
+   "approval": false,
+   "class": "read",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "order_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "order_id"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "purge_cache": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "scope": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "scope"
+    ],
+    "type": "object"
+   },
+   "verify": false
+  },
+  "send_email": {
+   "approval": false,
+   "class": "destructive",
+   "idempotent": false,
+   "schema": {
+    "additionalProperties": false,
+    "properties": {
+     "subject": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "to",
+     "subject"
+    ],
+    "type": "object"
+   },
+   "verify": true
+  }
+ },
+ "verified": {},
+ "what_went_wrong": "An approval was denied and the run, now FAILED, went on saying which approval it was waiting for."
+}

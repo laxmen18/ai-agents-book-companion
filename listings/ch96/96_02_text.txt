@@ -1,0 +1,18 @@
+platform/
+  sdk/                    # what product teams import: AgentConfig, tool decorators,
+                          # eval task format, local runner
+  kernel/                 # Ch. 98: loop, state machine, executor, scheduler, budgets
+    context/              # the context assembler library (owned by memory plane)
+  gateway/                # Ch. 97
+  tools/                  # Ch. 99: registry, selector, executor, mcp_host
+  memory/                 # Ch. 100: session, memory, retrieval, ingestion
+  security/               # Ch. 101: identity, broker, approvals, egress, audit
+    policy/               # the policy engine library (runs in the kernel)
+  observe/                # Ch. 102: trace pipeline, eval runner, regression gate
+  api/                    # Ch. 103: run API and progress (TypeScript)
+  console/                # Ch. 103: operator console and approval inbox (TypeScript)
+  deploy/                 # Ch. 104: manifests, dashboards, alerts, runbook
+  tests/
+    contract/             # interface conformance for every Protocol in §96.5.1
+    chaos/                # §104.4
+    tenancy/              # §101.8

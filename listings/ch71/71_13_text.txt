@@ -1,0 +1,3 @@
+P1  Accounts with the suffix -EU are denominated in EUR. Post adjustments
+    for them in EUR, converting from the USD reporting view at the rate on
+    the invoice date (use fx_rate).

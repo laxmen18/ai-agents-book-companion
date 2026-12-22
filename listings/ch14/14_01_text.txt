@@ -1,0 +1,15 @@
+Thought:      The error mentions a null address, so I should find where
+              addresses are formatted.
+Action:       search("format_address")
+Observation:  util/addr.py:14
+
+Thought:      That is the formatter. I need to see whether it handles a
+              missing address.
+Action:       read_file("util/addr.py", 1, 40)
+Observation:  def format_address(customer):
+                  return f"{customer.billing_address.line1}, ..."
+
+Thought:      It dereferences billing_address with no check. That is the bug,
+              but I should confirm /orders calls it unconditionally.
+Action:       search("format_address(")
+Observation:  api/orders.py:212, api/invoices.py:88

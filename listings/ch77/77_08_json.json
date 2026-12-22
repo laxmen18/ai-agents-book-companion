@@ -1,0 +1,20 @@
+{ "status": "partial",
+  "error": {
+    "type": "https://api.example.com/problems/permission-denied",
+    "title": "Missing access to part of the data",
+    "detail": "EU billing exports are not readable with this principal.",
+    "retryable": false,
+    "resolution": "grant_access",
+    "resume_token": "rtk_5f2c..."
+  },
+  "result": {
+    "schema": "recon.report/1",
+    "completed": 41, "failed": 0, "not_attempted": 19,
+    "items": "...", "complete": false
+  },
+  "effects": [
+    { "kind": "adjustment", "id": "ADJ-20931", "account": "4401-US",
+      "status": "applied", "reversible": true },
+    { "kind": "adjustment", "account": "4412-US", "status": "unknown",
+      "note": "request sent; confirmation not received; reconciling" }
+  ] }

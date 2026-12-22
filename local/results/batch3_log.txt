@@ -1,0 +1,84 @@
+ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: 'C:\\Python312\\Scripts\\get_gprof'
+Consider using the `--user` option or check the permissions.
+
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+  WARNING: Failed to write executable - trying to use .deleteme logic
+ERROR: Could not install packages due to an OSError: [WinError 2] The system cannot find the file specified: 'C:\\Python312\\Scripts\\torchrun.exe' -> 'C:\\Python312\\Scripts\\torchrun.exe.deleteme'
+
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+[notice] A new release of pip is available: 23.2.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+== latency
+Traceback (most recent call last):
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 256, in <module>
+    STEPS[k]()
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 87, in step_latency
+    docs, qs = scifact()
+               ^^^^^^^^^
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 57, in scifact
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+  saved companion\local\results\b3_latency_error_20261221-231937.json
+== mmr
+Traceback (most recent call last):
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 256, in <module>
+    STEPS[k]()
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 114, in step_mmr
+    docs, qs = scifact()
+               ^^^^^^^^^
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 57, in scifact
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+  saved companion\local\results\b3_mmr_error_20261221-231939.json
+== multihop
+Traceback (most recent call last):
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 256, in <module>
+    STEPS[k]()
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 205, in step_multihop
+    rows_q = hotpot(30 if QUICK else 150)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\laxme\AI_Agents_Book\companion\local\batch3.py", line 73, in hotpot
+    from datasets import load_dataset
+ModuleNotFoundError: No module named 'datasets'
+  saved companion\local\results\b3_multihop_error_20261221-231940.json
+batch 3 done in 1 min
+== latency
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating corpus split:   0%|          | 0/5183 [00:00<?, ? examples/s]Generating corpus split: 100%|##########| 5183/5183 [00:00<00:00, 94090.64 examples/s]
+Generating queries split:   0%|          | 0/1109 [00:00<?, ? examples/s]Generating queries split: 100%|##########| 1109/1109 [00:00<00:00, 110902.75 examples/s]
+Generating train split:   0%|          | 0/919 [00:00<?, ? examples/s]Generating train split: 100%|##########| 919/919 [00:00<00:00, 131022.99 examples/s]
+Generating test split:   0%|          | 0/339 [00:00<?, ? examples/s]Generating test split: 100%|##########| 339/339 [00:00<00:00, 84614.92 examples/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 2763.60it/s]
+  query embedding (GPU, through Ollama): p50 45.0 ms  p95 66.2 ms
+  HNSW search, top 100: p50 0.6 ms  p95 0.8 ms
+  cross-encoder rerank, 100 pairs, CPU: p50 4756.5 ms  p95 5745.4 ms
+  saved companion\local\results\b3_latency_20261222-003256.json
+== mmr
+  lambda 1.0: recall@5 0.816  distinct 3.11
+  lambda 0.85: recall@5 0.816  distinct 3.72
+  lambda 0.7: recall@5 0.781  distinct 4.43
+  lambda 0.5: recall@5 0.673  distinct 5.00
+  lambda 0.3: recall@5 0.647  distinct 5.00
+  saved companion\local\results\b3_mmr_20261222-003347.json
+== multihop
+  search again: acc 68/150  median hops 4.0  wasted 41%
+  + failed queries listed: acc 67/150  median hops 4.0  wasted 38%
+  + entities named: acc 70/150  median hops 4.0  wasted 34%
+  + verbatim instruction: acc 74/150  median hops 4.0  wasted 29%
+  failures 76, of which first-hop retrieved no supporting paragraph: 1
+  max 1: acc 60/150  hops 1.0  tokens 402  p50 0.2s
+  max 2: acc 70/150  hops 2.0  tokens 840  p50 0.4s
+  max 3: acc 75/150  hops 3.0  tokens 1262  p50 0.6s
+  max 4: acc 74/150  hops 4.0  tokens 1681  p50 0.7s
+  max 6: acc 73/150  hops 4.5  tokens 2518  p50 1.0s
+  max 8: acc 72/150  hops 4.5  tokens 3342  p50 1.0s
+  saved companion\local\results\b3_multihop_20261222-005043.json
+batch 3 done in 28 min

@@ -1,0 +1,7 @@
+RELEVANT PROCEDURE (94% success over 51 uses, last used 4 days ago,
+written by a human on 2026-04-02)
+  "refund a double charge"
+  Check first: order has 2+ charges within 60s; no open dispute.
+  Then: verify with get_charges, refund the later charge, note the
+  ticket, reply with the refund id.
+  If the preconditions do not hold, ignore this and work it out.

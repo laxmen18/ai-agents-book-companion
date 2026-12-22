@@ -1,0 +1,6 @@
+[run 8f21] s3  agent=B  msg -> A   "need sample rows from the extract step"
+[run 8f21] s4  agent=A  msg -> B   "need the target schema before I extract"
+[run 8f21] s5  agent=A  status=waiting_for(B, msg=m41)
+[run 8f21] s5  agent=B  status=waiting_for(A, msg=m38)
+[run 8f21] s6..s47      no messages, no tool calls, no model calls
+[run 8f21] s48 SUPERVISOR timeout after 900s, both workers killed

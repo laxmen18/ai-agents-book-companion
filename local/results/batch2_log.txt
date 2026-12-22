@@ -1,0 +1,61 @@
+pulling nomic-embed-text
+== sizes
+    5 tools: 1.00 [0.96, 1.00]  block 353 tok, +0.08s  truncated 0
+   15 tools: 1.00 [0.96, 1.00]  after retrieval to 8: 0.97 [0.92, 0.99] (recall@8 100/100)  block 898 tok, +0.14s  truncated 0
+   40 tools: 0.97 [0.92, 0.99]  after retrieval to 8: 0.98 [0.93, 0.99] (recall@8 99/100)  block 2222 tok, +0.51s  truncated 0
+  120 tools: 0.89 [0.81, 0.94]  after retrieval to 8: 0.89 [0.81, 0.94] (recall@8 96/100)  block 6589 tok, +2.13s  truncated 0
+  300 tools: 0.71 [0.61, 0.79]  after retrieval to 8: 0.84 [0.76, 0.90] (recall@8 93/100)  block 16453 tok, +9.93s  truncated 0
+  saved companion\local\results\b2_sizes_20261221-225112.json
+== position
+  first 10: 0.93 [0.80, 0.97]
+  middle 100: 0.82 [0.68, 0.91]
+  last 10: 0.78 [0.62, 0.88]
+  saved companion\local\results\b2_position_20261221-225719.json
+== recall
+  Name only: recall@8 0.91 [0.88, 0.93]
+  Name plus description: recall@8 0.95 [0.93, 0.96]
+  Description only: recall@8 0.92 [0.90, 0.94]
+  Three generated example queries: recall@8 0.78 [0.74, 0.81]
+  Example queries plus description: recall@8 0.88 [0.85, 0.90]
+  k=3: 0.75 [0.72, 0.79]
+  k=5: 0.83 [0.79, 0.85]
+  k=8: 0.88 [0.85, 0.90]
+  k=15: 0.95 [0.93, 0.96]
+  k=30: 0.98 [0.96, 0.99]
+  saved companion\local\results\b2_recall_20261221-230221.json
+== shapes
+  4 flat scalars: 1.00 [0.95, 1.00]
+  2 flat scalars + 1 object of 2 scalars: 0.60 [0.49, 0.70]
+  1 object of 4 scalars: 1.00 [0.95, 1.00]
+  2 levels of nesting: 0.51 [0.40, 0.62]
+  saved companion\local\results\b2_shapes_20261221-230507.json
+== errors
+  Exception leaked: 0.00 [-0.00, 0.11]
+  HTTP status: 0.00 [-0.00, 0.11]
+  Prose apology: 0.00 [-0.00, 0.11]
+  Cause named: 0.00 [-0.00, 0.11]
+  Cause plus next action: 0.00 [-0.00, 0.11]
+  saved companion\local\results\b2_errors_20261221-231418.json
+== rewrites
+  Added one negative clause naming the neighboring tool: 0.33 [0.20, 0.48] -> 0.28 [0.16, 0.43]
+  Named the return shape ("returns doc_id and score"): 0.50 [0.35, 0.65] -> 0.70 [0.55, 0.82]
+  Added one worked example call: 1.00 [0.91, 1.00] -> 1.00 [0.91, 1.00]
+  Units moved into the parameter name (amount_cents): 0.82 [0.68, 0.91] -> 1.00 [0.91, 1.00]
+  Expanded from 1 line to 6 lines of prose, no new facts: 0.60 [0.45, 0.74] -> 0.72 [0.57, 0.84]
+  Moved a cross-tool policy from the description to the system prompt: 0.42 [0.29, 0.58] -> 0.42 [0.29, 0.58]
+  saved companion\local\results\b2_rewrites_20261221-231643.json
+== confusion
+  search_docs   0.40  0.27  0.07  0.17  0.10
+  search_kb     0.00  0.33  0.00  0.03  0.63
+  find_article  0.00  0.00  1.00  0.00  0.00
+  lookup_policy 0.00  0.00  0.00  0.80  0.20
+  saved companion\local\results\b2_confusion_20261221-231710.json
+batch 2 done in 52 min
+== errors
+  Exception leaked: 0.00 [-0.00, 0.11]
+  HTTP status: 0.00 [-0.00, 0.11]
+  Prose apology: 0.03 [0.01, 0.17]
+  Cause named: 0.00 [-0.00, 0.11]
+  Cause plus next action: 0.07 [0.02, 0.21]
+  saved companion\local\results\b2_errors_20261222-010011.json
+batch 2 done in 9 min
