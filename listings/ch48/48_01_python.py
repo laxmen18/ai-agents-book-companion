@@ -8,5 +8,5 @@ SEARCH = Tool(
     ),
     schema={"query": str, "k": int, "updated_after": str | None},
     permissions=frozenset({"read:policies"}),
-    cost=CostModel(usd=0.0008, latency_s=0.4),     # section 34.6 uses this
+    cost=CostModel(usd=0.0008, latency_s=0.4),     # section 34.4 uses this
     effect=Effect.READ)

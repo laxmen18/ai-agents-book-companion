@@ -8,10 +8,10 @@ BASELINE="$(evalh config resolve --tag released)"
 CANDIDATE="$(evalh config create --from-workdir)"
 
 evalh estimate --suite "$SUITE" --configs "$BASELINE,$CANDIDATE" \
-     --seeds 3 --budget-usd 300 || exit 3
+     --seeds 3 --budget-usd 550 || exit 3
 
 BATCH="$(evalh run --suite "$SUITE" --configs "$BASELINE,$CANDIDATE" \
-     --seeds 3 --interleave --budget-usd 300 --print-batch-id)"
+     --seeds 3 --interleave --budget-usd 550 --print-batch-id)"
 
 evalh report --batch "$BATCH" --format markdown > eval-report.md
 

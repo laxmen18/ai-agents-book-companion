@@ -92,7 +92,8 @@ class ProviderA(Adapter):
             stop_reason=self.STOP.get(choice.get("finish_reason"), "error"),
             input_tokens=usage.get("prompt_tokens", 0),
             output_tokens=usage.get("completion_tokens", 0),
-            reasoning_tokens=usage.get("reasoning_tokens", 0),
+            reasoning_tokens=(usage.get("completion_tokens_details") or {})
+                             .get("reasoning_tokens", 0),
             raw=response,
         )
 
