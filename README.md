@@ -134,5 +134,14 @@ Stages not yet here have their printed code in `listings/`.
 
 See `REPRODUCING.md`. In short: figures marked † in the book are
 illustrative and are not reproduced. Figures presented as measurements carry
-their task set and run count, and the ones not yet regenerated on this
-repository are marked in the manuscript for verification before print.
+their model, hardware, date and run count. The local measurements (Llama 3.2,
+Qwen3 and nomic-embed-text through Ollama on an RTX 3060 Laptop GPU) were
+produced by the kits in `local/` (`batch1.py` to `batch4.py`); their raw
+results are in `local/results/`, and `local/README_PC.md` explains how to
+run them on your own machine.
+
+## Copyright
+
+Copyright (c) 2026 Laxmen Murali. All rights reserved. Readers of the book
+may download and run this code to follow its examples and reproduce its
+measurements; see `LICENSE` for the terms.
