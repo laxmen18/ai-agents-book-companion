@@ -1,7 +1,7 @@
-# AI Agents: companion repository
+# Artificial Intelligence Agents: companion repository
 
-Code for *AI Agents: From First Principles to Production-Grade Autonomous
-Systems*. The book prints the parts worth reading; this repository holds the
+Code for *Artificial Intelligence Agents* (Volume I: Foundations and
+Construction; Volume II: Production, Platform, and Research). The book prints the parts worth reading; this repository holds the
 rest, the fixtures every measurement ran against, and the tests that keep the
 two in step.
 
@@ -142,6 +142,6 @@ run them on your own machine.
 
 ## Copyright
 
-Copyright (c) 2026 Laxmen Murali. All rights reserved. Readers of the book
+Copyright (c) 2027 Laxmen Murali. All rights reserved. Readers of the book
 may download and run this code to follow its examples and reproduce its
 measurements; see `LICENSE` for the terms.
